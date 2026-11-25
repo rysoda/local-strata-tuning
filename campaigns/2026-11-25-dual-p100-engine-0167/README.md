@@ -1,6 +1,6 @@
 # Dual P100 engine 0.1.67 upgrade and tuning
 
-[Campaign index](../../README.md) · [Report](REPORT.md) · [Every run](RESULTS.md) · [Release-by-release review](RELEASE_REVIEW.md) · [Plan](PLAN.md) · [Work log](NOTES.md) · [Manifest](manifest.json)
+[Campaign index](../../README.md) · [Report](REPORT.md) · [Selected arguments explained](SETTINGS.md) · [Every run](RESULTS.md) · [Release-by-release review](RELEASE_REVIEW.md) · [Plan](PLAN.md) · [Work log](NOTES.md) · [Manifest](manifest.json)
 
 **Complete: 16 valid benchmarks, quality checks and native deployment verified.** Selected: engine **0.1.67 CUDA12 / Control 0.1.68**, original **24/24 trimmed split + pipeline2 + MTP-last**, plus **`--prefill-pipe 1`** and spread prompt checkpoints. IQ3_S target weights, **262144 context**, int8 KV, full experts, reasoning and reserves640/896MiB retained.
 

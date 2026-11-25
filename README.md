@@ -14,7 +14,7 @@ Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Win
 | **Prefill: nearby old reference → candidate** | **345.24 → 420.11 tok/s (+21.7%)** |
 | Validation | **16 benchmarks**; new reference/candidate each **7/7** smokes including **230146 actual prompt tokens**; candidate reuse **2/2** |
 | Startup | **Native `strata launch`**, automatic **Dual P100 Tuned 256K** preset, 30 seconds after sign-in; LAN/usual key/existing projection retained; [deployment details](campaigns/2026-11-25-dual-p100-engine-0167/DEPLOYMENT.md) |
-| Read more | [Recommendation](campaigns/2026-11-25-dual-p100-engine-0167/README.md) · [Full report](campaigns/2026-11-25-dual-p100-engine-0167/REPORT.md) · [All intervening release notes reviewed](campaigns/2026-11-25-dual-p100-engine-0167/RELEASE_REVIEW.md) · [Scientific launcher](launchers/Run-Dual-P100-0167-Tuned.cmd) |
+| Read more | [Recommendation](campaigns/2026-11-25-dual-p100-engine-0167/README.md) · [Full report](campaigns/2026-11-25-dual-p100-engine-0167/REPORT.md) · [Selected arguments explained](campaigns/2026-11-25-dual-p100-engine-0167/SETTINGS.md) · [All intervening release notes reviewed](campaigns/2026-11-25-dual-p100-engine-0167/RELEASE_REVIEW.md) · [Scientific launcher](launchers/Run-Dual-P100-0167-Tuned.cmd) |
 
 **Normal launch:** open a new PowerShell window and type `strata launch`. The local default selects the native tuned preset/UI and **engine0.1.67**; no separate server/dashboard wrapper, downloads or automatic retuning. Startup uses the same command. Spread prompt checkpoints enabled; selected repeat-prefix check reused22272tokens.
 
