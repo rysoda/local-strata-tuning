@@ -6,17 +6,19 @@ Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Win
 
 | Item | Current recommendation / result |
 |---|---|
-| Hardware / engine | **Two P100 16GB TCC, PCIe 3 x8/x8**, installed engine 0.1.59 / Control 0.1.57 |
-| Model / quality settings | IQ3_S, 256K context, full experts, int8 KV; existing MTP/reasoning retained; no projection |
-| Placement / pipeline | **24/24 trimmed split**, GPU1/Main; pipeline windows2, MTP kept on last card |
+| Hardware / engine | **Two P100 16GB TCC, PCIe 3 x8/x8**, engine **0.1.67 / Control 0.1.68**; display1080Ti excluded |
+| Model / quality settings | IQ3_S, **256K context**, full experts, int8 KV; MTP/reasoning retained; scientific comparison has no projection |
+| Placement / pipeline | **24/24 trimmed split**, GPU1/Main; pipeline2, MTP-last; **balanced prefill chunks (`--prefill-pipe 1`)** |
 | VRAM reserves | GPU0 **640 MiB**, GPU1 **896 MiB**, unchanged |
-| **Decode: reference → candidate** | **31.70 → 46.15 tok/s (+45.6%)** |
-| **Prefill: reference → candidate** | **345.89 → 347.41 tok/s (+0.44%, essentially unchanged)** |
-| Validation | Two candidate confirmations bracketing one reference; reference/candidate each7/7 smoke checks including230146 actual prompt tokens |
-| Startup | **Unchanged: still old36/12 + projection**; separate tuned launcher ready |
-| Read more | [Recommendation](campaigns/2026-11-13-dual-p100-decode-tuning/README.md) · [Full report/options tested](campaigns/2026-11-13-dual-p100-decode-tuning/REPORT.md) · [Ready launcher](launchers/Run-Dual-P100-Tuned.cmd) |
+| **Decode: nearby old reference → candidate** | **50.03 → 50.08 tok/s (essentially unchanged)** |
+| **Prefill: nearby old reference → candidate** | **345.24 → 420.11 tok/s (+21.7%)** |
+| Validation | **16 benchmarks**; new reference/candidate each **7/7** smokes including **230146 actual prompt tokens**; candidate reuse **2/2** |
+| Startup | **Native `strata launch`**, automatic **Dual P100 Tuned 256K** preset, 30 seconds after sign-in; LAN/usual key/existing projection retained; [deployment details](campaigns/2026-11-25-dual-p100-engine-0167/DEPLOYMENT.md) |
+| Read more | [Recommendation](campaigns/2026-11-25-dual-p100-engine-0167/README.md) · [Full report](campaigns/2026-11-25-dual-p100-engine-0167/REPORT.md) · [All intervening release notes reviewed](campaigns/2026-11-25-dual-p100-engine-0167/RELEASE_REVIEW.md) · [Scientific launcher](launchers/Run-Dual-P100-0167-Tuned.cmd) |
 
-Candidate figures are means of two per-run medians versus one nearby fresh reference, all **without projection**. Decode repeats were44.66/47.63 tok/s; quick screening is not statistical significance or comprehensive quality equivalence. Earlier mixed-card recommendation and Startup history remain in [the reserve-performance report](campaigns/2026-11-08-p100-1080ti-reserve-performance/REPORT.md). Older topology/software results below are historical, not directly comparable.
+**Normal launch:** open a new PowerShell window and type `strata launch`. The local default selects the native tuned preset/UI and **engine0.1.67**; no separate server/dashboard wrapper, downloads or automatic retuning. Startup uses the same command. Spread prompt checkpoints enabled; selected repeat-prefix check reused22272tokens.
+
+Candidate figures are means of two confirmation per-run medians versus a nearby old-engine full-quality reference, **without projection**. Prefill gains are repeatable; decode samples vary (47.89/52.28), so neither the discovery56.51 nor initial+14%decode screen is a confirmed gain. Versus the nearby new-engine-only reference, chunking adds7.5%prefill; decode effect unresolved. Quick screens are not significance or comprehensive quality equivalence. Separate retained-projection diagnostic:47.72decode/418.82prefill, not validated by the projection-free quality smokes. Long-context stress reached80°Cwith thermal limiting; timed benchmarks were unthrottled. [Full limits and evidence](campaigns/2026-11-25-dual-p100-engine-0167/REPORT.md). Earlier results below are historical, not directly comparable.
 
 ## P100 cooling quick summary
 
@@ -39,7 +41,8 @@ All selected runs are 10 minutes. Temperature and SM clock show **mean / sampled
 
 | Campaign | Hardware / links | Engine / Control | Status | Decode (tok/s) | Prefill (tok/s) | Main finding |
 |---|---|---|---|---:|---:|---|
-| **[Dual P100 decode tuning](campaigns/2026-11-13-dual-p100-decode-tuning/)** | Two P10016GB TCC, PCIe3 x8/x8 | 0.1.59 / 0.1.57 | **Complete:10 benchmarks,2 exclusions** | **44.66–47.63** | **347.26–347.57** | 24/24 + pipeline2, MTP last; nearby reference31.70/345.89;7/7 smokes each; Startup unchanged |
+| **[Dual P100 engine 0.1.67 tuning](campaigns/2026-11-25-dual-p100-engine-0167/)** | Two P10016GB TCC PCIe3 x8/x8; display1080Ti excluded | **0.1.67 /0.1.68** | **Complete:16 benchmarks** | **47.89–52.28** | **420.05–420.16** | Upgrade+balanced prefill: +21.7%prefill, decode essentially unchanged vs nearby old reference; native default updated; thermal/quick-sample limits |
+| **[Dual P100 decode tuning](campaigns/2026-11-13-dual-p100-decode-tuning/)** | Two P10016GB TCC, PCIe3 x8/x8 | 0.1.59 / 0.1.57 | **Complete:10 benchmarks,2 exclusions** | **44.66–47.63** | **347.26–347.57** | 24/24 + pipeline2, MTP last; nearby reference31.70/345.89;7/7 smokes each; Startup updated after testing |
 | [Dual P100 installed-server quick check](campaigns/2026-11-12-dual-p100-deployment/REPORT.md) | Two P100 16GB; inherited 36/12 split | 0.1.59 / 0.1.57 | **Complete: 3 benchmarks** | 32.00 | 344.61 | Existing projection retained; lower decode than historical mixed-card quick result, not a controlled comparison or retune |
 | [0.1.59 installed-server quick check](campaigns/2026-11-12-p100-1080ti-engine-0159-quick/) | P100 CPU x16 / 1080 Ti chipset x4 | 0.1.59 / 0.1.57 | **Complete: 3 benchmarks** | 38.43 | 329.73 | Existing projection retained; no clear speed improvement versus historical evidence; not an engine-only comparison |
 | [1080 Ti parameter tuning](campaigns/2026-10-28-1080ti-tuning/) | GTX 1080 Ti; original single-card topology | 0.1.52 / 0.1.51 | Complete: 54 benchmarks | 31.25–31.27 | 426.38–428.51 | About +3.2% decode against the full-expert reference; prefill essentially unchanged |

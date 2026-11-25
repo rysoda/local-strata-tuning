@@ -1,0 +1,10 @@
+{
+  "selected_run": "confirm-pipe-b",
+  "engine": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.67-windows-x86_64-cuda-cuda12\\strata.exe",
+  "control": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68",
+  "backup": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\before-native-0167-20261125-171501",
+  "model_config": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\install\\strata-iq3_s.json",
+  "preset_name": "Dual P100 Tuned 256K",
+  "projection": true,
+  "ready_sha256": "9fb0e5716aefe9f884fec6752426373d290203aaea35376d828ce10af040fee8"
+}

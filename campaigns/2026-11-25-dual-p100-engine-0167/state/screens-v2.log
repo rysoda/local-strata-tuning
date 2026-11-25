@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 209, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 162, in main
+    raise RuntimeError('Ambiguous/error run needs explicit review; refusing resume')
+RuntimeError: Ambiguous/error run needs explicit review; refusing resume

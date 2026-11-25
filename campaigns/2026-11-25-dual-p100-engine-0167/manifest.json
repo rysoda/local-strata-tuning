@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-25-dual-p100-engine-0167",
+  "title": "Dual P100 engine 0.1.67 upgrade and tuning",
+  "status": "complete",
+  "hardware": {
+    "gpu": [
+      "P100 16GB TCC GPU0 bab5c751",
+      "P100 16GB TCC GPU1 3b23cf72"
+    ],
+    "cpu": "Intel Core i5-11400F 6C/12T",
+    "ram_gib": 63.89,
+    "pcie": "PCIe 3.0 x8/x8; GTX1080Ti display card excluded"
+  },
+  "software": {
+    "engine": "0.1.67 CUDA12; separate 0.1.59 upgrade references",
+    "control": "0.1.68",
+    "betterbench": "0.6.1",
+    "os": "Windows11 26300; NVIDIA576.57"
+  },
+  "model": {
+    "name": "qwen3.8-flash-next-iq3_s",
+    "context": 262144,
+    "kv": "int8",
+    "kv_resident": 32768
+  },
+  "workload": "../../workloads/betterbench-16k.json",
+  "report": "REPORT.md",
+  "state": "state/queue-state.json",
+  "completed_phase": "complete",
+  "completed_benchmarks": 16,
+  "rejected_configurations": 0,
+  "recommended_profile": "recommended.json",
+  "resume_script": "scripts/run.py",
+  "pause_file": "state/STOP",
+  "related_campaigns": [
+    "2026-11-13-dual-p100-decode-tuning"
+  ],
+  "reviewed_run_pauses": 2
+}

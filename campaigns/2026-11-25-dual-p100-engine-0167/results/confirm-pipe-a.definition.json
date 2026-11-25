@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--prefill-pipe",
+    "1",
+    "--prompt-cache-spread"
+  ],
+  "config": {
+    "prompt_cache_spread": true
+  }
+}

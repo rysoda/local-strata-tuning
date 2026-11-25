@@ -1,0 +1,596 @@
+{
+  "key_unchanged": true,
+  "health": {
+    "status": "ok",
+    "max_context": 262144,
+    "model": "qwen3.8-flash-next-iq3_s",
+    "family": null,
+    "images": true,
+    "api_key": true,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "qwen3.8-flash-next-iq3_s",
+        "object": "model",
+        "created": 1795623390,
+        "owned_by": "strata",
+        "status": {
+          "value": "loaded"
+        },
+        "max_model_len": 262144,
+        "context_length": 262144,
+        "max_context_length": 262144,
+        "limit": {
+          "context": 262144,
+          "output": 262136
+        },
+        "meta": {
+          "n_ctx": 262144,
+          "llamaswap": {
+            "max_output_tokens": 262136
+          }
+        },
+        "architecture": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "engine": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "max_context": 262144,
+      "images": true,
+      "gen": 1,
+      "version": "0.1.67",
+      "logit_bias": 1,
+      "context": 262144,
+      "kv": "int8",
+      "kv_resident": 32768,
+      "expert_slots": 11757,
+      "experts": 24576,
+      "expert_cache_mib": 22727,
+      "expert_slots_primary": 6671,
+      "expert_cache_primary_mib": 12287,
+      "spec": 6,
+      "mtp_max": 4,
+      "lookup": 3,
+      "vram_free_mib": 867,
+      "cvec": "project:4-44",
+      "arena_mib": 47962,
+      "pool_workers": 5,
+      "pcie_frac": "0.20",
+      "spec_min_p": "0.50",
+      "conversation_cache_mib": 0,
+      "conversation_cache_slots": 4,
+      "conversation_cache_min_free_mib": 2560,
+      "conversation_cache_min_tokens": 0,
+      "tail_role_token": -1,
+      "vram_elastic": 0,
+      "prefill_cap": 8192,
+      "prefill_stages": 2,
+      "stream_all_min": 3072,
+      "prefill_pipe": 1,
+      "engine": "0.1.67",
+      "drafting": "mtp",
+      "drafting_note": ""
+    },
+    "live": {
+      "state": "idle",
+      "queued": 0,
+      "phase": null,
+      "prompt_tokens": null,
+      "prompt_read": null,
+      "prompt_total": null,
+      "generated": null,
+      "max_tokens": null,
+      "elapsed_s": null,
+      "tok_s": null,
+      "tok_s_mean": null,
+      "prefill_tok_s_mean": null,
+      "reused": null,
+      "tok_s_window_s": null
+    },
+    "requests": [
+      {
+        "id": "bbde0c33e3b8",
+        "projection": true,
+        "time": 1795623391.0732226,
+        "duration_s": 0.8,
+        "finish": "length",
+        "gen": 1,
+        "prompt_tokens": 53,
+        "reused": 0,
+        "output_tokens": 1,
+        "first_engine_token_s": 0.786,
+        "prompt_total": 53,
+        "prompt_read": 53,
+        "reasoning_recoveries": 0,
+        "reasoning_repeat_coverage": 0.0,
+        "engine_generated": 1,
+        "prompt_ms": 748.8,
+        "decode_ms": 35.0,
+        "decode_tok_s": null,
+        "hit_rate": 0.76,
+        "pcie_share": 0.0,
+        "ram_blobs": 0,
+        "file_blobs": 0,
+        "file_mb": 0,
+        "drafts_offered": 0,
+        "drafts_accepted": 0
+      }
+    ],
+    "conversation_cache": {
+      "enabled": false,
+      "budget_mib": 0,
+      "slots": 4,
+      "parked": 0,
+      "bytes": 0,
+      "evictions": 0,
+      "parks": 0,
+      "restores": 0,
+      "last_event": null,
+      "last_tokens": null,
+      "last_at": null,
+      "refused": {},
+      "refused_total": 0,
+      "last_refused": null,
+      "requests": 1,
+      "requests_reused": 0,
+      "reused_tokens": 0,
+      "prompt_tokens": 53,
+      "last_reused": 0,
+      "last_prompt": 53
+    },
+    "requests_kept": 1,
+    "totals": {
+      "since": 1795623390.726378,
+      "requests": 1,
+      "prompt_tokens": 53,
+      "reused": 0,
+      "output_tokens": 1,
+      "prompt_ms": 748.8,
+      "decode_ms": 35.0,
+      "drafts_offered": 0,
+      "drafts_accepted": 0
+    },
+    "hardware": {
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla P100-PCIE-16GB",
+          "util": 0,
+          "mem_used": 16410542080,
+          "mem_total": 17179869184,
+          "temp": 53,
+          "power": 40.863,
+          "power_limit": 250.0,
+          "pcie_gen": 3,
+          "pcie_gen_max": 3,
+          "pcie_width": 8,
+          "pcie_width_max": 16,
+          "pcie_rx_mb": 0.146484375,
+          "pcie_tx_mb": 2.83203125,
+          "pcie_own_gen": null,
+          "pcie_path": null
+        },
+        {
+          "index": 1,
+          "name": "Tesla P100-PCIE-16GB",
+          "util": 0,
+          "mem_used": 16051994624,
+          "mem_total": 17179869184,
+          "temp": 54,
+          "power": 37.38,
+          "power_limit": 250.0,
+          "pcie_gen": 3,
+          "pcie_gen_max": 3,
+          "pcie_width": 8,
+          "pcie_width_max": 16,
+          "pcie_rx_mb": 1.513671875,
+          "pcie_tx_mb": 0.634765625,
+          "pcie_own_gen": null,
+          "pcie_path": null
+        }
+      ],
+      "gpu_util": 0.0,
+      "gpu_mem_used": 32462536704,
+      "gpu_mem_total": 34359738368,
+      "gpu_temp": 54,
+      "gpu_power": 78.243,
+      "gpu_power_limit": 500.0,
+      "gpu_pcie_gen": 3,
+      "gpu_pcie_gen_max": 3,
+      "gpu_pcie_width": 8,
+      "gpu_pcie_width_max": 16,
+      "gpu_pcie_rx_mb": 1.66015625,
+      "gpu_pcie_tx_mb": 3.466796875,
+      "gpu_pcie_bottleneck": {
+        "card": 0,
+        "gen": 3,
+        "gen_max": 3,
+        "width": 8,
+        "width_max": 16
+      },
+      "cpu": 5.8,
+      "ram_used": 63743705088,
+      "ram_total": 68602007552,
+      "disk_read_mb": 0.04524901596217219,
+      "disk_write_mb": 0.1357470478865166,
+      "tok_s": 0.0,
+      "tok_s_mean": 0,
+      "prefill_tok_s_mean": 0.0
+    },
+    "hardware_static": {
+      "gpu_name": "Tesla P100-PCIE-16GB + Tesla P100-PCIE-16GB",
+      "gpu_vram_total_mib": null,
+      "gpu_count": 2,
+      "gpu_note": null,
+      "cpu_name": "11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz",
+      "cores": 6,
+      "threads": 12,
+      "sockets": 1,
+      "numa_nodes": 1,
+      "psutil": true
+    },
+    "history": {
+      "gpu_util": [
+        3.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gpu_mem_used": [
+        32124895232,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704,
+        32462536704
+      ],
+      "gpu_temp": [
+        54,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        54,
+        54,
+        54,
+        55,
+        54,
+        54,
+        54,
+        54,
+        54
+      ],
+      "gpu_power": [
+        83.13,
+        86.03,
+        85.56,
+        85.56,
+        85.58,
+        85.59,
+        85.58,
+        85.56,
+        85.59,
+        85.58,
+        85.59,
+        85.56,
+        85.56,
+        85.58,
+        85.31,
+        85.59,
+        85.32,
+        77.97,
+        77.75,
+        78.24
+      ],
+      "gpu_pcie_rx_mb": [
+        0.1,
+        1.66,
+        0.15,
+        1.46,
+        0.15,
+        1.03,
+        1.61,
+        0.15,
+        0.39,
+        2.25,
+        2.78,
+        0.1,
+        0.1,
+        2.15,
+        0.1,
+        2.49,
+        0.05,
+        0.1,
+        0.1,
+        1.66
+      ],
+      "cpu": [
+        0.0,
+        22.0,
+        5.1,
+        4.4,
+        3.7,
+        3.6,
+        3.7,
+        4.9,
+        4.4,
+        5.7,
+        5.2,
+        5.3,
+        4.9,
+        4.5,
+        5.2,
+        4.6,
+        4.4,
+        6.9,
+        5.6,
+        5.8
+      ],
+      "ram_used": [
+        63522152448,
+        63754338304,
+        63752237056,
+        63750361088,
+        63751647232,
+        63749844992,
+        63750836224,
+        63751589888,
+        63750430720,
+        63744020480,
+        63749201920,
+        63749529600,
+        63740768256,
+        63748493312,
+        63749107712,
+        63749087232,
+        63747194880,
+        63752437760,
+        63744143360,
+        63743705088
+      ],
+      "disk_read_mb": [
+        null,
+        4.28,
+        0.11,
+        0.19,
+        0.04,
+        0.41,
+        0.1,
+        0.05,
+        0.03,
+        0.04,
+        0.07,
+        0.03,
+        0.04,
+        0.03,
+        0.03,
+        0.04,
+        0.03,
+        0.59,
+        0.08,
+        0.05
+      ],
+      "tok_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prefill_tok_s_mean": [
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "time": 1795623423.713718
+  },
+  "unauthenticated_models_status": 401,
+  "chat": {
+    "id": "chatcmpl-e4fcbd6cee5e4148a73d1875",
+    "object": "chat.completion",
+    "created": 1795623423,
+    "model": "qwen3.8-flash-next-iq3_s",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "OK",
+          "reasoning_content": "We need to respond to user: \"Reply with just OK.\" Need final just OK. Ensure no extra.\n"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 57,
+      "completion_tokens": 27,
+      "total_tokens": 84,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 24
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 57,
+      "prompt_ms": 611.8,
+      "prompt_per_token_ms": 10.733,
+      "prompt_per_second": 93.2,
+      "predicted_n": 27,
+      "predicted_ms": 498.0,
+      "predicted_per_token_ms": 18.444,
+      "predicted_per_second": 54.2,
+      "draft_n": 23,
+      "draft_n_accepted": 18
+    }
+  },
+  "tool_call": {
+    "id": "chatcmpl-a6f3d494ad374cba9a72ac68",
+    "object": "chat.completion",
+    "created": 1795623424,
+    "model": "qwen3.8-flash-next-iq3_s",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "reasoning_content": "The user wants me to look up issue 42. I should make the tool call.\n",
+          "tool_calls": [
+            {
+              "id": "call_65f79711838548d984568e03",
+              "type": "function",
+              "function": {
+                "name": "lookup_issue",
+                "arguments": "{\"issue_id\":42}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 321,
+      "completion_tokens": 51,
+      "total_tokens": 372,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 21
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 321,
+      "prompt_ms": 2477.8,
+      "prompt_per_token_ms": 7.719,
+      "prompt_per_second": 129.6,
+      "predicted_n": 51,
+      "predicted_ms": 747.0,
+      "predicted_per_token_ms": 14.647,
+      "predicted_per_second": 68.3,
+      "draft_n": 39,
+      "draft_n_accepted": 36
+    }
+  },
+  "processes": [
+    {
+      "ProcessId": 3476,
+      "ParentProcessId": 12492,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\python\\python.exe\" -m strata_control.runtime --host launch-dual-p100-tuned-256k --shutdown-timeout 30 --startup-wait 948"
+    },
+    {
+      "ProcessId": 11388,
+      "ParentProcessId": 3476,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\python\\python.exe\" -m serve.server --engine strata --config \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\launch\\dual-p100-tuned-256k.json\" --host 0.0.0.0 --port 8080 --parallel 1 --ready-file \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\runtime\\launch-dual-p100-tuned-256k-3edacb2770894b088d3c50ac6f8f4045.ready.json\" --shutdown-timeout 30.0 --owner-fd 0"
+    },
+    {
+      "ProcessId": 13436,
+      "ParentProcessId": 11388,
+      "Name": "strata-vision.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.55-windows-x86_64-cuda-cuda12\\strata-vision.exe\" --mmproj C:\\Strata-data\\models\\mmproj-Qwen3.8-Flash-Next-BF16.gguf --model C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf --threads 6 --max-tokens 300"
+    },
+    {
+      "ProcessId": 6576,
+      "ParentProcessId": 11388,
+      "Name": "strata.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.67-windows-x86_64-cuda-cuda12\\strata.exe\" --serve --pack C:\\Strata-data\\packs\\iq3_s --native C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf --ple-gguf C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf --expert-profile \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.57\\data\\expert-profile.bin\" --expert-cache auto --mtp C:\\Strata-data\\mtp\\rt --max-context 262144 --kv int8 --vision --control-vector-scaled \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.57\\data\\experimental-speed-projection\\Qwen3.8-Flash-Next-experimental-speed-projection.gguf:1.0\" --control-vector-layer-range 4 44 --cvec-mode project --cvec-dir per-layer --adapt-every 1 --kv-resident 32768 --layer-split 24 --pipeline-windows 2 --pool-tasks 36 --prefill auto --prefill-pipe 1 --prompt-cache-spread --spec 4 --spec-min-p 0.5 --trim-stage-weights --vram-reserve-later-mib 896 --vram-reserve-mib 640"
+    },
+    {
+      "ProcessId": 8556,
+      "ParentProcessId": 14236,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" campaigns/2026-11-25-dual-p100-engine-0167/scripts/validate_deployment.py"
+    }
+  ]
+}

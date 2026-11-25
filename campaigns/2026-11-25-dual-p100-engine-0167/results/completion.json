@@ -1,0 +1,54 @@
+{
+  "finished": "2026-11-25 17:19:40",
+  "completed_benchmarks": 16,
+  "selected_run": "confirm-pipe-b",
+  "test_processes_stopped": true,
+  "native_user_deployment_running": true,
+  "native_ui_attached_without_restart": true,
+  "processes": [
+    {
+      "ProcessId": 3476,
+      "ParentProcessId": 12492,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\python\\python.exe\" -m strata_control.runtime --host launch-dual-p100-tuned-256k --shutdown-timeout 30 --startup-wait 948"
+    },
+    {
+      "ProcessId": 11388,
+      "ParentProcessId": 3476,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\python\\python.exe\" -m serve.server --engine strata --config \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\launch\\dual-p100-tuned-256k.json\" --host 0.0.0.0 --port 8080 --parallel 1 --ready-file \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\runtime\\launch-dual-p100-tuned-256k-3edacb2770894b088d3c50ac6f8f4045.ready.json\" --shutdown-timeout 30.0 --owner-fd 0"
+    },
+    {
+      "ProcessId": 13436,
+      "ParentProcessId": 11388,
+      "Name": "strata-vision.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.55-windows-x86_64-cuda-cuda12\\strata-vision.exe\" --mmproj C:\\Strata-data\\models\\mmproj-Qwen3.8-Flash-Next-BF16.gguf --model C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf --threads 6 --max-tokens 300"
+    },
+    {
+      "ProcessId": 6576,
+      "ParentProcessId": 11388,
+      "Name": "strata.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.67-windows-x86_64-cuda-cuda12\\strata.exe\" --serve --pack C:\\Strata-data\\packs\\iq3_s --native C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf --ple-gguf C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf --expert-profile \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.57\\data\\expert-profile.bin\" --expert-cache auto --mtp C:\\Strata-data\\mtp\\rt --max-context 262144 --kv int8 --vision --control-vector-scaled \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.57\\data\\experimental-speed-projection\\Qwen3.8-Flash-Next-experimental-speed-projection.gguf:1.0\" --control-vector-layer-range 4 44 --cvec-mode project --cvec-dir per-layer --adapt-every 1 --kv-resident 32768 --layer-split 24 --pipeline-windows 2 --pool-tasks 36 --prefill auto --prefill-pipe 1 --prompt-cache-spread --spec 4 --spec-min-p 0.5 --trim-stage-weights --vram-reserve-later-mib 896 --vram-reserve-mib 640"
+    },
+    {
+      "ProcessId": 10116,
+      "ParentProcessId": 3796,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\terminal\\current\\python\\python.exe\"  \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\terminal\\current\\strata.py\" launch --preset \"Dual P100 Tuned 256K\""
+    },
+    {
+      "ProcessId": 2064,
+      "ParentProcessId": 10116,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\python\\python.exe\" \"C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\strata.py\" launch --preset \"Dual P100 Tuned 256K\""
+    },
+    {
+      "ProcessId": 11008,
+      "ParentProcessId": 6444,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\John Doe\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" campaigns/2026-11-25-dual-p100-engine-0167/scripts/finish.py"
+    }
+  ],
+  "original_key_startup_selector_preserved": true,
+  "software_hashes_model_metadata_unchanged": true
+}

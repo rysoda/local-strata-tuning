@@ -2,6 +2,8 @@
 
 [Campaign index](../../README.md) · [Full report](REPORT.md) · [Manifest](manifest.json) · [Research/plan](PLAN.md) · [Work log](NOTES.md) · [Every attempt](RESULTS.md)
 
+**Historical engine0.1.59 recommendation.** Current native default was subsequently upgraded/retuned on0.1.67: [new recommendation](../2026-11-25-dual-p100-engine-0167/README.md). This completed campaign and its launcher remain historical0.1.59 evidence.
+
 **Selected: balanced 24/24 split + pipeline windows 2, MTP on the last card.** Two P100 16GB TCC, PCIe 3 x8/x8, installed engine 0.1.59 / Control 0.1.57. IQ3_S, **262144 context**, int8 KV, full experts and reasoning retained. Reserves remain 640/896 MiB; no projection in the recommendation. No software upgrade or weight conversion.
 
 | Nearby confirmations | Decode tok/s | Prefill tok/s |
@@ -19,7 +21,9 @@ Double-click [Run-Dual-P100-Tuned.cmd](../../launchers/Run-Dual-P100-Tuned.cmd),
 
 `python tools/launch.py 2026-11-13-dual-p100-decode-tuning --check`
 
-Launcher binds localhost:8080 and refuses an occupied port. It resolves credentials privately and disables presets. Original installed profile and boot launcher remain unchanged; **Startup still uses the old settings**. See NOTES.md for separately running deployment status.
+This scientific launcher binds localhost:8080, has no projection and refuses an occupied port. It resolves credentials privately and disables presets. Original installed model profile remains unchanged.
+
+**Normal launch and Startup now use native `strata launch`**, automatically selecting **Dual P100 Tuned 256K** in a new PowerShell window. Native UI replaces the separate server/dashboard wrappers. All-interface binding, usual key, existing projection and tuned24/24 + pipeline2 retained. The installed model base was updated with a private original backup; inference stays on engine0.1.59, while native serving uses already-installed Control0.1.68. No new benchmark/quality claim. See [boot deployment](BOOT_UPDATE.md) and NOTES.md for setup, validation and rollback.
 
 ## Restart and privacy
 

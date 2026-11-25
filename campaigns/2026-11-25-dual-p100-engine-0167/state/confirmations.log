@@ -1,0 +1,10 @@
+confirm-pipe-a {"decode": 47.887392516690376, "prefill": 420.04850210081804, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+Traceback (most recent call last):
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 227, in <module>
+    
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 218, in main
+    sampler.wait(timeout=15)
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 117, in inspect
+    if run['phase'] != 'complete' or not run['metrics']['valid']:
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Invalid/incomplete benchmark confirm-new-reference: sanity-failed

@@ -1,0 +1,392 @@
+{
+  "checks": [
+    {
+      "name": "stable-unique",
+      "expected": {
+        "result": [
+          3,
+          1,
+          2,
+          4
+        ]
+      },
+      "started": "2026-11-25 16:22:02",
+      "response": {
+        "id": "chatcmpl-01aa28493723498a8d900b13",
+        "object": "chat.completion",
+        "created": 1795620122,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"result\":[3,1,2,4]}",
+              "reasoning_content": "We need answer user: \"Implement stable unique mentally for [3,1,3,2,1,4,2]. Return only a JSON object with key result containing the output list.\"\n\nNeed produce final only JSON object. Need understand \"stable unique mentally\" likely stable unique preserving first occurrence order. Input [3,1,3,2,1,4,2] -> unique stable: [3,1,2,4]. Need return {\"result\":[3,1,2,4]}. Ensure only JSON object.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 85,
+          "completion_tokens": 125,
+          "total_tokens": 210,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 112
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 85,
+          "prompt_ms": 1317.8,
+          "prompt_per_token_ms": 15.504,
+          "prompt_per_second": 64.5,
+          "predicted_n": 125,
+          "predicted_ms": 2378.1,
+          "predicted_per_token_ms": 19.025,
+          "predicted_per_second": 52.6,
+          "draft_n": 122,
+          "draft_n_accepted": 82
+        }
+      },
+      "passed": true,
+      "elapsed_s": 3.764999999999418
+    },
+    {
+      "name": "python-alias-trace",
+      "expected": {
+        "a": [
+          1,
+          2,
+          3
+        ],
+        "b": [
+          1,
+          2
+        ],
+        "c": [
+          1,
+          2,
+          3
+        ]
+      },
+      "started": "2026-11-25 16:22:06",
+      "response": {
+        "id": "chatcmpl-9c742306a1f14812a4fd0ff0",
+        "object": "chat.completion",
+        "created": 1795620126,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"a\":[1,2,3],\"b\":[1,2],\"c\":[1,2,3]}",
+              "reasoning_content": "We need answer user's request. Need produce final only JSON with keys a,b,c. Need determine Python: a=[1,2]; b=a[:] creates shallow copy list [1,2]; c=a references same list as a. c.append(3) mutates list referenced by a and c. b remains [1,2]. So JSON: {\"a\":[1,2,3],\"b\":[1,2],\"c\":[1,2,3]}. Ensure only JSON.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 91,
+          "completion_tokens": 127,
+          "total_tokens": 218,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 102
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 91,
+          "prompt_ms": 1309.0,
+          "prompt_per_token_ms": 14.385,
+          "prompt_per_second": 69.5,
+          "predicted_n": 127,
+          "predicted_ms": 2276.9,
+          "predicted_per_token_ms": 17.928,
+          "predicted_per_second": 55.8,
+          "draft_n": 106,
+          "draft_n_accepted": 80
+        }
+      },
+      "passed": true,
+      "elapsed_s": 3.625
+    },
+    {
+      "name": "binary-search-trace",
+      "expected": {
+        "left": 1,
+        "right": 4
+      },
+      "started": "2026-11-25 16:22:10",
+      "response": {
+        "id": "chatcmpl-0cf708fd53264d56901e5bc4",
+        "object": "chat.completion",
+        "created": 1795620130,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"left\":1,\"right\":4}",
+              "reasoning_content": "We need answer user's request. Need produce final only JSON with keys left and right. Need compute bisect_left and bisect_right insertion indexes for 3 in sorted list [1,3,3,3,8]. Python bisect_left returns first index where 3 can be inserted to maintain sorted order, before existing 3s: index 1. bisect_right returns after existing 3s: index 4. Output only JSON: {\"left\":1,\"right\":4}. Ensure no extra.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 91,
+          "completion_tokens": 118,
+          "total_tokens": 209,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 107
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 91,
+          "prompt_ms": 1315.3,
+          "prompt_per_token_ms": 14.454,
+          "prompt_per_second": 69.2,
+          "predicted_n": 118,
+          "predicted_ms": 2275.6,
+          "predicted_per_token_ms": 19.285,
+          "predicted_per_second": 51.9,
+          "draft_n": 109,
+          "draft_n_accepted": 75
+        }
+      },
+      "passed": true,
+      "elapsed_s": 3.610000000000582
+    },
+    {
+      "name": "tool-call",
+      "expected": null,
+      "started": "2026-11-25 16:22:13",
+      "response": {
+        "id": "chatcmpl-2f7b4423a03040e489ce43ff",
+        "object": "chat.completion",
+        "created": 1795620133,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": null,
+              "reasoning_content": "We need to respond to user: \"Use lookup_issue to retrieve issue 42. Do not invent its contents; make the tool call now.\" Need call lookup_issue issue_id 42. Then final likely report result.\n",
+              "tool_calls": [
+                {
+                  "id": "call_a711ddc0d0b447f1b90dd6c6",
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_issue",
+                    "arguments": "{\"issue_id\":42}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 321,
+          "completion_tokens": 78,
+          "total_tokens": 399,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 48
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 321,
+          "prompt_ms": 2319.5,
+          "prompt_per_token_ms": 7.226,
+          "prompt_per_second": 138.4,
+          "predicted_n": 78,
+          "predicted_ms": 1190.7,
+          "predicted_per_token_ms": 15.265,
+          "predicted_per_second": 65.5,
+          "draft_n": 64,
+          "draft_n_accepted": 53
+        }
+      },
+      "passed": true,
+      "elapsed_s": 3.514999999999418
+    },
+    {
+      "name": "recall-32000",
+      "expected": {
+        "KEY_1": "CEDAR-731",
+        "KEY_2": "MAPLE-284",
+        "KEY_3": "BIRCH-956"
+      },
+      "started": "2026-11-25 16:22:17",
+      "response": {
+        "id": "chatcmpl-0d6c2fc5c9854088a4db8a35",
+        "object": "chat.completion",
+        "created": 1795620137,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"KEY_1\": \"CEDAR-731\",\n  \"KEY_2\": \"MAPLE-284\",\n  \"KEY_3\": \"BIRCH-956\"\n}",
+              "reasoning_content": "We need answer user's request. Need parse document retrieval sanity check. User provided long text with records: \"The recorded value of KEY_1 is CEDAR-731.\" then later \"The recorded value of KEY_2 is MAPLE-284.\" then later \"The recorded value of KEY_3 is BIRCH-956.\" They ask return only three recorded KEY values as JSON object. Need final exactly JSON object with keys KEY_1, KEY_2, KEY_3 and values. Ensure no extra text. Need maybe consider if there are other KEY values? Only three. Need output {\"KEY_1\":\"CEDAR-731\",\"KEY_2\":\"MAPLE-284\",\"KEY_3\":\"BIRCH-956\"}.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 32151,
+          "completion_tokens": 216,
+          "total_tokens": 32367,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 165
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 32151,
+          "prompt_ms": 59520.4,
+          "prompt_per_token_ms": 1.851,
+          "prompt_per_second": 540.2,
+          "predicted_n": 216,
+          "predicted_ms": 3927.7,
+          "predicted_per_token_ms": 18.184,
+          "predicted_per_second": 55.0,
+          "draft_n": 186,
+          "draft_n_accepted": 141
+        }
+      },
+      "passed": true,
+      "elapsed_s": 63.5,
+      "input_content_tokens": 32099
+    },
+    {
+      "name": "recall-119000",
+      "expected": {
+        "KEY_1": "CEDAR-731",
+        "KEY_2": "MAPLE-284",
+        "KEY_3": "BIRCH-956"
+      },
+      "started": "2026-11-25 16:23:21",
+      "response": {
+        "id": "chatcmpl-b384b59833404739a777918c",
+        "object": "chat.completion",
+        "created": 1795620201,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"KEY_1\": \"CEDAR-731\",\n  \"KEY_2\": \"MAPLE-284\",\n  \"KEY_3\": \"BIRCH-956\"\n}",
+              "reasoning_content": "We need answer user's request. Need parse document retrieval sanity check. User provided huge text with records: \"The recorded value of KEY_1 is CEDAR-731.\" then later \"The recorded value of KEY_2 is MAPLE-284.\" then later \"The recorded value of KEY_3 is BIRCH-956.\" Need return only three recorded KEY values as JSON object. Exactly JSON object with keys KEY_1, KEY_2, KEY_3 and values. Need ensure no extra text. Final: {\"KEY_1\":\"CEDAR-731\",\"KEY_2\":\"MAPLE-284\",\"KEY_3\":\"BIRCH-956\"}. Need maybe only JSON. Ensure valid.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 119151,
+          "completion_tokens": 209,
+          "total_tokens": 119360,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 158
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 119151,
+          "prompt_ms": 193184.0,
+          "prompt_per_token_ms": 1.621,
+          "prompt_per_second": 616.8,
+          "predicted_n": 209,
+          "predicted_ms": 3906.2,
+          "predicted_per_token_ms": 18.69,
+          "predicted_per_second": 53.5,
+          "draft_n": 188,
+          "draft_n_accepted": 132
+        }
+      },
+      "passed": true,
+      "elapsed_s": 197.1869999999999,
+      "input_content_tokens": 119099
+    },
+    {
+      "name": "recall-above-128k",
+      "input_content_tokens": 230094,
+      "expected": {
+        "KEY_1": "ALDER-628",
+        "KEY_2": "ASPEN-419",
+        "KEY_3": "WILLOW-853"
+      },
+      "prompt_sha256": "644207de3bad9fbc3178da68131028274191a5fad62ca3ca80272406b27a0b1e",
+      "passed": true,
+      "response": {
+        "id": "chatcmpl-0107781e759c42bb8187662a",
+        "object": "chat.completion",
+        "created": 1795620399,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"KEY_1\": \"ALDER-628\",\n  \"KEY_2\": \"ASPEN-419\",\n  \"KEY_3\": \"WILLOW-853\"\n}",
+              "reasoning_content": "We need answer user's request. Need parse document retrieval sanity check. User provided huge text with statements:\n\"The recorded value of KEY_1 is ALDER-628.\"\n...\n\"The recorded value of KEY_2 is ASPEN-419.\"\n...\n\"The recorded value of KEY_3 is WILLOW-853.\"\nNeed return only three recorded KEY values as JSON object. Exactly JSON object with keys KEY_1, KEY_2, KEY_3 and values. Need final only JSON. Ensure no extra.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 230146,
+          "completion_tokens": 167,
+          "total_tokens": 230313,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 116
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 230146,
+          "prompt_ms": 386205.4,
+          "prompt_per_token_ms": 1.678,
+          "prompt_per_second": 595.9,
+          "predicted_n": 167,
+          "predicted_ms": 3207.2,
+          "predicted_per_token_ms": 19.205,
+          "predicted_per_second": 52.1,
+          "draft_n": 159,
+          "draft_n_accepted": 108
+        }
+      },
+      "elapsed_s": 389.625
+    }
+  ],
+  "passed": 7,
+  "total": 7
+}

@@ -1,0 +1,357 @@
+{
+  "phase": "error",
+  "current": "confirm-new-reference",
+  "runs": {
+    "original-projected": {
+      "phase": "complete",
+      "server_pid": 5408,
+      "started": "2026-11-25 14:25:14",
+      "benchmark_pid": 7812,
+      "metrics": {
+        "decode": 44.81509441925739,
+        "prefill": 343.3507678256802,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 14:38:26",
+      "hardware": {
+        "0": {
+          "max_temp_c": 74.0,
+          "min_free_mib": 496.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 74.0,
+          "min_free_mib": 704.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "old-full-screen": {
+      "phase": "complete",
+      "server_pid": 9880,
+      "started": "2026-11-25 14:40:11",
+      "benchmark_pid": 5736,
+      "metrics": {
+        "decode": 46.460144031051136,
+        "prefill": 346.9043128072301,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 14:49:38",
+      "hardware": {
+        "0": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 498.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 708.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "new-full": {
+      "phase": "complete",
+      "server_pid": 5104,
+      "started": "2026-11-25 14:49:52",
+      "benchmark_pid": 7424,
+      "metrics": {
+        "decode": 52.92884929007446,
+        "prefill": 391.8910140107065,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 14:58:20",
+      "hardware": {
+        "0": {
+          "max_temp_c": 73.0,
+          "min_free_mib": 548.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 974.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "mtp-first": {
+      "phase": "complete",
+      "server_pid": 10268,
+      "started": "2026-11-25 14:58:34",
+      "benchmark_pid": 13788,
+      "metrics": {
+        "decode": 42.51681273324745,
+        "prefill": 390.74772430729297,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 15:07:04",
+      "hardware": {
+        "0": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 530.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 69.0,
+          "min_free_mib": 990.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "pattn": {
+      "phase": "complete",
+      "server_pid": 15076,
+      "started": "2026-11-25 15:07:18",
+      "benchmark_pid": 3976,
+      "metrics": {
+        "decode": 48.548483161904755,
+        "prefill": 400.5658062405914,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 15:15:35",
+      "hardware": {
+        "0": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 548.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 74.0,
+          "min_free_mib": 974.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "downws": {
+      "phase": "complete",
+      "server_pid": 6148,
+      "started": "2026-11-25 15:15:49",
+      "benchmark_pid": 10776,
+      "metrics": {
+        "decode": 50.796743153643625,
+        "prefill": 391.6012729704413,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 15:24:02",
+      "hardware": {
+        "0": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 548.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 976.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "prefill-pipe": {
+      "phase": "complete",
+      "server_pid": 4376,
+      "started": "2026-11-25 15:24:16",
+      "benchmark_pid": 13316,
+      "metrics": {
+        "decode": 56.508161408933745,
+        "prefill": 420.07834545061195,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 15:32:09",
+      "hardware": {
+        "0": {
+          "max_temp_c": 74.0,
+          "min_free_mib": 554.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 982.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "cpu-share": {
+      "phase": "complete",
+      "server_pid": 7212,
+      "started": "2026-11-25 15:32:22",
+      "benchmark_pid": 8604,
+      "metrics": {
+        "decode": 50.202218138494,
+        "prefill": 382.65574198339715,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 15:40:39",
+      "hardware": {
+        "0": {
+          "max_temp_c": 74.0,
+          "min_free_mib": 547.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 973.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "full-pin": {
+      "phase": "complete",
+      "server_pid": 6264,
+      "started": "2026-11-25 15:40:53",
+      "benchmark_pid": 7660,
+      "metrics": {
+        "decode": 47.70178700685152,
+        "prefill": 407.42483374650556,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 15:48:53",
+      "hardware": {
+        "0": {
+          "max_temp_c": 74.0,
+          "min_free_mib": 545.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 76.0,
+          "min_free_mib": 975.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "combo-pipe-pattn": {
+      "phase": "complete",
+      "server_pid": 3248,
+      "started": "2026-11-25 15:49:39",
+      "benchmark_pid": 7308,
+      "metrics": {
+        "decode": 47.6319014464718,
+        "prefill": 427.84989587860673,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 15:57:42",
+      "hardware": {
+        "0": {
+          "max_temp_c": 73.0,
+          "min_free_mib": 552.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 982.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "pooldep-off": {
+      "phase": "complete",
+      "server_pid": 5136,
+      "started": "2026-11-25 15:57:56",
+      "benchmark_pid": 2680,
+      "metrics": {
+        "decode": 52.19744887848846,
+        "prefill": 391.5407585355332,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 16:05:50",
+      "hardware": {
+        "0": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 546.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 972.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "confirm-pipe-a": {
+      "phase": "complete",
+      "server_pid": 8088,
+      "started": "2026-11-25 16:06:44",
+      "benchmark_pid": 7636,
+      "metrics": {
+        "decode": 47.887392516690376,
+        "prefill": 420.04850210081804,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-11-25 16:14:11",
+      "hardware": {
+        "0": {
+          "max_temp_c": 73.0,
+          "min_free_mib": 552.0,
+          "thermal_active_samples": 0
+        },
+        "1": {
+          "max_temp_c": 75.0,
+          "min_free_mib": 978.0,
+          "thermal_active_samples": 0
+        }
+      },
+      "reviewed": true
+    },
+    "confirm-new-reference": {
+      "phase": "sanity-failed",
+      "server_pid": 9896,
+      "started": "2026-11-25 16:14:24",
+      "benchmark_pid": 15284,
+      "metrics": {
+        "decode": 52.02993039088572,
+        "prefill": 390.81054544212174,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "sanity_pid": 9648,
+      "cache_smoke": {
+        "passed": 1,
+        "total": 2
+      },
+      "sanity": {
+        "passed": 7,
+        "total": 7
+      },
+      "finished": "2026-11-25 16:34:22"
+    }
+  },
+  "supervisor_pid": 3040,
+  "updated": "2026-11-25 16:34:32",
+  "recovery": "Reviewed shared runtime/base name collision; preserved runtime and error checkpoint; restored byte-identical frozen projected base; future old-full-screen uses distinct ID.",
+  "error": "Invalid/incomplete benchmark confirm-new-reference: sanity-failed"
+}

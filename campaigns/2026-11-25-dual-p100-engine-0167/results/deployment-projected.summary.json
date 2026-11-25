@@ -1,0 +1,35 @@
+{
+  "phase": "complete",
+  "server_pid": 4092,
+  "started": "2026-11-25 17:07:11",
+  "benchmark_pid": 10012,
+  "metrics": {
+    "decode": 47.71693732845014,
+    "prefill": 418.8162376372402,
+    "decode_ok": 5,
+    "prefill_ok": 8,
+    "valid": true
+  },
+  "finished": "2026-11-25 17:14:35",
+  "hardware": {
+    "0": {
+      "max_temp_c": 73.0,
+      "min_free_mib": 552.0,
+      "thermal_active_samples": 0,
+      "benchmark_thermal_active_samples": 0,
+      "benchmark_max_temp_c": 73.0,
+      "quality_start": null,
+      "smoke_thermal_active_samples": 0
+    },
+    "1": {
+      "max_temp_c": 74.0,
+      "min_free_mib": 978.0,
+      "thermal_active_samples": 0,
+      "benchmark_thermal_active_samples": 0,
+      "benchmark_max_temp_c": 74.0,
+      "quality_start": null,
+      "smoke_thermal_active_samples": 0
+    }
+  },
+  "reviewed": true
+}

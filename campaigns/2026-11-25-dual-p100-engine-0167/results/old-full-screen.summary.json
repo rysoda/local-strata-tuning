@@ -1,0 +1,27 @@
+{
+  "phase": "complete",
+  "server_pid": 9880,
+  "started": "2026-11-25 14:40:11",
+  "benchmark_pid": 5736,
+  "metrics": {
+    "decode": 46.460144031051136,
+    "prefill": 346.9043128072301,
+    "decode_ok": 5,
+    "prefill_ok": 8,
+    "valid": true
+  },
+  "finished": "2026-11-25 14:49:38",
+  "hardware": {
+    "0": {
+      "max_temp_c": 75.0,
+      "min_free_mib": 498.0,
+      "thermal_active_samples": 0
+    },
+    "1": {
+      "max_temp_c": 75.0,
+      "min_free_mib": 708.0,
+      "thermal_active_samples": 0
+    }
+  },
+  "reviewed": true
+}

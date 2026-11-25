@@ -1,0 +1,8 @@
+old-full-screen {"decode": 46.460144031051136, "prefill": 346.9043128072301, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+new-full {"decode": 52.92884929007446, "prefill": 391.8910140107065, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+mtp-first {"decode": 42.51681273324745, "prefill": 390.74772430729297, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+pattn {"decode": 48.548483161904755, "prefill": 400.5658062405914, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+downws {"decode": 50.796743153643625, "prefill": 391.6012729704413, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+prefill-pipe {"decode": 56.508161408933745, "prefill": 420.07834545061195, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+cpu-share {"decode": 50.202218138494, "prefill": 382.65574198339715, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+full-pin {"decode": 47.70178700685152, "prefill": 407.42483374650556, "decode_ok": 5, "prefill_ok": 8, "valid": true}

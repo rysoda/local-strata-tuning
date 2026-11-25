@@ -1,0 +1,45 @@
+{
+  "phase": "complete",
+  "server_pid": 9896,
+  "started": "2026-11-25 16:14:24",
+  "benchmark_pid": 15284,
+  "metrics": {
+    "decode": 52.02993039088572,
+    "prefill": 390.81054544212174,
+    "decode_ok": 5,
+    "prefill_ok": 8,
+    "valid": true
+  },
+  "sanity_pid": 9648,
+  "cache_smoke": {
+    "passed": 1,
+    "total": 2
+  },
+  "sanity": {
+    "passed": 7,
+    "total": 7
+  },
+  "finished": "2026-11-25 16:34:22",
+  "cache_smoke_exclusion": "Invalid optional reuse expectation: prefix16075<16384 checkpoint interval, only an end snapshot; edited question falls before it. Raw1/2 result preserved. Core7/7 quality and valid speed measurements retained. Corrected future test uses36000-word prefix across two periodic checkpoints.",
+  "hardware": {
+    "0": {
+      "max_temp_c": 80.0,
+      "min_free_mib": 546.0,
+      "thermal_active_samples": 25,
+      "benchmark_thermal_active_samples": 0,
+      "benchmark_max_temp_c": 73.0,
+      "quality_start": "2026-11-25 16:22:02",
+      "smoke_thermal_active_samples": 25
+    },
+    "1": {
+      "max_temp_c": 79.0,
+      "min_free_mib": 972.0,
+      "thermal_active_samples": 4,
+      "benchmark_thermal_active_samples": 0,
+      "benchmark_max_temp_c": 74.0,
+      "quality_start": "2026-11-25 16:22:02",
+      "smoke_thermal_active_samples": 4
+    }
+  },
+  "reviewed": true
+}

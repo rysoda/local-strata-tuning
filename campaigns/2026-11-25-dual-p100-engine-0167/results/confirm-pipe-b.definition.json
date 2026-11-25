@@ -1,0 +1,13 @@
+{
+  "args": [
+    "--prefill-pipe",
+    "1",
+    "--prompt-cache-spread"
+  ],
+  "config": {
+    "prompt_cache_spread": true
+  },
+  "sanity": true,
+  "source_profile": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\baseline.json",
+  "source_profile_sha256": "014da3573c89da21b6b6a67bfe23f8b2497353d3d36ce11432739891ce54f216"
+}

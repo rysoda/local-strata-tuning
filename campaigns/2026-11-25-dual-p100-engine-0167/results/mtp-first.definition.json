@@ -1,0 +1,5 @@
+{
+  "env": {
+    "STRATA_MTP_STAGE0": "1"
+  }
+}

@@ -1,0 +1,11 @@
+original-projected {"decode": 44.81509441925739, "prefill": 343.3507678256802, "decode_ok": 5, "prefill_ok": 8, "valid": true}
+Traceback (most recent call last):
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 206, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 180, in main
+    idle(); verify_frozen()
+            ^^^^^^^^^^^^^^^
+  File "C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\scripts\run.py", line 74, in verify_frozen
+    raise RuntimeError('Frozen input changed: ' + row['path'])
+RuntimeError: Frozen input changed: C:\ai\tuning\campaigns\2026-11-25-dual-p100-engine-0167\configs\private\original-projected.json

@@ -1,0 +1,6 @@
+{
+  "base": "deployment-projected-base.json",
+  "projection": true,
+  "source_profile": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\deployment-projected-base.json",
+  "source_profile_sha256": "870156a4d8c39dc89d604b3801110a33a89c71e91cf3ca0a1523e12505c5dc14"
+}

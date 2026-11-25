@@ -1,0 +1,5 @@
+{
+  "env": {
+    "STRATA_PREFILL_CPU_SHARE_AUTO": "1"
+  }
+}

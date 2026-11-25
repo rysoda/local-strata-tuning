@@ -1,0 +1,151 @@
+{
+  "control": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68",
+  "engine": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.67-windows-x86_64-cuda-cuda12\\strata.exe",
+  "releases": [
+    {
+      "tag": "v0.2.21",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.21",
+      "published_at": "2026-11-24T10:10:03Z"
+    },
+    {
+      "tag": "v0.2.20",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.20",
+      "published_at": "2026-11-22T23:20:39Z"
+    },
+    {
+      "tag": "v0.2.19",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.19",
+      "published_at": "2026-11-22T11:38:49Z"
+    },
+    {
+      "tag": "v0.2.18",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.18",
+      "published_at": "2026-11-21T17:09:04Z"
+    },
+    {
+      "tag": "v0.2.17",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.17",
+      "published_at": "2026-11-20T08:24:35Z"
+    },
+    {
+      "tag": "v0.2.16",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.16",
+      "published_at": "2026-11-18T21:57:34Z"
+    },
+    {
+      "tag": "v0.2.15",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.15",
+      "published_at": "2026-11-16T09:22:29Z"
+    },
+    {
+      "tag": "v0.2.14",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.14",
+      "published_at": "2026-11-15T18:08:50Z"
+    },
+    {
+      "tag": "v0.2.13",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.13",
+      "published_at": "2026-11-09T12:46:51Z"
+    }
+  ],
+  "files": [
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.67-windows-x86_64-cuda-cuda12\\strata.exe",
+      "sha256": "2451769e298383957d19695fe60e65810a4397472347d2fa0ea4a81139691d41"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.59-windows-x86_64-cuda-cuda12\\strata.exe",
+      "sha256": "3fd830eae6276ab80c58471b3820003990a49338e5c8d501dc7c7598e200ba25"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\serve\\server.py",
+      "sha256": "06050f87bcce0ba59691388347717a6ae4e96269489e6cb9bddc980e8de99d7c"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.68\\serve\\runconfig.py",
+      "sha256": "a87c4595126390bd996f24433de50694e27c894ba40a525eea47f308da5807bb"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\BetterBench\\.venv\\Scripts\\betterbench.exe",
+      "sha256": "ab51967704e17cc7421c6e9dfbc05ff09d1f4f29c12256852ece6e9ee4386266"
+    },
+    {
+      "path": "C:\\ai\\tuning\\workloads\\betterbench-16k.json",
+      "sha256": "b331bc1efa6af1a41e22a220a1991346037f96bdedc679e9bf1c2fd5aebbd0c3"
+    }
+  ],
+  "model_files": [
+    {
+      "path": "C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf",
+      "size": 54817524224,
+      "mtime_ns": 1793097806997196900
+    },
+    {
+      "path": "C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf",
+      "size": 28800138432,
+      "mtime_ns": 1792704719386664400
+    }
+  ],
+  "originals": [
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\install\\strata-iq3_s.json",
+      "backup": "original-installed-model.json",
+      "sha256": "406929761e57f0e82f5ccfa80736987ac63122f7bdfc742374c8efacde5d1688"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\launch\\dual-p100-tuned-256k.json",
+      "backup": "original-native-runtime.json",
+      "sha256": "4b6d3cc61ca7b3eea4186435c8c0e4139c4ff52a9a467f8693edba1833acd483"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Roaming\\Strata\\launch-presets\\dual-p100-tuned-256k.json",
+      "backup": "original-native-preset.json",
+      "sha256": "9493d165e9f7bbd0d5a8956e7eee474c383a406083481cac6e7a34e245833d82"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\launch\\iq3_s-128k.json",
+      "backup": "original-launch-profile.json",
+      "sha256": "aeb3f384037b56a6c59fa38d9cf140d5d357d6e8dd7c2ec54a3503ba171d0262"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\strata-start.bat",
+      "backup": "original-startup.bat",
+      "sha256": "ec83bb1bba63c6767aaab1580e509438aa6ec3cb268950112c70daea9e70633d"
+    },
+    {
+      "path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\tuning\\Strata-Default.ps1",
+      "backup": "original-default.ps1",
+      "sha256": "08d78ccda434db47bfd664ee3e13fc45a3a7c373880c0779d781e58b5cb95b96"
+    }
+  ],
+  "baselines": [
+    {
+      "path": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\baseline.json",
+      "sha256": "014da3573c89da21b6b6a67bfe23f8b2497353d3d36ce11432739891ce54f216"
+    },
+    {
+      "path": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\old-full.json",
+      "sha256": "7b882229b29c35d95bc67d1e22c1282693d3f9a6a711dfb0ccd14c046d4be036"
+    },
+    {
+      "path": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\original-installed-model.json",
+      "sha256": "406929761e57f0e82f5ccfa80736987ac63122f7bdfc742374c8efacde5d1688"
+    },
+    {
+      "path": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\original-launch-profile.json",
+      "sha256": "aeb3f384037b56a6c59fa38d9cf140d5d357d6e8dd7c2ec54a3503ba171d0262"
+    },
+    {
+      "path": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\original-native-preset.json",
+      "sha256": "9493d165e9f7bbd0d5a8956e7eee474c383a406083481cac6e7a34e245833d82"
+    },
+    {
+      "path": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\original-native-runtime.json",
+      "sha256": "4b6d3cc61ca7b3eea4186435c8c0e4139c4ff52a9a467f8693edba1833acd483"
+    },
+    {
+      "path": "C:\\ai\\tuning\\campaigns\\2026-11-25-dual-p100-engine-0167\\configs\\private\\original-projected.json",
+      "sha256": "1a34b394bd2075e25589c84f08cd2c43a1c6e6eae06f9193dbb5451f9053df8b"
+    }
+  ]
+}

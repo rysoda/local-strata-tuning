@@ -1,0 +1,9 @@
+{
+  "args": [
+    "--prefill-pipe",
+    "1"
+  ],
+  "env": {
+    "STRATA_PATTN_SM60": "1"
+  }
+}

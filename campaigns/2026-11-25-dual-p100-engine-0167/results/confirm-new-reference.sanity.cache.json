@@ -1,0 +1,156 @@
+{
+  "checks": [
+    {
+      "name": "prefix-reuse-1",
+      "passed": true,
+      "response": {
+        "id": "chatcmpl-f3e5f0be18a945b997a6ddd4",
+        "object": "chat.completion",
+        "created": 1795620789,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "CYPRESS-517",
+              "reasoning_content": "We need answer user's question. User provided: \"Agent document. The record code is CYPRESS-517.\ninput window buffer ... What is the record code?\" Need answer record code. Need final concise. Ensure no hidden? The record code explicitly CYPRESS-517. Need maybe just answer.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 16075,
+          "completion_tokens": 78,
+          "total_tokens": 16153,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 69
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 16075,
+          "prompt_ms": 35286.4,
+          "prompt_per_token_ms": 2.195,
+          "prompt_per_second": 455.6,
+          "predicted_n": 78,
+          "predicted_ms": 1371.3,
+          "predicted_per_token_ms": 17.581,
+          "predicted_per_second": 56.9,
+          "draft_n": 57,
+          "draft_n_accepted": 46
+        }
+      },
+      "requests": [
+        {
+          "id": "38134284638a",
+          "projection": null,
+          "time": 1795620789.1163173,
+          "duration_s": 36.7,
+          "finish": "stop",
+          "gen": 1,
+          "prompt_tokens": 16075,
+          "reused": 0,
+          "output_tokens": 78,
+          "first_engine_token_s": 35.323,
+          "prompt_total": 16075,
+          "prompt_read": 16075,
+          "reasoning_recoveries": 0,
+          "reasoning_repeat_coverage": 0.0,
+          "engine_generated": 78,
+          "prompt_ms": 35286.4,
+          "decode_ms": 1371.3,
+          "decode_tok_s": 56.9,
+          "hit_rate": 0.943,
+          "pcie_share": 0.0,
+          "ram_blobs": 0,
+          "file_blobs": 0,
+          "file_mb": 0,
+          "drafts_offered": 57,
+          "drafts_accepted": 46
+        }
+      ],
+      "elapsed_s": 36.70300000000134
+    },
+    {
+      "name": "prefix-reuse-2",
+      "passed": false,
+      "response": {
+        "id": "chatcmpl-2b083980e86c46b288f5e618",
+        "object": "chat.completion",
+        "created": 1795620825,
+        "model": "qwen3.8-flash-next-iq3_s",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "CYPRESS-517",
+              "reasoning_content": "We need answer user's request. User provided long document and says Return the record code again, with no extra text. Need output CYPRESS-517 only. Ensure no extra. Final only code.\n"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 16080,
+          "completion_tokens": 54,
+          "total_tokens": 16134,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 45
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 16080,
+          "prompt_ms": 35205.2,
+          "prompt_per_token_ms": 2.189,
+          "prompt_per_second": 456.8,
+          "predicted_n": 54,
+          "predicted_ms": 1038.3,
+          "predicted_per_token_ms": 19.228,
+          "predicted_per_second": 52.0,
+          "draft_n": 47,
+          "draft_n_accepted": 32
+        }
+      },
+      "requests": [
+        {
+          "id": "2677a23c3286",
+          "projection": null,
+          "time": 1795620825.8396664,
+          "duration_s": 36.2,
+          "finish": "stop",
+          "gen": 1,
+          "prompt_tokens": 16080,
+          "reused": 0,
+          "output_tokens": 54,
+          "first_engine_token_s": 35.242,
+          "prompt_total": 16080,
+          "prompt_read": 16080,
+          "reasoning_recoveries": 0,
+          "reasoning_repeat_coverage": 0.0,
+          "engine_generated": 54,
+          "prompt_ms": 35205.2,
+          "decode_ms": 1038.3,
+          "decode_tok_s": 52.0,
+          "hit_rate": 0.961,
+          "pcie_share": 0.0,
+          "ram_blobs": 0,
+          "file_blobs": 0,
+          "file_mb": 0,
+          "drafts_offered": 47,
+          "drafts_accepted": 32
+        }
+      ],
+      "elapsed_s": 36.28100000000086
+    }
+  ],
+  "passed": 1,
+  "total": 2
+}

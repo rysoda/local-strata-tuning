@@ -1,0 +1,44 @@
+{
+  "phase": "complete",
+  "server_pid": 3624,
+  "started": "2026-11-25 16:45:41",
+  "benchmark_pid": 11060,
+  "metrics": {
+    "decode": 52.277944146780705,
+    "prefill": 420.16309989407944,
+    "decode_ok": 5,
+    "prefill_ok": 8,
+    "valid": true
+  },
+  "sanity_pid": 3000,
+  "cache_smoke": {
+    "passed": 2,
+    "total": 2
+  },
+  "sanity": {
+    "passed": 7,
+    "total": 7
+  },
+  "finished": "2026-11-25 17:05:49",
+  "hardware": {
+    "0": {
+      "max_temp_c": 80.0,
+      "min_free_mib": 548.0,
+      "thermal_active_samples": 29,
+      "benchmark_thermal_active_samples": 0,
+      "benchmark_max_temp_c": 74.0,
+      "quality_start": "2026-11-25 16:53:02",
+      "smoke_thermal_active_samples": 29
+    },
+    "1": {
+      "max_temp_c": 80.0,
+      "min_free_mib": 974.0,
+      "thermal_active_samples": 3,
+      "benchmark_thermal_active_samples": 0,
+      "benchmark_max_temp_c": 75.0,
+      "quality_start": "2026-11-25 16:53:02",
+      "smoke_thermal_active_samples": 3
+    }
+  },
+  "reviewed": true
+}
