@@ -1,0 +1,12 @@
+{
+  "engine": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.72-windows-x86_64-cuda-cuda12\\strata.exe",
+  "server_pid": 8744,
+  "engine_pid": 9736,
+  "authenticated_models": true,
+  "authenticated_chat": true,
+  "preset_equal_except_last_used": true,
+  "engine_args_unchanged": true,
+  "api_key_unchanged": true,
+  "backup": "C:\\ai\\tuning\\campaigns\\2026-12-03-dual-p100-engine-0172\\configs\\private\\before-native-0172-20261203-135055",
+  "time": "20261203-135055"
+}

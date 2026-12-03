@@ -1,0 +1,162 @@
+{
+  "phase": "complete",
+  "current": null,
+  "runs": {
+    "old-a": {
+      "phase": "complete",
+      "server_pid": 14768,
+      "started": "2026-12-03 12:24:06",
+      "benchmark_pid": 11004,
+      "metrics": {
+        "decode": 45.8611318673248,
+        "prefill": 419.82008381429534,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-03 12:31:05",
+      "hardware": {
+        "0": {
+          "peak_c": 74,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 554,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 75,
+          "benchmark_peak_c": 75,
+          "min_free_mib": 980,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "new-a": {
+      "phase": "complete",
+      "server_pid": 7572,
+      "started": "2026-12-03 12:31:18",
+      "benchmark_pid": 6792,
+      "metrics": {
+        "decode": 48.66131185005439,
+        "prefill": 416.54426006815856,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-03 12:38:11",
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 554,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 75,
+          "benchmark_peak_c": 75,
+          "min_free_mib": 982,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "new-b": {
+      "phase": "complete",
+      "server_pid": 12044,
+      "started": "2026-12-03 12:38:25",
+      "benchmark_pid": 13380,
+      "metrics": {
+        "decode": 54.66341564667407,
+        "prefill": 419.12317114347036,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "sanity": {
+        "passed": 7,
+        "total": 7
+      },
+      "finished": "2026-12-03 12:56:30",
+      "hardware": {
+        "0": {
+          "peak_c": 79,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 548,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 6
+        },
+        "1": {
+          "peak_c": 78,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 976,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "old-b": {
+      "phase": "complete",
+      "server_pid": 15172,
+      "started": "2026-12-03 12:56:44",
+      "benchmark_pid": 2328,
+      "metrics": {
+        "decode": 52.23556057553189,
+        "prefill": 420.0743074513373,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "sanity": {
+        "passed": 7,
+        "total": 7
+      },
+      "finished": "2026-12-03 13:14:42",
+      "hardware": {
+        "0": {
+          "peak_c": 80,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 548,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 9
+        },
+        "1": {
+          "peak_c": 78,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 976,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    }
+  },
+  "original_native": {
+    "listener_pid": 9308,
+    "engine_pid": 14728,
+    "engine": "0.1.67"
+  },
+  "deployment": "restored on 0.1.67",
+  "supervisor_pid": 8384,
+  "updated": "2026-12-03 13:49:35",
+  "restored_native": {
+    "listener_pid": 6848,
+    "engine_pid": 9288,
+    "engine": "0.1.67"
+  },
+  "restore_review": {
+    "metadata_only": "last_used",
+    "before": "2026-12-03 12:14:24.591055",
+    "after": "2026-12-03 13:15:52.841674",
+    "verified_native": {
+      "listener_pid": 6848,
+      "engine_pid": 9288,
+      "engine": "0.1.67"
+    },
+    "authenticated_models": true
+  }
+}

@@ -6,7 +6,7 @@ Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Win
 
 | Item | Current recommendation / result |
 |---|---|
-| Hardware / engine | **Two P100 16GB TCC, PCIe 3 x8/x8**, engine **0.1.67 / Control 0.1.68**; display1080Ti excluded |
+| Hardware / engine | **Two P100 16GB TCC, PCIe 3 x8/x8**, live engine **0.1.72 / Control 0.1.72**; display1080Ti excluded. Tuning figures below are historical 0.1.67 results. |
 | Model / quality settings | IQ3_S, **256K context**, full experts, int8 KV; MTP/reasoning retained; scientific comparison has no projection |
 | Placement / pipeline | **24/24 trimmed split**, GPU1/Main; pipeline2, MTP-last; **balanced prefill chunks (`--prefill-pipe 1`)** |
 | VRAM reserves | GPU0 **640 MiB**, GPU1 **896 MiB**, unchanged |
@@ -16,7 +16,7 @@ Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Win
 | Startup | **Native `strata launch`**, automatic **Dual P100 Tuned 256K** preset, 30 seconds after sign-in; LAN/usual key/existing projection retained; [deployment details](campaigns/2026-11-25-dual-p100-engine-0167/DEPLOYMENT.md) |
 | Read more | [Recommendation](campaigns/2026-11-25-dual-p100-engine-0167/README.md) · [Full report](campaigns/2026-11-25-dual-p100-engine-0167/REPORT.md) · [Selected arguments explained](campaigns/2026-11-25-dual-p100-engine-0167/SETTINGS.md) · [All intervening release notes reviewed](campaigns/2026-11-25-dual-p100-engine-0167/RELEASE_REVIEW.md) · [Scientific launcher](launchers/Run-Dual-P100-0167-Tuned.cmd) |
 
-**Normal launch:** open a new PowerShell window and type `strata launch`. The local default selects the native tuned preset/UI and **engine0.1.67**; no separate server/dashboard wrapper, downloads or automatic retuning. Startup uses the same command. Spread prompt checkpoints enabled; selected repeat-prefix check reused22272tokens.
+**Normal launch:** open a new PowerShell window and type `strata launch`. The local default selects the native tuned preset/UI and **engine 0.1.72**; no separate server/dashboard wrapper, downloads or automatic retuning. Startup uses the same command. [Engine-only A/B and deployment notes](campaigns/2026-12-03-dual-p100-engine-0172/REPORT.md). Spread prompt checkpoints enabled; selected repeat-prefix check reused22272tokens.
 
 Candidate figures are means of two confirmation per-run medians versus a nearby old-engine full-quality reference, **without projection**. Prefill gains are repeatable; decode samples vary (47.89/52.28), so neither the discovery56.51 nor initial+14%decode screen is a confirmed gain. Versus the nearby new-engine-only reference, chunking adds7.5%prefill; decode effect unresolved. Quick screens are not significance or comprehensive quality equivalence. Separate retained-projection diagnostic:47.72decode/418.82prefill, not validated by the projection-free quality smokes. Long-context stress reached80°Cwith thermal limiting; timed benchmarks were unthrottled. [Full limits and evidence](campaigns/2026-11-25-dual-p100-engine-0167/REPORT.md). Earlier results below are historical, not directly comparable.
 
@@ -41,6 +41,7 @@ All selected runs are 10 minutes. Temperature and SM clock show **mean / sampled
 
 | Campaign | Hardware / links | Engine / Control | Status | Decode (tok/s) | Prefill (tok/s) | Main finding |
 |---|---|---|---|---:|---:|---|
+| [Dual P100 engine-only A/B](campaigns/2026-12-03-dual-p100-engine-0172/) | Same dual P100 16 GB TCC, PCIe 3 x8/x8 | 0.1.67 vs 0.1.72 / fixed 0.1.72 | Complete: 4 benchmarks | 49.05 → 51.66 | 419.95 → 417.83 | Decode gain provisional; native 0.1.72 deployed on request |
 | **[Dual P100 engine 0.1.67 tuning](campaigns/2026-11-25-dual-p100-engine-0167/)** | Two P10016GB TCC PCIe3 x8/x8; display1080Ti excluded | **0.1.67 /0.1.68** | **Complete:16 benchmarks** | **47.89–52.28** | **420.05–420.16** | Upgrade+balanced prefill: +21.7%prefill, decode essentially unchanged vs nearby old reference; native default updated; thermal/quick-sample limits |
 | **[Dual P100 decode tuning](campaigns/2026-11-13-dual-p100-decode-tuning/)** | Two P10016GB TCC, PCIe3 x8/x8 | 0.1.59 / 0.1.57 | **Complete:10 benchmarks,2 exclusions** | **44.66–47.63** | **347.26–347.57** | 24/24 + pipeline2, MTP last; nearby reference31.70/345.89;7/7 smokes each; Startup updated after testing |
 | [Dual P100 installed-server quick check](campaigns/2026-11-12-dual-p100-deployment/REPORT.md) | Two P100 16GB; inherited 36/12 split | 0.1.59 / 0.1.57 | **Complete: 3 benchmarks** | 32.00 | 344.61 | Existing projection retained; lower decode than historical mixed-card quick result, not a controlled comparison or retune |

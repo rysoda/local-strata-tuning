@@ -1,0 +1,99 @@
+{
+  "topology": "0, GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999, Tesla P100-PCIE-16GB, 16384, TCC, 576.57, 3, 8\n1, GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6, Tesla P100-PCIE-16GB, 16384, TCC, 576.57, 3, 8\n2, GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23, NVIDIA GeForce GTX 1080 Ti, 11264, WDDM, 576.57, 3, 4",
+  "gpu_columns": "index,uuid,name,memory.total,driver_model.current,driver_version,pcie.link.gen.current,pcie.link.width.current",
+  "betterbench": "BetterBench 0.6.1",
+  "control": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.72",
+  "windows": 26300,
+  "host": {
+    "CPU": "11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz",
+    "RAM": 68602007552
+  },
+  "static": {
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.67-windows-x86_64-cuda-cuda12\\strata.exe": "2451769e298383957d19695fe60e65810a4397472347d2fa0ea4a81139691d41",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.72-windows-x86_64-cuda-cuda12\\strata.exe": "e293a8b367d9a385c41d9c43c7b8d46bdc3ac71e591a623078dee7defc5e9636",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.72\\python\\python.exe": "5d4228a6447fbd60653132ca692fbcf1da95c8229b05ad50176f5046b2401e90",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.72\\serve\\server.py": "bee0bc228ad7b201884705f475778aa1f6f5733d5303767316ec6570c0fafe9d",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.72\\data\\expert-profile.bin": "8f59b4aa8873209dff11c11e37bcda9529a1335b724a1afeea37bf6388975baf",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.72-windows-x86_64-cuda-cuda12\\strata-vision.exe": "c7195cded01e2c022e5911768f74b448016967cd7d5466e0fb22b077302a5624",
+    "C:\\Users\\John Doe\\BetterBench\\.venv\\Scripts\\betterbench.exe": "ab51967704e17cc7421c6e9dfbc05ff09d1f4f29c12256852ece6e9ee4386266",
+    "C:\\ai\\tuning\\workloads\\betterbench-16k.json": "b331bc1efa6af1a41e22a220a1991346037f96bdedc679e9bf1c2fd5aebbd0c3",
+    "C:\\ai\\tuning\\campaigns\\2026-12-03-dual-p100-engine-0172\\scripts\\prepare.py": "06993dfaa88b125f65a00ec1453a484251cfeaa894f45fbec29aa26a460816d9",
+    "C:\\ai\\tuning\\campaigns\\2026-12-03-dual-p100-engine-0172\\scripts\\run.py": "bb79c46db681d0f3f580c5fd1c41e0dc0dd4c37a1d323acfd3bccee571364532",
+    "C:\\ai\\tuning\\campaigns\\2026-12-03-dual-p100-engine-0172\\scripts\\sanity_combo.py": "5ddf86a016baff584457ec47acaaeb48e615af6b8f46793da63f11be3d8782eb",
+    "C:\\ai\\tuning\\campaigns\\2026-12-03-dual-p100-engine-0172\\scripts\\sanity256.py": "fa8c7823d7f8876a82e513e4cae471656e0c18fb4c565ac849af09daf0ca0e41",
+    "C:\\ai\\tuning\\tools\\benchmark.py": "b6a97bc9d3ca81cfd9f3e5631e1901c40464ab1fc5f41b28063776fa5475f694",
+    "C:\\ai\\tuning\\tools\\sanity.py": "76dc66e8948dcc6b39c04d18ef466035c447521db20b139fc0d66ad6442e62b6",
+    "C:\\ai\\tuning\\campaigns\\2026-12-03-dual-p100-engine-0172\\configs\\private\\baseline.json": "a0d837e31a2bce36c2907797d331a4b61bb98d601aec83a866039c8b237ef3b8"
+  },
+  "large_inputs": {
+    "C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf": [
+      54817524224,
+      1793097806997196900
+    ],
+    "C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf": [
+      28800138432,
+      1792704719386664400
+    ],
+    "C:\\Strata-data\\models\\mmproj-Qwen3.8-Flash-Next-BF16.gguf": [
+      907543008,
+      1792704758244727600
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\conversions.json": [
+      322,
+      1793097859463064700
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\dense.bin": [
+      1538035200,
+      1793097859461001600
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\index.txt": [
+      93685,
+      1793097859461001600
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\native_experts.txt": [
+      3304,
+      1793097861181112100
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\chat_template.jinja": [
+      9993,
+      1793097861156231300
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\merges.txt": [
+      3600844,
+      1793097860940638200
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\token_type.json": [
+      744960,
+      1793097860956460300
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\tokenizer.json": [
+      554,
+      1793097860956460300
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\vocab.json": [
+      5737005,
+      1793097860839276600
+    ],
+    "C:\\Strata-data\\mtp\\rt\\dense.bin": [
+      116099072,
+      1792705156616752700
+    ],
+    "C:\\Strata-data\\mtp\\rt\\dense.txt": [
+      1880,
+      1792705156618760000
+    ],
+    "C:\\Strata-data\\mtp\\rt\\draft_vocab.bin": [
+      425196,
+      1792705156750593200
+    ],
+    "C:\\Strata-data\\mtp\\rt\\experts.bin": [
+      707788800,
+      1792705155418882100
+    ]
+  },
+  "installed_snapshots": {
+    "installed": "0062de2d760cab27ad8d589d16ed34eed6604a6c4a82406b71ff964791668aca",
+    "native-runtime": "a2f9913e127a21390ac27033c3f116fec3b779ee9b8b0ecf5238b37406c13218",
+    "native-preset": "d2ab2e3793f97f0085fd4ce2eb3d3fe9bfe8fb298fc4dea13c20df4ce134c954"
+  }
+}

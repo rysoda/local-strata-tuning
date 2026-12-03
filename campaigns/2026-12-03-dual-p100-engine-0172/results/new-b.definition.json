@@ -1,0 +1,9 @@
+{
+  "version": "0.1.72",
+  "quality": true,
+  "start_temp_c": [
+    58,
+    61
+  ],
+  "baseline_sha256": "a0d837e31a2bce36c2907797d331a4b61bb98d601aec83a866039c8b237ef3b8"
+}
