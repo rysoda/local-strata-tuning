@@ -2,7 +2,9 @@
 
 Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Windows Strata installation and BetterBench. Current context is **256K (262144)**; older campaigns used 128K. Each campaign keeps its own reports, configurations, raw evidence and resumable state.
 
-## Current setup at a glance
+**Latest measured campaign:** [Qwen engine 0.1.72 → 0.1.73](campaigns/2026-12-09-dual-p100-engine-0173/REPORT.md). 53.86 → 50.24 decode and 419.73 → 418.87 prefill tok/s (projection-free). Selected **0.1.72 / inherited**. older engine retained; startup unchanged and service left offline as found. The older results below are historical.
+
+## Previous setup at a glance
 
 | Item | Current recommendation / result |
 |---|---|

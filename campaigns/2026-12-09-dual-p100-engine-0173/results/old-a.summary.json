@@ -1,0 +1,31 @@
+{
+  "phase": "complete",
+  "server_pid": 3284,
+  "started": "2026-12-09 23:48:43",
+  "benchmark_pid": 13620,
+  "metrics": {
+    "decode": 54.22818725395806,
+    "prefill": 419.93500310952106,
+    "decode_ok": 5,
+    "prefill_ok": 8,
+    "valid": true
+  },
+  "finished": "2026-12-09 23:56:25",
+  "hardware": {
+    "0": {
+      "peak_c": 73,
+      "benchmark_peak_c": 73,
+      "min_free_mib": 554,
+      "benchmark_thermal_flags": 0,
+      "all_thermal_flags": 0
+    },
+    "1": {
+      "peak_c": 74,
+      "benchmark_peak_c": 74,
+      "min_free_mib": 978,
+      "benchmark_thermal_flags": 0,
+      "all_thermal_flags": 0
+    }
+  },
+  "reviewed": true
+}

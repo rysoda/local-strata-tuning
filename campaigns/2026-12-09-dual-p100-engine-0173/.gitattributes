@@ -1,0 +1,3 @@
+# Keep captured Windows logs, CSVs and reports exactly as emitted.
+results/** -whitespace
+state/** -whitespace

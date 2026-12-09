@@ -1,0 +1,13 @@
+# Upstream release review
+
+The previous campaign ended with the Qwen engine 0.1.72 from [app 0.2.24](https://github.com/Niko1221/Strata/releases/tag/v0.2.24). Review covers every subsequent app release through the locally installed Terminal 0.2.29 / Control 0.1.78, including the in-place updates attached to those release notes.
+
+| Release | Changes reviewed | Relevance to dual P100 Qwen3.8 |
+|---|---|---|
+| [0.2.25](https://github.com/Niko1221/Strata/releases/tag/v0.2.25) | New Ling family, wider Inkling context/disk conversation cache and VRAM changes, new Intel Arc kernels and Qwen/Inkling/Ling packages 0.1.73. | This is the one newer Qwen Windows CUDA12 package for the existing model. Qwen IQ3_S numbers are AMD; most NVIDIA rows are Inkling. Intel fast drafting does not apply. No direct dual-Pascal evidence. |
+| [0.2.26](https://github.com/Niko1221/Strata/releases/tag/v0.2.26) | Separate Qwen4 0.1.74 engine, Qwen4 drafting and Loop; Control 0.1.74.1 follow-up improves setup/vision/cache selections and own files, engines unchanged. | Qwen3.8 stays on 0.1.73. Pascal coverage for Qwen4 does not make its binary or benchmark substitutable. |
+| [0.2.27](https://github.com/Niko1221/Strata/releases/tag/v0.2.27) | Control 0.1.74.2 setup and launch fixes; 0.1.74.4 fixes drafting/Loop toggles, Intel Qwen4 packaging and AMD Linux long chat crash (Qwen4 0.1.74.1). | No Qwen3.8 CUDA engine change. |
+| [0.2.28](https://github.com/Niko1221/Strata/releases/tag/v0.2.28) | Control 0.1.75.0 download/scan/tuning invalidation and Qwen4 Apple Silicon 0.1.74.1. Addenda: 0.1.75.1 Qwen4 prompt/decode improvements and runtime fixes; 0.1.75.2 Control follow-up; 0.1.76 Qwen4 FAST opt-in and default speed/format changes. | Recheck actual startup options because Control may decline stale tuning; do not import new Qwen4-only speed switches. |
+| [0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29) | Control 0.1.77, new Qwen4 draft file, Qwen4 NVIDIA 0.1.77 and opt-in DFlash2 (SM 7.5+), empty-answer/Terminal/runtime config fixes; Mac follow-up; Control 0.1.78 and Qwen4 Intel Arc B70/B65 on Windows and Linux. | P100 is SM 6.0; neither NVIDIA Qwen4 DFlash2 nor the Arc binary applies. Control 0.1.78 is installed; hold it constant across both engines. Confirm the native saved startup and effective engine rather than assuming app and engine versions match. |
+
+Both local CUDA12 `strata.exe --help` outputs were captured and are identical. No additional compatible package was listed by the intervening releases. The previous tuning and the installed help, not headline numbers for other models, informed the option screens.

@@ -1,0 +1,225 @@
+{
+  "phase": "complete",
+  "current": null,
+  "runs": {
+    "old-a": {
+      "phase": "complete",
+      "server_pid": 3284,
+      "started": "2026-12-09 23:48:43",
+      "benchmark_pid": 13620,
+      "metrics": {
+        "decode": 54.22818725395806,
+        "prefill": 419.93500310952106,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-09 23:56:25",
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 554,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 74,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 978,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "new-a": {
+      "phase": "complete",
+      "server_pid": 2460,
+      "started": "2026-12-09 23:56:42",
+      "benchmark_pid": 1708,
+      "metrics": {
+        "decode": 47.74116966791876,
+        "prefill": 419.00607756397284,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-10 00:03:58",
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 554,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 75,
+          "benchmark_peak_c": 75,
+          "min_free_mib": 980,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "new-b": {
+      "phase": "complete",
+      "server_pid": 16300,
+      "started": "2026-12-10 00:04:14",
+      "benchmark_pid": 4672,
+      "metrics": {
+        "decode": 52.729181600476466,
+        "prefill": 418.7360815454353,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "sanity": {
+        "passed": 7,
+        "total": 7
+      },
+      "finished": "2026-12-10 00:22:13",
+      "hardware": {
+        "0": {
+          "peak_c": 80,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 548,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 2
+        },
+        "1": {
+          "peak_c": 77,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 974,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "old-b": {
+      "phase": "complete",
+      "server_pid": 14580,
+      "started": "2026-12-10 00:22:29",
+      "benchmark_pid": 10096,
+      "metrics": {
+        "decode": 53.49174810174119,
+        "prefill": 419.5252310743176,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "sanity": {
+        "passed": 7,
+        "total": 7
+      },
+      "finished": "2026-12-10 00:40:38",
+      "hardware": {
+        "0": {
+          "peak_c": 80,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 548,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 3
+        },
+        "1": {
+          "peak_c": 77,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 976,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "pipe-off": {
+      "phase": "complete",
+      "server_pid": 2732,
+      "started": "2026-12-10 00:40:54",
+      "benchmark_pid": 2124,
+      "metrics": {
+        "decode": 45.831476636045686,
+        "prefill": 388.43111473244255,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-10 00:48:20",
+      "hardware": {
+        "0": {
+          "peak_c": 74,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 548,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 74,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 972,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "windows-1": {
+      "phase": "complete",
+      "server_pid": 10068,
+      "started": "2026-12-10 00:48:37",
+      "benchmark_pid": 11560,
+      "metrics": {
+        "decode": 41.2019399661742,
+        "prefill": 418.79107298999804,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-10 00:55:49",
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "benchmark_peak_c": 73,
+          "min_free_mib": 558,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 74,
+          "benchmark_peak_c": 74,
+          "min_free_mib": 988,
+          "benchmark_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    }
+  },
+  "original_native": null,
+  "deployment": "older engine retained; startup unchanged and service left offline as found",
+  "supervisor_pid": 2740,
+  "updated": "2026-12-10 00:56:01",
+  "decision": {
+    "engine": "0.1.72",
+    "option": "inherited",
+    "old": {
+      "decode": 53.859967677849625,
+      "prefill": 419.73011709191934
+    },
+    "tested_new": {
+      "decode": 50.23517563419762,
+      "prefill": 418.87107955470407
+    },
+    "ratios": [
+      0.9326996988685023,
+      0.997953357402211
+    ],
+    "weighted": 0.9588011622819859,
+    "selected_runs": [
+      "old-a",
+      "old-b"
+    ]
+  }
+}

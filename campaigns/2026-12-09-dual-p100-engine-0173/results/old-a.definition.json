@@ -1,0 +1,11 @@
+{
+  "version": "0.1.72",
+  "quality": false,
+  "option": "inherited",
+  "args": [],
+  "start_temp_c": [
+    42,
+    42
+  ],
+  "baseline_sha256": "2bd637a5ad87f50d35ff9a53afeec1af5237e52b21e8c4edcb1e07a1cdd21607"
+}

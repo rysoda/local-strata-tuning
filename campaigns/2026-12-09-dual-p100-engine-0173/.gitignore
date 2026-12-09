@@ -1,0 +1,2 @@
+# The live log continues receiving output while Git is running; durable evidence is in results/ and queue-state.json.
+/state/supervisor.log
