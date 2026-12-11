@@ -1,0 +1,50 @@
+{
+  "source": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\launch\\q4-ultra-256k-default.json",
+  "files": {
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-Ultra.strata": [
+      28078309376,
+      1797004986205419500
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-PLE-Q8_0.gguf": [
+      21760423792,
+      1797005402029018100
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-MTP.strata": [
+      375226368,
+      1797005612526781200
+    ]
+  },
+  "static": {
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata-q4-lite.exe": "e70be1616c09914bd629257dc61b8c5e87d3d1e0ea9a7d8908c150f9241d6571",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\python\\python.exe": "5d4228a6447fbd60653132ca692fbcf1da95c8229b05ad50176f5046b2401e90",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\serve\\server.py": "7891dddebf601bf0482287cc45eff7082e37ef1cb1a15c40a8c097e27857ed4b",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\serve\\qwen4_kind.py": "4388a1d3288415d4dc6c396b38a2daf4e165a68625b62bdcb8d6579f904c82cd",
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\strata_control\\qwen4_family.py": "ff847ecf6c5712234370c3c1e29667d4c51c50eb40f286d406d9c4aecd933ea5",
+    "C:\\Users\\John Doe\\BetterBench\\.venv\\Scripts\\betterbench.exe": "ab51967704e17cc7421c6e9dfbc05ff09d1f4f29c12256852ece6e9ee4386266",
+    "C:\\ai\\tuning\\workloads\\betterbench-16k.json": "b331bc1efa6af1a41e22a220a1991346037f96bdedc679e9bf1c2fd5aebbd0c3",
+    "C:\\ai\\tuning\\campaigns\\2026-12-11-p100-qwen4-ultra\\configs\\private\\baseline.json": "ad0b3ac932ef3d9f8ccf061dbdd262bf4e2e28e9be6b602d5cf069eea8ff444a",
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ultra\\tokenizer\\chat_template.jinja": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ultra\\tokenizer\\merges.txt": "080cf95432173729d160346b7882bd2a644b07f7a3813a3eb73f4e66787bfde9",
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ultra\\tokenizer\\tokenizer.json": "434aa7a00aad5203229b18107eca86b70d42c2afd29efa302d9f43a25cc9638c",
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ultra\\tokenizer\\token_type.json": "24739ef50021e09da75d23163a5e8f2a64559644d1d0754357adb1a810155e31",
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ultra\\tokenizer\\vocab.json": "b90cc35ccd13a6a76e0604fb9c4f8deb7fd561a4160287dc05e14ef49920b65a"
+  },
+  "topology": "0, GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999, Tesla P100-PCIE-16GB, 16384, TCC, 576.57, 00000000:01:00.0, 3, 8\n1, GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6, Tesla P100-PCIE-16GB, 16384, TCC, 576.57, 00000000:02:00.0, 3, 8\n2, GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23, NVIDIA GeForce GTX 1080 Ti, 11264, WDDM, 576.57, 00000000:04:00.0, 3, 4",
+  "fields": "index,uuid,name,memory.total,driver_model.current,driver_version,pci.bus_id,pcie.link.gen.current,pcie.link.width.current",
+  "host": {
+    "TotalPhysicalMemory": 68602007552,
+    "CPU": "11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz"
+  },
+  "windows": 26300,
+  "betterbench": "BetterBench 0.6.1",
+  "probes": {
+    "--features": {
+      "exit": 0,
+      "text": "features vision=1 mtp=1 loop=1 parallel=1 serve=1 dflash2=1 version=0.1.77\n"
+    },
+    "--help": {
+      "exit": 2,
+      "text": "strata-q4-lite: unknown option --help\n"
+    }
+  }
+}

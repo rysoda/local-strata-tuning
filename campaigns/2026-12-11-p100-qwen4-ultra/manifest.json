@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-11-p100-qwen4-ultra",
+  "title": "Qwen4 Ultra on Pascal",
+  "status": "running",
+  "hardware": {
+    "gpu": [
+      "2 x Tesla P100 PCIe 16 GiB TCC (one active per arm)",
+      "GTX 1080 Ti WDDM (display only)"
+    ],
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz",
+    "ram_gib": 63.9,
+    "pcie": "P100s PCIe 3 x8/x8; 1080 Ti PCIe 3 x4"
+  },
+  "software": {
+    "engine": "strata-q4-lite 0.1.77 Windows CUDA 12",
+    "control": "0.1.78",
+    "betterbench": "BetterBench 0.6.1",
+    "os": "Windows build 26300"
+  },
+  "model": {
+    "name": "qwen4-35b-a3b-ultra",
+    "context": 262144,
+    "kv": "int8",
+    "ple": "Q8_0",
+    "effort": "high"
+  },
+  "workload": "../../workloads/betterbench-16k.json",
+  "report": "REPORT.md",
+  "state": "state/queue-state.json",
+  "completed_phase": null,
+  "completed_benchmarks": 0,
+  "rejected_configurations": 0,
+  "recommended_profile": null,
+  "resume_script": "scripts/run.py",
+  "pause_file": "state/STOP",
+  "related_campaigns": []
+}

@@ -1,0 +1,14 @@
+{
+  "Qwen4-35B-A3B-Ultra.strata": {
+    "bytes": 28078309376,
+    "strata_verified_sha256": "63c6473c4e561457590e9b209ad6b0366011a60fdec12f6d74781e2bb2205438"
+  },
+  "Qwen4-35B-A3B-PLE-Q8_0.gguf": {
+    "bytes": 21760423792,
+    "strata_verified_sha256": "d40e5a44c5859d1a9c215c219feb1108d212898f8f3b74565703e3147d7bbf56"
+  },
+  "Qwen4-35B-A3B-MTP.strata": {
+    "bytes": 375226368,
+    "strata_verified_sha256": "33251c4b0d37c7f1daae070c85d27636310a097a7353f5595f6e9114a4632248"
+  }
+}
