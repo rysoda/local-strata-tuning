@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "max_context": 262144,
+  "model": "qwen4-35b-a3b-ultra",
+  "family": "qwen4",
+  "images": false,
+  "api_key": true,
+  "image_generation": false,
+  "loaded": true,
+  "service": "strata"
+}

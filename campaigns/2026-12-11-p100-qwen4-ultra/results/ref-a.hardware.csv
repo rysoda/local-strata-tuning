@@ -1,0 +1,775 @@
+timestamp, index, name, pcie.link.gen.current, pcie.link.width.current, temperature.gpu, clocks.current.sm [MHz], power.draw [W], utilization.gpu [%], memory.free [MiB], clocks_event_reasons.sw_thermal_slowdown, clocks_event_reasons.hw_thermal_slowdown
+2026/12/11 20:35:58.918, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 405 MHz, 30.01 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:35:58.921, 1, Tesla P100-PCIE-16GB, 3, 8, 34, 405 MHz, 26.03 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:35:58.921, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 32, 1569 MHz, 59.52 W, 7 %, 9977 MiB, Not Active, Not Active
+2026/12/11 20:36:00.945, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1189 MHz, 37.15 W, 25 %, 13635 MiB, Not Active, Not Active
+2026/12/11 20:36:00.971, 1, Tesla P100-PCIE-16GB, 3, 8, 34, 405 MHz, 26.03 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:00.976, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 32, 1569 MHz, 57.69 W, 1 %, 10008 MiB, Not Active, Not Active
+2026/12/11 20:36:02.985, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1189 MHz, 37.15 W, 8 %, 13638 MiB, Not Active, Not Active
+2026/12/11 20:36:02.986, 1, Tesla P100-PCIE-16GB, 3, 8, 34, 405 MHz, 26.04 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:02.986, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 32, 1569 MHz, 57.60 W, 1 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:04.998, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1189 MHz, 36.91 W, 0 %, 628 MiB, Not Active, Not Active
+2026/12/11 20:36:05.303, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.04 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:05.353, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1290 MHz, 51.30 W, 0 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:07.368, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1189 MHz, 37.42 W, 31 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:07.368, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:07.368, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 759 MHz, 21.44 W, 3 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:09.391, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 42.32 W, 37 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:09.394, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:09.398, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 607 MHz, 18.40 W, 6 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:11.415, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 41.33 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:11.415, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:11.415, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 607 MHz, 18.30 W, 2 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:13.427, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 41.33 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:13.430, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:13.434, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 607 MHz, 18.20 W, 2 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:15.437, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 41.60 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:15.441, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:15.443, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 607 MHz, 18.41 W, 4 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:17.463, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 41.11 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:17.466, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:17.468, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 607 MHz, 18.30 W, 5 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:19.474, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 41.11 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:19.477, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:19.477, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 607 MHz, 18.30 W, 1 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:21.499, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 41.09 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:21.502, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:21.504, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 21.06 W, 2 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:23.516, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 41.11 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:23.519, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:23.522, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 2 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:25.539, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 40.86 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:25.539, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:25.539, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 2 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:27.558, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 40.86 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:27.558, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:27.558, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 6 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:29.571, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 40.86 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:29.573, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:29.577, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.10 W, 6 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:31.582, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 40.86 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:31.582, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:31.589, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.99 W, 1 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:33.603, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 40.86 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:33.603, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:33.607, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 0 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:35.621, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 40.84 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:35.624, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:35.628, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 0 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:37.647, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1189 MHz, 36.21 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:37.650, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:37.653, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 22.82 W, 0 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:39.668, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1189 MHz, 35.94 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:39.668, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:39.672, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 19.58 W, 5 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:41.693, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1189 MHz, 35.94 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:41.695, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:41.699, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.70 W, 3 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:43.717, 0, Tesla P100-PCIE-16GB, 3, 8, 54, 1189 MHz, 35.96 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:43.723, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.10 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:43.727, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.41 W, 9 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:45.735, 0, Tesla P100-PCIE-16GB, 3, 8, 54, 1189 MHz, 35.96 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:45.735, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.10 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:45.745, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 20.08 W, 10 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:47.764, 0, Tesla P100-PCIE-16GB, 3, 8, 54, 1189 MHz, 35.72 W, 0 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:47.766, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.08 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:47.766, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 19.68 W, 10 %, 10009 MiB, Not Active, Not Active
+2026/12/11 20:36:49.781, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.10 W, 100 %, 618 MiB, Not Active, Not Active
+2026/12/11 20:36:49.781, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.01 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:49.787, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.36 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:36:51.794, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 58.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:36:51.794, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:51.794, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.37 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:36:53.816, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 69.35 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:36:53.819, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 25.76 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:53.823, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.36 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:36:55.842, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.71 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:36:55.845, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.02 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:55.847, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.78 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:36:57.866, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.26 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:36:57.867, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:57.867, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.42 W, 5 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:36:59.889, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.30 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:36:59.891, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:36:59.897, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 5 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:01.915, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.25 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:01.917, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:01.922, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 17.91 W, 14 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:03.941, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.52 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:03.944, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:03.948, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.78 W, 2 %, 9958 MiB, Not Active, Not Active
+2026/12/11 20:37:05.967, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.73 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:05.971, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:05.978, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.56 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:07.997, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.70 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:07.997, 1, Tesla P100-PCIE-16GB, 3, 8, 35, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:07.997, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.56 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:10.021, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:10.023, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:10.028, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.19 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:12.035, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.76 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:12.038, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:12.038, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.24 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:14.062, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.36 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:14.064, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 25.81 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:14.064, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 19.66 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:16.079, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 62.62 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:16.079, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:16.079, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 19.17 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:18.094, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.02 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:18.096, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:18.096, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.10 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:20.107, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.93 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:20.111, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:20.111, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.46 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:22.133, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 53.56 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:22.139, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:22.143, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.48 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:24.150, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.73 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:24.152, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:24.158, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.47 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:26.176, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.24 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:26.176, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.02 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:26.182, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.39 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:28.199, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.55 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:28.201, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:28.205, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.44 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:30.212, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.04 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:30.212, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:30.217, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 21.53 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:32.237, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.31 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:32.237, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:32.237, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.49 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:34.255, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 53.04 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:34.258, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:34.258, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.63 W, 3 %, 9958 MiB, Not Active, Not Active
+2026/12/11 20:37:36.280, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.52 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:36.282, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:36.282, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.19 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:38.307, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.67 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:38.307, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 25.76 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:38.314, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.78 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:40.319, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:40.319, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:40.319, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.19 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:42.344, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.01 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:42.344, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:42.350, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.42 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:37:44.370, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.73 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:44.375, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.29 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:44.375, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.69 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:46.395, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.98 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:46.396, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:46.399, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.00 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:48.408, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.97 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:48.411, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:48.415, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.00 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:50.434, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.14 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:50.436, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.01 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:50.439, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.09 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:52.448, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.22 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:52.452, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:52.454, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.65 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:54.461, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 55.01 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:54.467, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.02 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:54.470, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.46 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:56.488, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.07 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:56.488, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:56.488, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 28.67 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:37:58.516, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 53.84 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:37:58.519, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.07 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:37:58.519, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.91 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:00.528, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.81 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:00.528, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:00.528, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:02.541, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 64.29 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:02.543, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:02.547, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.29 W, 6 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:04.556, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 57.74 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:04.556, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:04.561, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.56 W, 5 %, 9958 MiB, Not Active, Not Active
+2026/12/11 20:38:06.585, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 66.02 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:06.587, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:06.590, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.35 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:08.613, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 57.74 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:08.616, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:08.616, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.85 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:10.639, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 57.68 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:10.640, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:10.645, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 54.91 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:12.656, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 71.64 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:12.659, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:12.661, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 23.69 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:14.667, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 65.80 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:14.671, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:14.675, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 19.56 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:16.680, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 54.53 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:16.682, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:16.685, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 20.36 W, 10 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:18.699, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 57.47 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:18.699, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:18.699, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.50 W, 4 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:20.725, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 55.70 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:20.727, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:20.729, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 59.07 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:22.738, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 58.91 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:22.740, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:22.744, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 58.95 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:24.754, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 56.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:24.758, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:24.761, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.87 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:26.771, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:26.775, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:26.777, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.75 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:28.785, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.54 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:28.785, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:28.792, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.42 W, 5 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:30.802, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 71.25 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:30.804, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:30.808, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.10 W, 14 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:32.828, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.82 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:32.831, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:32.831, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 16 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:34.852, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.20 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:34.852, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.51 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:34.859, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 58.85 W, 7 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:36.866, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.24 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:36.869, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.02 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:36.869, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.45 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:38.886, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.75 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:38.888, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:38.893, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 58.36 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:40.913, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.47 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:40.913, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:40.913, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.29 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:42.930, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.49 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:42.930, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.04 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:42.930, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 20.94 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:44.943, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:44.943, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:44.943, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.05 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:46.955, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.55 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:46.959, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:46.964, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.00 W, 9 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:48.985, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:48.988, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:48.990, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 17.80 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:38:51.015, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.98 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:51.015, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:51.015, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 56.89 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:53.041, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.47 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:53.043, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:53.043, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 58.56 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:55.057, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.32 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:55.058, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:55.063, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.39 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:57.074, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 62.09 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:57.080, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:57.084, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.38 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:38:59.101, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.50 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:38:59.105, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:38:59.109, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.33 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:01.117, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.93 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:01.123, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:01.125, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.09 W, 4 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:03.146, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 64.29 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:03.150, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:03.152, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.69 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:05.162, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.71 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:05.165, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:05.165, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 1544 MHz, 59.92 W, 8 %, 9961 MiB, Not Active, Not Active
+2026/12/11 20:39:07.176, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.20 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:07.176, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:07.176, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 59.25 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:09.206, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.50 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:09.210, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:09.212, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.49 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:11.236, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.21 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:11.240, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.02 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:11.244, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.58 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:13.263, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.81 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:13.266, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:13.270, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.23 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:15.291, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:15.293, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:15.297, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.30 W, 5 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:17.305, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.08 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:17.307, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:17.307, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.40 W, 5 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:19.336, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.30 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:19.338, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:19.338, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.00 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:21.364, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.55 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:21.368, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:21.373, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.46 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:23.395, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.50 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:23.397, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.01 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:23.401, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.76 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:25.409, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.22 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:25.415, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.02 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:25.415, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.58 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:27.426, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.02 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:27.430, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:27.433, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 50.97 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:29.439, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.50 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:29.442, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:29.446, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.42 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:31.458, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.75 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:31.458, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:31.458, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.30 W, 6 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:33.474, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.69 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:33.479, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:33.479, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.30 W, 2 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:35.505, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 66.25 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:35.505, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.24 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:35.505, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 1544 MHz, 61.03 W, 28 %, 9950 MiB, Not Active, Not Active
+2026/12/11 20:39:37.521, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.59 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:37.525, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:37.527, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.48 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:39.540, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.28 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:39.542, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:39.546, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.75 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:41.570, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.21 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:41.573, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:41.573, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.36 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:43.587, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 67.54 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:43.587, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:43.594, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 21.51 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:45.605, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.47 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:45.608, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:45.612, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.31 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:47.621, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.19 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:47.621, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:47.621, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.00 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:49.639, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.16 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:49.645, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:49.647, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.19 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:39:51.655, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.70 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:51.657, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:51.661, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 58.69 W, 1 %, 9958 MiB, Not Active, Not Active
+2026/12/11 20:39:53.669, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.00 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:53.673, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:53.675, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 58.24 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:55.697, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.67 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:55.697, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:55.702, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 52.03 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:57.725, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.49 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:57.725, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:57.730, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 54.06 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:39:59.743, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.50 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:39:59.748, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:39:59.751, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 22.32 W, 7 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:01.757, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:01.759, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:01.764, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.49 W, 14 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:03.771, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.56 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:03.774, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:03.778, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.48 W, 14 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:05.784, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 62.06 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:05.784, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.48 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:05.784, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 1544 MHz, 58.21 W, 17 %, 9950 MiB, Not Active, Not Active
+2026/12/11 20:40:07.809, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.96 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:07.813, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.75 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:07.817, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.73 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:09.821, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:09.828, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:09.831, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.48 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:11.851, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.87 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:11.851, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:11.851, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.44 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:13.878, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.30 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:13.881, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:13.885, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.42 W, 5 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:15.897, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.29 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:15.898, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:15.902, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.23 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:17.922, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.54 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:17.926, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:17.930, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 19.66 W, 15 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:19.939, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.08 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:19.946, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:19.949, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 19.08 W, 16 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:21.956, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.96 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:21.960, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:21.962, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1632 MHz, 58.72 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:23.978, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.19 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:23.981, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:23.981, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1632 MHz, 59.57 W, 3 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:25.990, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.48 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:25.990, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:25.997, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1632 MHz, 58.72 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:28.007, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.45 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:28.009, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.01 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:28.014, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1632 MHz, 59.21 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:30.022, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.22 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:30.026, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:30.030, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1632 MHz, 59.10 W, 2 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:32.041, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.26 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:32.045, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:32.049, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1632 MHz, 58.99 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:34.067, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 57.45 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:34.069, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:34.069, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 61.58 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:36.083, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 54.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:36.083, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 25.99 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:36.091, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 63.35 W, 1 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:38.103, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 57.99 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:38.109, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:38.113, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.42 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:40.137, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 56.22 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:40.139, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:40.143, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 60.29 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:42.156, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 57.70 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:42.158, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:42.158, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.11 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:44.168, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.13 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:44.171, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:44.171, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.83 W, 1 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:46.183, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.00 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:46.186, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:46.186, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.22 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:48.197, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 61.21 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:48.199, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:48.202, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 58.92 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:50.212, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.74 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:50.212, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:50.219, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.22 W, 0 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:40:52.229, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.79 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:52.229, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:52.238, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.31 W, 0 %, 9958 MiB, Not Active, Not Active
+2026/12/11 20:40:54.258, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.02 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:54.260, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:54.264, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 58.92 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:56.282, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 68.11 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:56.282, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.49 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:56.282, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.61 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:40:58.303, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.73 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:40:58.307, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:40:58.309, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 59.31 W, 0 %, 9970 MiB, Not Active, Not Active
+2026/12/11 20:41:00.323, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.87 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:00.327, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 25.99 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:00.329, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1632 MHz, 60.98 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:41:02.345, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 53.29 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:02.349, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.28 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:02.353, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1328 MHz, 52.63 W, 3 %, 9981 MiB, Not Active, Not Active
+2026/12/11 20:41:04.361, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.53 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:04.363, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:04.366, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 772 MHz, 21.82 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:06.376, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.27 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:06.378, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:06.385, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 21.42 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:08.398, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.00 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:08.400, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:08.406, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1544 MHz, 57.55 W, 0 %, 9967 MiB, Not Active, Not Active
+2026/12/11 20:41:10.419, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.27 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:10.423, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:10.425, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1569 MHz, 57.39 W, 0 %, 9967 MiB, Not Active, Not Active
+2026/12/11 20:41:12.441, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 61.35 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:12.444, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:12.447, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1328 MHz, 51.75 W, 0 %, 9967 MiB, Not Active, Not Active
+2026/12/11 20:41:14.459, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.28 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:14.463, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.51 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:14.467, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1328 MHz, 51.46 W, 0 %, 9967 MiB, Not Active, Not Active
+2026/12/11 20:41:16.490, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.27 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:16.494, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:16.498, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 21.15 W, 0 %, 9967 MiB, Not Active, Not Active
+2026/12/11 20:41:18.508, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 53.87 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:18.510, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:18.514, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 607 MHz, 18.30 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:20.526, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 53.84 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:20.530, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.57 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:20.533, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.49 W, 1 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:22.539, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.24 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:22.542, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:22.547, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1544 MHz, 57.48 W, 0 %, 9966 MiB, Not Active, Not Active
+2026/12/11 20:41:24.558, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.60 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:24.558, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:24.558, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1569 MHz, 57.35 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:26.585, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 53.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:26.588, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:26.592, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1569 MHz, 57.68 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:28.607, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.57 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:28.611, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:28.613, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1328 MHz, 51.74 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:30.625, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.93 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:30.625, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:30.625, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 21.43 W, 1 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:32.648, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.18 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:32.651, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:32.655, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 23.08 W, 2 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:34.661, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 77.35 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:34.661, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:34.661, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 20.45 W, 2 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:36.686, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 58.93 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:36.688, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:36.692, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.49 W, 2 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:38.704, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 58.90 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:38.709, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:38.710, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1544 MHz, 57.46 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:40.724, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.78 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:40.729, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:40.729, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1569 MHz, 60.47 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:42.745, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 58.94 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:42.750, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:42.756, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.34 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:44.768, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.78 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:44.772, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:44.774, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 21.72 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:46.786, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.70 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:46.790, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:46.793, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.43 W, 3 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:48.811, 0, Tesla P100-PCIE-16GB, 3, 8, 57, 1328 MHz, 54.36 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:48.811, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.57 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:48.811, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.38 W, 10 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:50.834, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.28 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:50.837, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:50.843, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.39 W, 10 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:52.861, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.73 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:52.861, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:52.861, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.28 W, 4 %, 9966 MiB, Not Active, Not Active
+2026/12/11 20:41:54.880, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 65.48 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:54.884, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:54.887, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1544 MHz, 57.48 W, 2 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:56.904, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.91 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:56.908, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:56.911, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 31, 1569 MHz, 57.56 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:41:58.932, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.49 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:41:58.936, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:41:58.938, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.17 W, 0 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:42:00.945, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.17 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:00.948, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:00.952, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 21.72 W, 2 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:42:02.959, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.46 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:02.959, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:02.959, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.52 W, 10 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:42:04.985, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.54 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:04.987, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:04.987, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 5 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:42:07.006, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.03 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:07.010, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:07.012, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 20.45 W, 10 %, 9978 MiB, Not Active, Not Active
+2026/12/11 20:42:09.031, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 67.99 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:09.033, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.76 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:09.041, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 59.53 W, 3 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:42:11.055, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.66 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:11.059, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:11.062, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 59.00 W, 1 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:42:13.079, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 62.14 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:13.084, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:13.088, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.36 W, 3 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:42:15.094, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.64 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:15.096, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:15.100, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.56 W, 1 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:17.117, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 62.14 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:17.121, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:17.124, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.43 W, 13 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:19.137, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.01 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:19.140, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:19.143, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.49 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:21.157, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.78 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:21.160, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:21.164, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 17.99 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:23.182, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.47 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:23.186, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.51 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:23.190, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.07 W, 4 %, 9957 MiB, Not Active, Not Active
+2026/12/11 20:42:25.208, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.22 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:25.212, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:25.216, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.48 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:42:27.233, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.67 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:27.236, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:27.240, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.58 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:42:29.262, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.50 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:29.263, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:29.268, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.26 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:42:31.276, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.71 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:31.278, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.29 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:31.282, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.52 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:42:33.287, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.64 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:33.290, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:33.293, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.40 W, 0 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:42:35.306, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.44 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:35.306, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.57 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:35.306, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.00 W, 0 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:42:37.329, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.53 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:37.333, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:37.336, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.59 W, 0 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:42:39.357, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.51 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:39.362, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:39.364, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.85 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:41.375, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.91 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:41.379, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:41.385, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.37 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:43.401, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.91 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:43.405, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:43.407, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.65 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:45.417, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.92 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:45.421, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.01 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:45.426, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.65 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:47.441, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 66.79 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:47.443, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:47.450, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 20.94 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:49.465, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.00 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:49.468, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:49.472, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.10 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:51.487, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 54.82 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:51.491, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:51.493, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 0 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:53.513, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 62.10 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:53.515, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:53.519, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.62 W, 6 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:42:55.534, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.25 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:55.539, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:55.541, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.29 W, 1 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:57.548, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.06 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:57.552, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:57.556, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.46 W, 1 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:42:59.568, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 68.50 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:42:59.572, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:42:59.574, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.36 W, 1 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:43:01.592, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.36 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:01.594, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:01.598, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.73 W, 5 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:43:03.605, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.03 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:03.609, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:03.609, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.49 W, 20 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:43:05.633, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.47 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:05.633, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.05 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:05.639, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.19 W, 2 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:43:07.656, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.34 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:07.658, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.81 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:07.662, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 21.03 W, 2 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:43:09.683, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:09.685, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:09.685, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.85 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:11.709, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.23 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:11.714, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.51 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:11.717, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.95 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:13.735, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.22 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:13.739, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:13.741, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.55 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:15.759, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 55.28 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:15.762, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.52 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:15.764, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 52.15 W, 0 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:17.775, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 53.87 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:17.779, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:17.782, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.42 W, 5 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:19.786, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 1328 MHz, 53.87 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:19.786, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:19.794, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.39 W, 10 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:21.814, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 81.46 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:21.820, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:21.820, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.11 W, 10 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:23.840, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 64.53 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:23.844, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:23.846, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 1544 MHz, 58.60 W, 9 %, 9957 MiB, Not Active, Not Active
+2026/12/11 20:43:25.868, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 70.09 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:25.872, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:25.874, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.55 W, 2 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:27.893, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:27.895, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:27.899, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.78 W, 2 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:29.919, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.26 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:29.922, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.28 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:29.928, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.17 W, 2 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:31.945, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.06 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:31.949, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:31.951, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.14 W, 5 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:33.973, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 62.90 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:33.975, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:33.979, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 21.03 W, 2 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:35.995, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.79 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:35.999, 1, Tesla P100-PCIE-16GB, 3, 8, 36, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:36.001, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.39 W, 5 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:38.013, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.06 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:38.017, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:38.019, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.50 W, 5 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:40.028, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.97 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:40.030, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:40.034, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.46 W, 0 %, 9957 MiB, Not Active, Not Active
+2026/12/11 20:43:42.050, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.88 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:42.052, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:42.052, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.46 W, 1 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:44.073, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 67.23 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:44.076, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:44.076, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.46 W, 1 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:46.093, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.24 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:46.097, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:46.099, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.65 W, 1 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:48.118, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.05 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:48.120, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:48.126, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 23.40 W, 4 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:50.140, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.26 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:50.143, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:50.146, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 17.91 W, 9 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:52.154, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.57 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:52.157, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.32 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:52.159, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.69 W, 5 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:43:54.175, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.24 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:54.178, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.51 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:54.184, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 1544 MHz, 58.44 W, 40 %, 9949 MiB, Not Active, Not Active
+2026/12/11 20:43:56.194, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.01 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:56.198, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:56.203, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 59.10 W, 2 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:43:58.222, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.72 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:43:58.226, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.02 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:43:58.228, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 57.63 W, 1 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:44:00.237, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.54 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:00.239, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.27 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:00.243, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.39 W, 1 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:44:02.254, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.90 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:02.257, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:02.260, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 23.29 W, 7 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:44:04.276, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 55.05 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:04.280, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:04.284, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 19.07 W, 5 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:44:06.298, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.29 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:06.302, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:06.306, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.40 W, 6 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:44:08.323, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.30 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:08.327, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:08.327, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.20 W, 9 %, 9980 MiB, Not Active, Not Active
+2026/12/11 20:44:10.346, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 59.00 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:10.349, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.50 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:10.353, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 58.92 W, 1 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:12.367, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.93 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:12.371, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.49 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:12.374, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 58.95 W, 2 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:14.390, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.54 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:14.393, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.26 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:14.397, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 51.34 W, 2 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:16.417, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 69.59 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:16.421, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.25 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:16.423, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 53.02 W, 3 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:18.436, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.98 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:18.440, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.54 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:18.446, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 22.49 W, 5 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:20.462, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 57.74 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:20.466, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.57 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:20.468, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 607 MHz, 18.20 W, 9 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:22.484, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 60.18 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:22.488, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.56 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:22.492, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 607 MHz, 18.40 W, 9 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:24.508, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 58.39 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:24.508, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 27.00 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:24.512, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 28, 1544 MHz, 60.24 W, 39 %, 9948 MiB, Not Active, Not Active
+2026/12/11 20:44:26.533, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 63.13 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:26.536, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.51 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:26.540, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1544 MHz, 57.02 W, 1 %, 9968 MiB, Not Active, Not Active
+2026/12/11 20:44:28.552, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 56.16 W, 100 %, 606 MiB, Not Active, Not Active
+2026/12/11 20:44:28.556, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.23 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:28.560, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 63.12 W, 5 %, 9979 MiB, Not Active, Not Active
+2026/12/11 20:44:30.564, 0, Tesla P100-PCIE-16GB, 3, 8, 56, 1328 MHz, 41.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:30.564, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.28 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:30.570, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 59.52 W, 1 %, 10034 MiB, Not Active, Not Active
+2026/12/11 20:44:32.583, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 405 MHz, 29.31 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:32.583, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.55 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:32.592, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1569 MHz, 58.93 W, 1 %, 10034 MiB, Not Active, Not Active
+2026/12/11 20:44:34.606, 0, Tesla P100-PCIE-16GB, 3, 8, 55, 405 MHz, 29.06 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:34.612, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.30 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:34.612, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 1328 MHz, 52.29 W, 2 %, 10034 MiB, Not Active, Not Active
+2026/12/11 20:44:36.629, 0, Tesla P100-PCIE-16GB, 3, 8, 54, 405 MHz, 29.09 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:36.629, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.34 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:36.634, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 30, 772 MHz, 22.62 W, 5 %, 10034 MiB, Not Active, Not Active
+2026/12/11 20:44:38.643, 0, Tesla P100-PCIE-16GB, 3, 8, 54, 405 MHz, 29.09 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:38.647, 1, Tesla P100-PCIE-16GB, 3, 8, 37, 405 MHz, 26.33 W, 0 %, 16280 MiB, Not Active, Not Active
+2026/12/11 20:44:38.647, 2, NVIDIA GeForce GTX 1080 Ti, 3, 4, 29, 772 MHz, 23.31 W, 7 %, 10034 MiB, Not Active, Not Active

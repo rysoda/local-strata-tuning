@@ -1,0 +1,4 @@
+17:14:17 native: q4-ultra-256k-default: ready at http://127.0.0.1:8080 config: True setup: False partial bytes: {}
+Stopped q4-ultra-256k-default.
+Starting default {} [42, 40]
+default {'decode': 7.5393811297615, 'prefill': 83.91434542680351, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True} {'mtp': False, 'chunk': None, 'reserve': None}

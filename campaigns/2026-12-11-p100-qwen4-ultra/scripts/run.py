@@ -363,7 +363,7 @@ def main():
     with (ROOT/'state/runner.lock').open('a+b') as lock:
         lock.seek(0); msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
         state=bm.load(STATE)
-        if state['phase']=='complete': return
+        if state['phase'] in ('complete','stopped'): return
         if state.get('current') or state['phase']=='error' or any(not r.get('reviewed') for r in state['runs'].values()):
             raise RuntimeError('Unreviewed/incomplete attempt; inspect artifacts before resuming')
         if STOP.exists(): return

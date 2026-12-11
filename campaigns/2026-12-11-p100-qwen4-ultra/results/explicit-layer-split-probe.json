@@ -1,0 +1,27 @@
+{
+  "--layer-split auto": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "strata-q4-lite: unknown option --layer-split\n"
+  },
+  "--layer-split 20": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "strata-q4-lite: unknown option --layer-split\n"
+  },
+  "--split-device 1": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "strata-q4-lite: unknown option --split-device\n"
+  },
+  "--peer-device 1": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "strata-q4-lite: unknown option --peer-device\n"
+  },
+  "Control": {
+    "exit": 0,
+    "stdout": "[strata] Qwen4-35B-A3B: the engine does not take --layer-split, --split-device, so they are left out of its start\n[strata] Qwen4-35B-A3B: Windows: 12 GiB of RAM are kept free for the system and your programs (`--ram-reserve-mib N` in this model's options sets a number)\n{\"requested_split\": \"20\", \"visible_devices\": \"0,1\", \"resolved_args\": [\"--model\", \"C:\\\\Strata-data\\\\models\\\\qwen4-35b-a3b\\\\Qwen4-35B-A3B-Ultra.strata\", \"--ple-gguf\", \"C:\\\\Strata-data\\\\models\\\\qwen4-35b-a3b\\\\Qwen4-35B-A3B-PLE-Q8_0.gguf\", \"--max-ctx\", \"262144\", \"--kv\", \"int8\", \"--ram-reserve-mib\", \"13085\"]}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,6 @@
+BetterBench 0.6.1 · corpus v1.0 · 4 prompts in 1 categories
+phases: decode, prefill
+1 warmup + 5 measured passes per category  (quick mode — smoke check, not a publishable result)
+model max context: 262144 tokens (auto-detected from /v1/models)
+output: C:\ai\tuning\campaigns\2026-12-11-p100-qwen4-ultra\results\ref-a.json
+[single] code: warmup 1 + 5 runs

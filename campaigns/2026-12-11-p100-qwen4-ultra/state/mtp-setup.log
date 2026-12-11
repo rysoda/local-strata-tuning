@@ -1,0 +1,58 @@
+Strata - Qwen Qwen4-35B-A3B on a normal PC (a GPU + system RAM + CPU)
+
+=== Step 1: checking your PC ===
+  [!]  older NVIDIA GPUs (GTX 10 series, P100, V100) can run Qwen4-35B-A3B through its CUDA 12 engine, with plain kernels (no tensor cores): slower than an RTX 20 series or newer, and the speed depends mostly on how much of the model fits the card's memory
+  Your NVIDIA GPUs:
+    GPU 0: Tesla P100-PCIE-16GB, 16 GB VRAM - can be used
+    GPU 1: Tesla P100-PCIE-16GB, 16 GB VRAM - can be used
+    GPU 2: NVIDIA GeForce GTX 1080 Ti, 11 GB VRAM - can be used
+  [ok] GPU: Tesla P100-PCIE-16GB, 16.0 GB VRAM, compute capability 6.0, driver 576.57
+  [ok] CUDA 12: sm_60 is older than CUDA 13 supports (it dropped Pascal and Volta): Qwen4-35B-A3B runs its CUDA 12 engine on it, with plain kernels (no tensor cores), slower than on an RTX 20 series or newer
+  [ok] RAM: 64 GB
+  [ok] CPU: 11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz (AVX-512)
+  [ok] PCIe: 3.0 x8 - up to ~8 GB/s to the GPU: long prompts are read slower than on a PCIe 4.0 x16 PC (their experts are copied over it); the engine measures the link at start for the output speed
+  [!]  the GPU's PCIe link reads 8 of its 16 lanes right now (some cards narrow it when idle); if it stays narrow under load: is it in the right slot (the one wired x16), fully seated, and not sharing lanes with an M.2 drive? (the BIOS can say)
+
+=== Step 2: your choices ===
+
+  Qwen Qwen4-35B-A3B - Strata's own quantization of Qwen's model: a 35B-A3B mixture-of-experts model (3B active, thinking on or off, reads pictures): three builds, Compact for a 12 to 16 GB card, Balanced for 24 GB, Ultra for 32 GB and more
+  [ok] model: Qwen Qwen4-35B-A3B
+  Its license: Qwen's base model terms (the model card of Qwen/Qwen4-35B-A3B, Hugging Face revision e45bb9529f2e6c3f4c2c91984926a3e1619f296d)
+  [!]  GTX 10 / P100 (Pascal) (sm_60): runs the CUDA 12 engine with plain kernels (no tensor cores), slower than an RTX 20 series or newer
+  [ok] size: Ultra
+  [ok] context: 262144 tokens
+
+  [!]  A card of 1 GB holds only a small part of Ultra: the rest of the model is read from RAM, which is slower.
+  [!]  Ultra is bigger than this PC's memory suits (the rule recommends Compact).
+
+=== Step 3: Python packages ===
+  [ok] numpy, jinja2, regex, pyyaml, tqdm, requests, cmake, ninja, pillow, psutil, textual (the screens): bundled with the app
+
+=== Step 4: the Qwen4-35B-A3B engine ===
+  [ok] gguf-py 3cf0325 (the NVFP4-local converter)
+  [ok] engine for Qwen Qwen4-35B-A3B: 0.1.77 in C:\Users\John Doe\AppData\Local\Strata\components\shapes\q4_lite\engine\0.1.77-windows-x86_64-cuda-cuda12
+  [ok] engine: C:\Users\John Doe\AppData\Local\Strata\components\shapes\q4_lite\engine\0.1.77-windows-x86_64-cuda-cuda12\strata.exe
+
+=== Step 5: downloading Qwen Qwen4-35B-A3B Ultra ===
+  [ok] Qwen4-35B-A3B-Ultra.strata already downloaded
+  [ok] Qwen4-35B-A3B-PLE-Q8_0.gguf already downloaded
+  [ok] model file: C:\Strata-data\models\qwen4-35b-a3b\Qwen4-35B-A3B-Ultra.strata
+
+=== Step 6: preparing the model for Strata ===
+  [ok] tokenizer: C:\Strata-data\packs\qwen4-35b-a3b-ultra\tokenizer
+
+=== Step 7: writing the start script ===
+  [ok] pictures: off
+  Qwen4-35B-A3B-MTP.strata:   0.09 / 0.38 GB (24%)     Qwen4-35B-A3B-MTP.strata:   0.19 / 0.38 GB (51%)     Qwen4-35B-A3B-MTP.strata:   0.29 / 0.38 GB (78%)     Qwen4-35B-A3B-MTP.strata:   0.38 / 0.38 GB (100%)     Qwen4-35B-A3B-MTP.strata:   0.38 / 0.38 GB (100%)   
+  [ok] Qwen4-35B-A3B-MTP.strata downloaded
+  checking Qwen4-35B-A3B-MTP.strata (SHA-256, 0.4 GB) ...
+  [ok] MTP: on (Qwen4-35B-A3B-MTP.strata)
+  [ok] Loop: off. Looped transformer loops over each word twice. Performance will be slower but the quality of response will be higher with much less thinking. (--loop on turns it on)
+  [ok] start script: run-qwen4-35b-a3b-ultra.bat
+
+All set.
+  API (OpenAI):     http://127.0.0.1:8080/v1   (any API key; model name: qwen4-35b-a3b)
+  API (Anthropic):  http://127.0.0.1:8080/v1/messages
+  Loop:             off. Looped transformer loops over each word twice. Performance will be slower but the quality of response will be higher with much less thinking. Change it with --loop on|off
+  Effort:           High by default (how much it thinks; a request can ask the other way); change it with --effort off|low|high|xhigh
+  Next time:        just run START-HERE.bat (or run-qwen4-35b-a3b-ultra.bat) - it starts right away

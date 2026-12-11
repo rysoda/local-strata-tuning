@@ -1,0 +1,298 @@
+{
+  "phase": "stopped",
+  "current": null,
+  "runs": {
+    "default": {
+      "phase": "complete",
+      "server_pid": 5020,
+      "started": "2026-12-11 17:14:32",
+      "benchmark_pid": 10548,
+      "metrics": {
+        "decode": 7.5393811297615,
+        "prefill": 83.91434542680351,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-11 17:47:20",
+      "effective": {
+        "mtp": false,
+        "chunk": null,
+        "reserve": null
+      },
+      "mtp_log": [],
+      "hardware": {
+        "0": {
+          "peak_c": 61,
+          "min_free_mib": 606,
+          "max_util": 100,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "1": {
+          "peak_c": 40,
+          "min_free_mib": 16280,
+          "max_util": 0,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "2": {
+          "peak_c": 33,
+          "min_free_mib": 9955,
+          "max_util": 46,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        }
+      },
+      "reviewed": true
+    },
+    "chunk-1024": {
+      "phase": "complete",
+      "server_pid": 11340,
+      "started": "2026-12-11 17:47:33",
+      "benchmark_pid": 2700,
+      "metrics": {
+        "decode": 7.336772264285015,
+        "prefill": 89.96844886325266,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-11 18:18:54",
+      "effective": {
+        "mtp": false,
+        "chunk": 1024,
+        "reserve": null
+      },
+      "mtp_log": [],
+      "hardware": {
+        "0": {
+          "peak_c": 63,
+          "min_free_mib": 605,
+          "max_util": 100,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "1": {
+          "peak_c": 37,
+          "min_free_mib": 16280,
+          "max_util": 0,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "2": {
+          "peak_c": 35,
+          "min_free_mib": 9946,
+          "max_util": 40,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        }
+      },
+      "reviewed": true
+    },
+    "mtp-2": {
+      "phase": "complete",
+      "server_pid": 3596,
+      "started": "2026-12-11 18:19:07",
+      "benchmark_pid": 8852,
+      "metrics": {
+        "decode": 6.366964364023897,
+        "prefill": 70.76552869970959,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-11 18:58:22",
+      "effective": {
+        "mtp": true,
+        "chunk": null,
+        "reserve": null
+      },
+      "mtp_log": [
+        "strata-q4-lite: note: VRAM reserve 1000 -> 1439 MiB for the MTP drafter (prefill chunk 256, context 262144, 1 slot)",
+        "MTP: weights 203.4 MiB (fp32), experts 254 MiB, scratch + KV 489 MiB, load 0.5 s"
+      ],
+      "hardware": {
+        "0": {
+          "peak_c": 61,
+          "min_free_mib": 288,
+          "max_util": 100,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "1": {
+          "peak_c": 37,
+          "min_free_mib": 16280,
+          "max_util": 0,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "2": {
+          "peak_c": 35,
+          "min_free_mib": 9927,
+          "max_util": 50,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        }
+      },
+      "reviewed": true,
+      "initial_review": "MTP not proven active in engine logs; excluded from selection",
+      "review_note": "Engine metrics identify MTP and accepted drafts; candidate is slower, not a no-op."
+    },
+    "chunk-2048": {
+      "phase": "complete",
+      "server_pid": 8892,
+      "started": "2026-12-11 18:58:34",
+      "benchmark_pid": 4348,
+      "metrics": {
+        "decode": 7.073254421564263,
+        "prefill": 91.69397814425805,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-11 19:29:54",
+      "effective": {
+        "mtp": false,
+        "chunk": 2048,
+        "reserve": null
+      },
+      "mtp_log": [],
+      "hardware": {
+        "0": {
+          "peak_c": 64,
+          "min_free_mib": 606,
+          "max_util": 100,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "1": {
+          "peak_c": 37,
+          "min_free_mib": 16280,
+          "max_util": 0,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "2": {
+          "peak_c": 36,
+          "min_free_mib": 9938,
+          "max_util": 55,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        }
+      },
+      "reviewed": true
+    },
+    "other-p100": {
+      "phase": "complete",
+      "server_pid": 12656,
+      "started": "2026-12-11 19:30:07",
+      "benchmark_pid": 8612,
+      "metrics": {
+        "decode": 7.569462987329547,
+        "prefill": 83.58118606468561,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-11 20:02:59",
+      "effective": {
+        "mtp": false,
+        "chunk": null,
+        "reserve": null
+      },
+      "mtp_log": [],
+      "hardware": {
+        "0": {
+          "peak_c": 57,
+          "min_free_mib": 16280,
+          "max_util": 0,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "1": {
+          "peak_c": 63,
+          "min_free_mib": 606,
+          "max_util": 100,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "2": {
+          "peak_c": 36,
+          "min_free_mib": 9927,
+          "max_util": 55,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        }
+      },
+      "reviewed": true
+    },
+    "reserve-512": {
+      "phase": "complete",
+      "server_pid": 8848,
+      "started": "2026-12-11 20:03:11",
+      "benchmark_pid": 2620,
+      "metrics": {
+        "decode": 7.650968967566396,
+        "prefill": 84.16829124373174,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-11 20:35:46",
+      "effective": {
+        "mtp": false,
+        "chunk": null,
+        "reserve": 512
+      },
+      "mtp_log": [],
+      "hardware": {
+        "0": {
+          "peak_c": 63,
+          "min_free_mib": 480,
+          "max_util": 100,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "1": {
+          "peak_c": 57,
+          "min_free_mib": 16280,
+          "max_util": 0,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        },
+        "2": {
+          "peak_c": 36,
+          "min_free_mib": 9926,
+          "max_util": 55,
+          "thermal_timed": 0,
+          "thermal_all": 0
+        }
+      },
+      "reviewed": true
+    },
+    "ref-a": {
+      "phase": "interrupted",
+      "server_pid": 12792,
+      "started": "2026-12-11 20:35:58",
+      "benchmark_pid": 12696,
+      "error": "BetterBench exited 1",
+      "finished": "2026-12-11 20:44:29",
+      "note": "Explicit user-requested stop of single-P100 work; partial artifacts retained, no speed or quality score."
+    }
+  },
+  "supervisor_pid": 1404,
+  "updated": "2026-12-11 20:45:50+0100",
+  "availability": {
+    "config": true,
+    "setup": false,
+    "partial_bytes": {},
+    "listening": true
+  },
+  "interrupted_native": "q4-ultra-256k-default",
+  "sidecar": "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-MTP.strata",
+  "base_device": 0,
+  "base_reserve": null,
+  "supervisor_exit": "ref-a: BetterBench exited 1",
+  "disposition": "User requested dual-P100 only; installed Ultra binary rejects layer split. No profile deployed."
+}

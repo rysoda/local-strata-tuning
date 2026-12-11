@@ -1,0 +1,24 @@
+Waiting for current benchmark to checkpoint before resuming the upgraded supervisor.
+Refreshed the waiting supervisor before handoff; the active benchmark was not interrupted.
+Waiting for current benchmark to checkpoint before resuming the upgraded supervisor.
+Starting chunk-1024 {'args': {'--chunk': 1024}} [56, 33]
+chunk-1024 {'decode': 7.336772264285015, 'prefill': 89.96844886325266, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True} {'mtp': False, 'chunk': 1024, 'reserve': None}
+Starting mtp-2 {'mtp': 2} [57, 34]
+mtp-2 {'decode': 6.366964364023897, 'prefill': 70.76552869970959, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True} {'mtp': False, 'chunk': None, 'reserve': None}
+Starting chunk-2048 {'args': {'--chunk': 2048}} [56, 34]
+chunk-2048 {'decode': 7.073254421564263, 'prefill': 91.69397814425805, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True} {'mtp': False, 'chunk': 2048, 'reserve': None}
+Starting other-p100 {'gpu': 1} [57, 34]
+other-p100 {'decode': 7.569462987329547, 'prefill': 83.58118606468561, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True} {'mtp': False, 'chunk': None, 'reserve': None}
+Starting reserve-512 {'args': {'--vram-reserve': 512}} [35, 57]
+reserve-512 {'decode': 7.650968967566396, 'prefill': 84.16829124373174, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True} {'mtp': False, 'chunk': None, 'reserve': 512}
+Starting ref-a {'quality': True} [57, 35]
+Traceback (most recent call last):
+  File "C:\ai\tuning\campaigns\2026-12-11-p100-qwen4-ultra\scripts\worker.py", line 38, in <module>
+    run.main()
+  File "C:\ai\tuning\campaigns\2026-12-11-p100-qwen4-ultra\scripts\run.py", line 385, in main
+    run_one(state,label,arms[label],cap)
+  File "C:\ai\tuning\campaigns\2026-12-11-p100-qwen4-ultra\scripts\run.py", line 354, in run_one
+    inspect_run(label,state['runs'][label],cfg,arm)
+  File "C:\ai\tuning\campaigns\2026-12-11-p100-qwen4-ultra\scripts\run.py", line 275, in inspect_run
+    raise RuntimeError(f'{label}: '+run.get('error',run['phase']))
+RuntimeError: ref-a: BetterBench exited 1

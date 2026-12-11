@@ -1,7 +1,7 @@
 {
   "id": "2026-12-11-p100-qwen4-ultra",
   "title": "Qwen4 Ultra on Pascal",
-  "status": "running",
+  "status": "stopped",
   "hardware": {
     "gpu": [
       "2 x Tesla P100 PCIe 16 GiB TCC (one active per arm)",
@@ -28,7 +28,7 @@
   "report": "REPORT.md",
   "state": "state/queue-state.json",
   "completed_phase": null,
-  "completed_benchmarks": 0,
+  "completed_benchmarks": 6,
   "rejected_configurations": 0,
   "recommended_profile": null,
   "resume_script": "scripts/run.py",

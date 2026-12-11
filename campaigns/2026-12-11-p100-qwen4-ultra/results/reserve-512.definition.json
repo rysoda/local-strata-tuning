@@ -1,0 +1,10 @@
+{
+  "args": {
+    "--vram-reserve": 512
+  },
+  "card": 0,
+  "start_c": [
+    35,
+    57
+  ]
+}

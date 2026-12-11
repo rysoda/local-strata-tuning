@@ -1,0 +1,7 @@
+[strata] 2026-12-11 17:47:35 engine started: C:\Users\John Doe\AppData\Local\Strata\components\shapes\q4_lite\engine\0.1.77-windows-x86_64-cuda-cuda12\strata-q4-lite.exe --serve --model C:\Strata-data\models\qwen4-35b-a3b\Qwen4-35B-A3B-Ultra.strata --ple-gguf C:\Strata-data\models\qwen4-35b-a3b\Qwen4-35B-A3B-PLE-Q8_0.gguf --max-ctx 262144 --kv int8 --chunk 1024 --ram-reserve-mib 13085
+model Qwen4-35B-A3B-Ultra tier ultra format strata_v1.2 geometry q4_lite, 894 trunk tensors
+PLE table Q8_0: 160003086 rows
+q4lite: mixers state arena 3372.7 MiB for 1 slot(s)
+experts: 3247 in VRAM (8.85 GiB), 6993 in pinned host memory (14.42 GiB), ranked by STRP profile; card free before 9.48 GiB
+q4lite: trunk 2.28 GiB, experts 23.27 GiB, 40 layers, load 10.7 s, packed S8 copies 0.00 GiB, embed_tokens on the host
+PLE table: locked in RAM (20.3 GiB; RAM budget 51.1 GiB, experts pinned 14.4 GiB)

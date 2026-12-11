@@ -1,0 +1,73 @@
+{
+  "exe": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata-q4-lite.exe",
+  "args": [
+    "--model",
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-Ultra.strata",
+    "--ple-gguf",
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-PLE-Q8_0.gguf",
+    "--max-ctx",
+    "262144",
+    "--kv",
+    "int8",
+    "--parallel",
+    "1",
+    "--vram-reserve",
+    "512"
+  ],
+  "cwd": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78",
+  "tokenizer": "C:\\Strata-data\\packs\\qwen4-35b-a3b-ultra\\tokenizer",
+  "model_name": "qwen4-35b-a3b-ultra",
+  "arch": "qwen4exp_q4_lite",
+  "log": "C:\\ai\\tuning\\campaigns\\2026-12-11-p100-qwen4-ultra\\results\\reserve-512.engine.log",
+  "lib_dirs": [],
+  "port": 8080,
+  "drafting": "off",
+  "effort": "high",
+  "thinking": "on",
+  "ui_thinking_written": "on",
+  "gpus_asked": true,
+  "shape_title": "Qwen Qwen4-35B-A3B",
+  "args_written": [
+    "--model",
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-Ultra.strata",
+    "--ple-gguf",
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-PLE-Q8_0.gguf",
+    "--max-ctx",
+    "262144",
+    "--kv",
+    "int8"
+  ],
+  "state_epoch": 1,
+  "host": "127.0.0.1",
+  "api_key": "<REDACTED>",
+  "open_browser": false,
+  "gpu": 0,
+  "gpu_order": "as_given",
+  "gpu_cards": {
+    "0": "Tesla P100-PCIE-16GB",
+    "1": "Tesla P100-PCIE-16GB",
+    "2": "GTX 1080 Ti"
+  },
+  "ui_effort_base": {
+    "effort": "high",
+    "thinking": "on",
+    "ui_thinking_written": "on"
+  },
+  "args_derived": [
+    "--model",
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-Ultra.strata",
+    "--ple-gguf",
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-PLE-Q8_0.gguf",
+    "--max-ctx",
+    "262144",
+    "--kv",
+    "int8"
+  ],
+  "parallel": 1,
+  "draft_costs": false,
+  "env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "STRATA_NO_AUTO_CONVERSATION_CACHE": "1",
+    "STRATA_ROUTE_TAIL_SKIP": "0"
+  }
+}
