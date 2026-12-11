@@ -2,9 +2,14 @@
 import runpy
 import sys
 from pathlib import Path
+import urllib.request
 
 repo = Path(__file__).resolve().parents[3]
-# Run the shared structured response, tool call, 32K and 119K tests.
+# ~85 tok/s at 12K makes the standalone path much slower than Flash-Next.
+# Retain the same content depths; only allow more wall time for the response.
+request = urllib.request
+original_urlopen = request.urlopen
+request.urlopen = lambda *a, **k: original_urlopen(*a, **{**k, 'timeout': 7200})
 checks = runpy.run_path(str(repo/'tools/sanity.py'), run_name='__main__')
 tok, chat, records, save = (checks[k] for k in ('tok','chat','records','save'))
 rng = checks['random'].Random(45173)
@@ -21,11 +26,7 @@ for i,f in enumerate((.1,.5,.9),1):
     prev=n
 pieces.append(tok.decode(ids[prev:depth]))
 prompt='Report the recorded KEY values only, as JSON.\n'+''.join(pieces)+'\nReturn exactly a JSON object with KEY_1, KEY_2, KEY_3 and their recorded values.'
-# Allow this single longer request more time on offloaded Pascal.
-request = checks['urllib'].request
-original_urlopen = request.urlopen
 try:
-    request.urlopen = lambda *a, **k: original_urlopen(*a, **{**k, 'timeout': 2400})
     chat('recall-near-256k',prompt,expected)
 finally:
     request.urlopen = original_urlopen

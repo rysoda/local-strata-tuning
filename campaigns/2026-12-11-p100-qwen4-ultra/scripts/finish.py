@@ -99,13 +99,16 @@ def publish():
     import run
     state=bm.load(run.STATE)
     if state['phase']!='complete': raise RuntimeError('Refusing final publication of incomplete measurements')
-    def cmd(*args,timeout=240): return sp.run(args,cwd=REPO,check=True,timeout=timeout)
+    def cmd(*args,timeout=240): return sp.run(args,cwd=REPO,check=True,timeout=timeout,env=dict(os.environ,GIT_TERMINAL_PROMPT='0'))
+    def git_text(*args): return sp.check_output(['git',*args],cwd=REPO,text=True,timeout=30).strip()
+    if git_text('branch','--show-current')!='main' or git_text('diff','--cached','--name-only'):
+        raise RuntimeError('Expected main and an untouched index for autonomous publication')
     cmd(sys.executable,'tools/publish_configs.py','--campaign',ROOT.name)
     report(state); run.checkpoint(state)
     cmd(sys.executable,'tools/validate_repository.py')
-    cmd('git','add','--',str(ROOT.relative_to(REPO)),'README.md')
-    lines=sp.check_output(['git','diff','--cached','--name-only'],cwd=REPO,text=True).splitlines()
-    if not lines or any(k!='README.md' and (not k.startswith('campaigns/'+ROOT.name+'/') or '/private/' in k) for k in lines):
+    cmd('git','add','--',str(ROOT.relative_to(REPO)))
+    lines=git_text('diff','--cached','--name-only').splitlines()
+    if not lines or any(not k.startswith('campaigns/'+ROOT.name+'/') or '/private/' in k for k in lines):
         raise RuntimeError('Unexpected staged paths; refusing commit')
     cmd('git','diff','--cached','--check','--','README.md',f'{ROOT.relative_to(REPO).as_posix()}/*.md',f'{ROOT.relative_to(REPO).as_posix()}/scripts/*.py')
     cmd('git','commit','-m','Tune Qwen4 Ultra on Pascal with Strata 0.1.77')

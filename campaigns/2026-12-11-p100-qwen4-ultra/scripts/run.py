@@ -203,14 +203,15 @@ def decide_arms(state):
     arms = {BASE:{}}
     if BASE not in state['runs'] or not state['runs'][BASE].get('reviewed'): return arms
     defaults = state['runs'][BASE]['effective']
-    # Placement control on the identical second P100. Screen MTP early: it is the only major decode lever on this host.
+    # Native progress advances by 512 tokens. Test two larger chunks to amortize offload, and MTP early for decode.
+    chunk = defaults.get('chunk')
+    if chunk != 1024: arms['chunk-1024']={'args':{'--chunk':1024}}
     if state.get('sidecar'):
         arms['mtp-off' if defaults.get('mtp') else 'mtp-2']={'mtp':0 if defaults.get('mtp') else 2}
+    if chunk != 2048: arms['chunk-2048']={'args':{'--chunk':2048}}
+    if state.get('sidecar') and not state['runs'].get('mtp-2',{}).get('ineffective'):
         arms['mtp-3']={'mtp':3}
     arms['other-p100'] = {'gpu':1-state['base_device']}
-    chunk = defaults.get('chunk')
-    for size in (512,2048):
-        if chunk != size: arms[f'chunk-{size}']={'args':{'--chunk':size}}
     reserve = defaults.get('reserve') or 640
     v = 512 if reserve > 512 else 896
     arms[f'reserve-{v}']={'args':{'--vram-reserve':v}}
@@ -316,6 +317,7 @@ class QualityProcess:
     def run(self, cmd, *args, **kwargs):
         if len(cmd)>1 and Path(cmd[1])==REPO/'tools/sanity.py':
             cmd=[cmd[0],str(ROOT/'scripts/sanity.py'),*cmd[2:]]
+            kwargs['timeout']=14400
         return sp.run(cmd,*args,**kwargs)
 
 
