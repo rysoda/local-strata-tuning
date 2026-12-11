@@ -4,7 +4,7 @@ Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Win
 
 **Latest measured campaign:** [Qwen engine 0.1.72 → 0.1.73](campaigns/2026-12-09-dual-p100-engine-0173/REPORT.md). 53.86 → 50.24 decode and 419.73 → 418.87 prefill tok/s (projection-free). Selected **0.1.72 / inherited**. older engine retained; startup unchanged and service left offline as found. The older results below are historical.
 
-**Qwen4 Ultra tuning:** [Pascal campaign](campaigns/2026-12-11-p100-qwen4-ultra/) · [live report and manual profile instructions](campaigns/2026-12-11-p100-qwen4-ultra/REPORT.md). Separate from the Flash-Next startup recommendation.
+**Qwen4 UD-Q6_K_XL tuning:** [dual-P100 campaign](campaigns/2026-12-12-dual-p100-qwen4-q6/) · [live report](campaigns/2026-12-12-dual-p100-qwen4-q6/REPORT.md). The [Ultra investigation](campaigns/2026-12-11-p100-qwen4-ultra/REPORT.md) was a separate, closed single-P100 campaign with no deployment.
 
 ## Previous setup at a glance
 

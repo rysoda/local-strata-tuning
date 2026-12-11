@@ -1,0 +1,15 @@
+{
+  "phase": "running",
+  "current": "default",
+  "runs": {
+    "default": {
+      "phase": "benchmark-running",
+      "server_pid": 10916,
+      "started": "2026-12-12 00:18:57",
+      "benchmark_pid": 17740
+    }
+  },
+  "deployment": "isolated tests; original temporarily stopped",
+  "supervisor_pid": 14940,
+  "updated": "2026-12-12 00:19:39+0100"
+}

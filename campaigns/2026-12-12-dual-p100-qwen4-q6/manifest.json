@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-12-dual-p100-qwen4-q6",
+  "title": "Dual P100 Qwen4 UD-Q6_K_XL 256K tuning",
+  "status": "running",
+  "hardware": {
+    "gpu": [
+      "P100 16 GiB TCC GPU0",
+      "P100 16 GiB TCC GPU1"
+    ],
+    "cpu": "Intel Core i5-11400F 6C/12T",
+    "ram_gib": 63.89,
+    "pcie": "PCIe 3 x8/x8; 1080 Ti display excluded"
+  },
+  "software": {
+    "engine": "Qwen4 GGUF strata.exe 0.1.77 Windows CUDA 12",
+    "control": "0.1.78",
+    "betterbench": "0.6.1",
+    "os": "Windows 11"
+  },
+  "model": {
+    "name": "qwen4-35b-a3b-ud-q6_k_xl",
+    "context": 262144,
+    "kv": "int8",
+    "kv_resident": 32768,
+    "ple": "Q8_0",
+    "effort": "high"
+  },
+  "workload": "../../workloads/betterbench-16k.json",
+  "report": "REPORT.md",
+  "state": "state/queue-state.json",
+  "completed_phase": null,
+  "completed_benchmarks": 0,
+  "rejected_configurations": 0,
+  "recommended_profile": null,
+  "resume_script": "scripts/run.py",
+  "pause_file": "state/STOP",
+  "related_campaigns": [
+    "2026-12-11-p100-qwen4-ultra",
+    "2026-12-09-dual-p100-engine-0173"
+  ]
+}
