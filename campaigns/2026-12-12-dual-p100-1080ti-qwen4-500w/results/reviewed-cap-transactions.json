@@ -1,0 +1,254 @@
+[
+  {
+    "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+    "watts": 140,
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:04:00.0 was set to 140.00 W from 330.00 W.\nAll done.\n",
+    "stderr": "",
+    "after": [
+      {
+        "index": "0",
+        "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+        "power.limit": "250.00",
+        "power.draw": "39.13",
+        "temperature.gpu": "51",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "1",
+        "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+        "power.limit": "250.00",
+        "power.draw": "41.27",
+        "temperature.gpu": "50",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "2",
+        "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+        "power.limit": "140.00",
+        "power.draw": "18.88",
+        "temperature.gpu": "26",
+        "memory.used": "1369",
+        "memory.free": "9739",
+        "utilization.gpu": "14",
+        "clocks.sm": "607"
+      }
+    ]
+  },
+  {
+    "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+    "watts": 180,
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:01:00.0 was set to 180.00 W from 250.00 W.\nAll done.\n",
+    "stderr": "",
+    "after": [
+      {
+        "index": "0",
+        "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+        "power.limit": "180.00",
+        "power.draw": "39.17",
+        "temperature.gpu": "51",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "1",
+        "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+        "power.limit": "250.00",
+        "power.draw": "29.78",
+        "temperature.gpu": "50",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "405"
+      },
+      {
+        "index": "2",
+        "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+        "power.limit": "140.00",
+        "power.draw": "18.70",
+        "temperature.gpu": "26",
+        "memory.used": "1369",
+        "memory.free": "9739",
+        "utilization.gpu": "9",
+        "clocks.sm": "607"
+      }
+    ]
+  },
+  {
+    "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+    "watts": 180,
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:02:00.0 was set to 180.00 W from 250.00 W.\nAll done.\n",
+    "stderr": "",
+    "after": [
+      {
+        "index": "0",
+        "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+        "power.limit": "180.00",
+        "power.draw": "28.35",
+        "temperature.gpu": "51",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "405"
+      },
+      {
+        "index": "1",
+        "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+        "power.limit": "180.00",
+        "power.draw": "29.53",
+        "temperature.gpu": "50",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "405"
+      },
+      {
+        "index": "2",
+        "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+        "power.limit": "140.00",
+        "power.draw": "19.78",
+        "temperature.gpu": "26",
+        "memory.used": "1369",
+        "memory.free": "9739",
+        "utilization.gpu": "9",
+        "clocks.sm": "607"
+      }
+    ]
+  },
+  {
+    "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+    "watts": 250,
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:02:00.0 was set to 250.00 W from 180.00 W.\nAll done.\n",
+    "stderr": "",
+    "after": [
+      {
+        "index": "0",
+        "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+        "power.limit": "180.00",
+        "power.draw": "42.00",
+        "temperature.gpu": "53",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "100",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "1",
+        "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+        "power.limit": "250.00",
+        "power.draw": "45.01",
+        "temperature.gpu": "53",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "2",
+        "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+        "power.limit": "140.00",
+        "power.draw": "73.28",
+        "temperature.gpu": "34",
+        "memory.used": "1358",
+        "memory.free": "9750",
+        "utilization.gpu": "2",
+        "clocks.sm": "1999"
+      }
+    ]
+  },
+  {
+    "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+    "watts": 250,
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:01:00.0 was set to 250.00 W from 180.00 W.\nAll done.\n",
+    "stderr": "",
+    "after": [
+      {
+        "index": "0",
+        "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+        "power.limit": "250.00",
+        "power.draw": "42.05",
+        "temperature.gpu": "53",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "1",
+        "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+        "power.limit": "250.00",
+        "power.draw": "44.89",
+        "temperature.gpu": "53",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "2",
+        "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+        "power.limit": "140.00",
+        "power.draw": "23.18",
+        "temperature.gpu": "34",
+        "memory.used": "1358",
+        "memory.free": "9750",
+        "utilization.gpu": "7",
+        "clocks.sm": "1202"
+      }
+    ]
+  },
+  {
+    "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+    "watts": 330,
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:04:00.0 was set to 330.00 W from 140.00 W.\nAll done.\n",
+    "stderr": "",
+    "after": [
+      {
+        "index": "0",
+        "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+        "power.limit": "250.00",
+        "power.draw": "42.00",
+        "temperature.gpu": "53",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "1",
+        "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+        "power.limit": "250.00",
+        "power.draw": "44.86",
+        "temperature.gpu": "53",
+        "memory.used": "9",
+        "memory.free": "16280",
+        "utilization.gpu": "0",
+        "clocks.sm": "1328"
+      },
+      {
+        "index": "2",
+        "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+        "power.limit": "330.00",
+        "power.draw": "23.36",
+        "temperature.gpu": "32",
+        "memory.used": "1358",
+        "memory.free": "9750",
+        "utilization.gpu": "4",
+        "clocks.sm": "1202"
+      }
+    ]
+  }
+]

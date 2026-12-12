@@ -1,0 +1,153 @@
+{
+  "native": {
+    "pid": 2496,
+    "engine_pid": 5168,
+    "engine_path": "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.72-windows-x86_64-cuda-cuda12\\strata.exe",
+    "binds": [
+      "0.0.0.0"
+    ]
+  },
+  "model_files": {
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin": [
+      81944,
+      1797023184230772400
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\mmproj-BF16.gguf": [
+      902822144,
+      1797023035484909300
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt\\.strata-drafter-source.json": [
+      94,
+      1797028731462170800
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt\\.strata-prepared.json": [
+      61,
+      1797028731458172600
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt\\dense.bin": [
+      69106688,
+      1797028731322943200
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt\\dense.txt": [
+      1860,
+      1797028731322943200
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt\\experts.bin": [
+      855638016,
+      1797028729893989700
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt\\experts.txt": [
+      93,
+      1797028729894961700
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf": [
+      21760487616,
+      1797022979605809100
+    ],
+    "C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf": [
+      29535837312,
+      1797028661900514800
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\.strata-prepared.json": [
+      173,
+      1797028683131746700
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\compat-bf16.json": [
+      33927,
+      1797028681417511700
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\conversions.json": [
+      136086,
+      1797028681201347300
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\dense.bin": [
+      809652736,
+      1797028681167061600
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\index.txt": [
+      77114,
+      1797028681197300100
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\native_experts.txt": [
+      2729,
+      1797028683011670300
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\tokenizer\\chat_template.jinja": [
+      11373,
+      1797028682982529200
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\tokenizer\\merges.txt": [
+      3600844,
+      1797028682545458300
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\tokenizer\\token_type.json": [
+      744960,
+      1797028682563542300
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\tokenizer\\tokenizer.json": [
+      536,
+      1797028682567673800
+    ],
+    "C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl\\tokenizer\\vocab.json": [
+      5737005,
+      1797028682437690200
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\python\\python.exe": [
+      91648,
+      1796295643383698200
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\serve\\qwen4_kind.py": [
+      61236,
+      1796855502704172600
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\serve\\server.py": [
+      686800,
+      1796855502715207700
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe": [
+      542937600,
+      1797004658492228100
+    ]
+  },
+  "original_model": "qwen4-35b-a3b-ud-q6_k_xl",
+  "original_gpu": [
+    {
+      "index": "0",
+      "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "power.limit": "250.00",
+      "power.draw": "34.73",
+      "temperature.gpu": "50",
+      "memory.used": "15835",
+      "memory.free": "453",
+      "utilization.gpu": "0",
+      "clocks.sm": "1189"
+    },
+    {
+      "index": "1",
+      "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+      "power.limit": "250.00",
+      "power.draw": "35.90",
+      "temperature.gpu": "50",
+      "memory.used": "15403",
+      "memory.free": "885",
+      "utilization.gpu": "0",
+      "clocks.sm": "1189"
+    },
+    {
+      "index": "2",
+      "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "power.limit": "330.00",
+      "power.draw": "19.68",
+      "temperature.gpu": "25",
+      "memory.used": "1606",
+      "memory.free": "9502",
+      "utilization.gpu": "14",
+      "clocks.sm": "607"
+    }
+  ],
+  "planned_caps": [
+    180,
+    180,
+    140
+  ]
+}

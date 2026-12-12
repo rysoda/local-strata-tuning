@@ -1,0 +1,41 @@
+{
+  "phase": "screen-complete",
+  "current": null,
+  "runs": {
+    "power-cap-preflight": {
+      "phase": "preflight-passed",
+      "setter_verified": true,
+      "original_caps_verified": true
+    },
+    "B-check": {
+      "phase": "blocked",
+      "owned_pid": 19676
+    },
+    "B-check-1280": {
+      "phase": "complete",
+      "owned_pid": 8164
+    },
+    "A1": {
+      "phase": "complete",
+      "owned_pid": 17836
+    },
+    "B1": {
+      "phase": "complete",
+      "owned_pid": 8492
+    },
+    "B2": {
+      "phase": "complete",
+      "owned_pid": 13000
+    },
+    "A2": {
+      "phase": "complete",
+      "owned_pid": 19404
+    }
+  },
+  "updated": "2026-12-12 14:21:54+0100",
+  "original_caps_verified": true,
+  "original_service_verified": true,
+  "restore_errors": [],
+  "reviewed_previous_error": "RuntimeError('Expected layer ranges, two sessions per GPU, and matching engine settings not verified')",
+  "reviewed_cleanup_error": "RuntimeError('Port or competing process active')"
+}

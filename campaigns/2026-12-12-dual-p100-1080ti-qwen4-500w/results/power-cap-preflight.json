@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-12T13:58:26.436754+01:00",
+  "before": [
+    {
+      "index": "0",
+      "name": "Tesla P100-PCIE-16GB",
+      "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "pci.bus_id": "00000000:01:00.0",
+      "driver_model.current": "TCC",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "8",
+      "power.limit": "250.00",
+      "power.default_limit": "250.00",
+      "power.min_limit": "125.00",
+      "power.max_limit": "250.00",
+      "temperature.gpu": "50",
+      "power.draw": "34.49",
+      "utilization.gpu": "0"
+    },
+    {
+      "index": "1",
+      "name": "Tesla P100-PCIE-16GB",
+      "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+      "pci.bus_id": "00000000:02:00.0",
+      "driver_model.current": "TCC",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "8",
+      "power.limit": "250.00",
+      "power.default_limit": "250.00",
+      "power.min_limit": "125.00",
+      "power.max_limit": "250.00",
+      "temperature.gpu": "50",
+      "power.draw": "36.13",
+      "utilization.gpu": "0"
+    },
+    {
+      "index": "2",
+      "name": "NVIDIA GeForce GTX 1080 Ti",
+      "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "pci.bus_id": "00000000:04:00.0",
+      "driver_model.current": "WDDM",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "4",
+      "power.limit": "330.00",
+      "power.default_limit": "280.00",
+      "power.min_limit": "140.00",
+      "power.max_limit": "330.00",
+      "temperature.gpu": "25",
+      "power.draw": "19.08",
+      "utilization.gpu": "32"
+    }
+  ],
+  "approved_board_cap_w": 500,
+  "planned_caps_w": [
+    180,
+    180,
+    140
+  ],
+  "restore_caps_w": {
+    "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999": 250.0,
+    "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6": 250.0,
+    "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23": 330.0
+  },
+  "active_service": {
+    "native_slug": "dual-p100-tuned-256k",
+    "port": 8080,
+    "observed_owner_pid": 2496
+  },
+  "workload_started": false,
+  "service_interrupted": false,
+  "setter": {
+    "command": [
+      "nvidia-smi",
+      "-i",
+      "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "-pl",
+      "140"
+    ],
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:04:00.0 was set to 140.00 W from 330.00 W.\nAll done.\n",
+    "stderr": ""
+  },
+  "after_set": [
+    {
+      "index": "0",
+      "name": "Tesla P100-PCIE-16GB",
+      "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "pci.bus_id": "00000000:01:00.0",
+      "driver_model.current": "TCC",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "8",
+      "power.limit": "250.00",
+      "power.default_limit": "250.00",
+      "power.min_limit": "125.00",
+      "power.max_limit": "250.00",
+      "temperature.gpu": "50",
+      "power.draw": "34.49",
+      "utilization.gpu": "0"
+    },
+    {
+      "index": "1",
+      "name": "Tesla P100-PCIE-16GB",
+      "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+      "pci.bus_id": "00000000:02:00.0",
+      "driver_model.current": "TCC",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "8",
+      "power.limit": "250.00",
+      "power.default_limit": "250.00",
+      "power.min_limit": "125.00",
+      "power.max_limit": "250.00",
+      "temperature.gpu": "51",
+      "power.draw": "36.13",
+      "utilization.gpu": "0"
+    },
+    {
+      "index": "2",
+      "name": "NVIDIA GeForce GTX 1080 Ti",
+      "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "pci.bus_id": "00000000:04:00.0",
+      "driver_model.current": "WDDM",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "4",
+      "power.limit": "140.00",
+      "power.default_limit": "280.00",
+      "power.min_limit": "140.00",
+      "power.max_limit": "330.00",
+      "temperature.gpu": "25",
+      "power.draw": "18.69",
+      "utilization.gpu": "16"
+    }
+  ],
+  "setter_verified": true,
+  "restore_setter": {
+    "command": [
+      "nvidia-smi",
+      "-i",
+      "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "-pl",
+      "330"
+    ],
+    "returncode": 0,
+    "stdout": "Power limit for GPU 00000000:04:00.0 was set to 330.00 W from 140.00 W.\nAll done.\n",
+    "stderr": ""
+  },
+  "final": [
+    {
+      "index": "0",
+      "name": "Tesla P100-PCIE-16GB",
+      "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "pci.bus_id": "00000000:01:00.0",
+      "driver_model.current": "TCC",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "8",
+      "power.limit": "250.00",
+      "power.default_limit": "250.00",
+      "power.min_limit": "125.00",
+      "power.max_limit": "250.00",
+      "temperature.gpu": "50",
+      "power.draw": "34.71",
+      "utilization.gpu": "0"
+    },
+    {
+      "index": "1",
+      "name": "Tesla P100-PCIE-16GB",
+      "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+      "pci.bus_id": "00000000:02:00.0",
+      "driver_model.current": "TCC",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "8",
+      "power.limit": "250.00",
+      "power.default_limit": "250.00",
+      "power.min_limit": "125.00",
+      "power.max_limit": "250.00",
+      "temperature.gpu": "50",
+      "power.draw": "35.89",
+      "utilization.gpu": "0"
+    },
+    {
+      "index": "2",
+      "name": "NVIDIA GeForce GTX 1080 Ti",
+      "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "pci.bus_id": "00000000:04:00.0",
+      "driver_model.current": "WDDM",
+      "driver_version": "576.57",
+      "pcie.link.gen.current": "3",
+      "pcie.link.width.current": "4",
+      "power.limit": "330.00",
+      "power.default_limit": "280.00",
+      "power.min_limit": "140.00",
+      "power.max_limit": "330.00",
+      "temperature.gpu": "25",
+      "power.draw": "18.49",
+      "utilization.gpu": "9"
+    }
+  ],
+  "original_caps_verified": true
+}

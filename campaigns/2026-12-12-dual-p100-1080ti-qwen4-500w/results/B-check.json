@@ -1,0 +1,99 @@
+{
+  "order": [
+    2,
+    0,
+    1
+  ],
+  "split": "6,23",
+  "initial_gpu": [
+    {
+      "index": "0",
+      "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "power.limit": "180.00",
+      "power.draw": "39.16",
+      "temperature.gpu": "51",
+      "memory.used": "9",
+      "memory.free": "16280",
+      "utilization.gpu": "0",
+      "clocks.sm": "1316"
+    },
+    {
+      "index": "1",
+      "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+      "power.limit": "180.00",
+      "power.draw": "30.25",
+      "temperature.gpu": "50",
+      "memory.used": "9",
+      "memory.free": "16280",
+      "utilization.gpu": "0",
+      "clocks.sm": "569"
+    },
+    {
+      "index": "2",
+      "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "power.limit": "140.00",
+      "power.draw": "19.77",
+      "temperature.gpu": "25",
+      "memory.used": "1606",
+      "memory.free": "9502",
+      "utilization.gpu": "9",
+      "clocks.sm": "607"
+    }
+  ],
+  "rounds": [],
+  "health": {
+    "status": "ok",
+    "max_context": 262144,
+    "model": "qwen4-35b-a3b-ud-q6_k_xl",
+    "family": "qwen4",
+    "images": true,
+    "api_key": true,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "loaded_gpu": [
+    {
+      "index": "0",
+      "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "power.limit": "180.00",
+      "power.draw": "34.66",
+      "temperature.gpu": "51",
+      "memory.used": "13684",
+      "memory.free": "2604",
+      "utilization.gpu": "0",
+      "clocks.sm": "1189"
+    },
+    {
+      "index": "1",
+      "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+      "power.limit": "180.00",
+      "power.draw": "35.78",
+      "temperature.gpu": "50",
+      "memory.used": "15060",
+      "memory.free": "1228",
+      "utilization.gpu": "0",
+      "clocks.sm": "1189"
+    },
+    {
+      "index": "2",
+      "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "power.limit": "140.00",
+      "power.draw": "73.53",
+      "temperature.gpu": "32",
+      "memory.used": "8174",
+      "memory.free": "2934",
+      "utilization.gpu": "2",
+      "clocks.sm": "2050"
+    }
+  ],
+  "startup_evidence": [
+    "[strata] 2026-12-12 14:01:35 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 960 --kv int8 --vision --max-context 262144 --kv-resident 32768 --batch 2 --layer-split 6,23 --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+    "strata serve: layer split: layers 0-5 (CUDA0), 6-22 (CUDA1), 23-39 (CUDA2), one hand-off per window",
+    "strata generate: --batch: 2 slot sessions on CUDA0 (0.14 GiB each); 8.95 GiB free",
+    "strata generate: --batch: 2 slot sessions on CUDA1 (0.35 GiB each); 13.16 GiB free",
+    "strata generate: --batch: 2 slot sessions on CUDA2 (0.41 GiB each); 12.46 GiB free"
+  ],
+  "error": "RuntimeError('Expected layer ranges, two sessions per GPU, and matching engine settings not verified')",
+  "telemetry_faults": []
+}
