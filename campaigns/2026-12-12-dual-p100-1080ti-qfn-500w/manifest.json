@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-12-dual-p100-1080ti-qfn-500w",
+  "title": "QFN IQ3_S two-slot topology comparison at 500 W board caps",
+  "status": "complete-screening",
+  "hardware": {
+    "gpu": ["Tesla P100 16 GiB TCC GPU0", "Tesla P100 16 GiB TCC GPU1", "GTX 1080 Ti WDDM GPU2"],
+    "cpu": "Intel Core i5-11400F 6C/12T",
+    "ram_gib": 63.89,
+    "pcie": "PCIe 3 x8/x8/x4",
+    "test_power_caps_w": [180, 180, 140]
+  },
+  "software": {
+    "engine": "QFN 0.1.72 Windows CUDA 12",
+    "control": "0.1.78",
+    "betterbench": null,
+    "os": "Windows 11"
+  },
+  "model": {
+    "name": "qwen3.8-flash-next-iq3_s",
+    "context": 262144,
+    "kv": "int8",
+    "kv_resident": 32768,
+    "slots": 2,
+    "projection": "inherited boot profile; fixed across arms"
+  },
+  "workload": null,
+  "report": "REPORT.md",
+  "state": "state/queue-state.json",
+  "completed_phase": "screen-complete",
+  "completed_benchmarks": 4,
+  "rejected_configurations": 0,
+  "recommended_profile": null,
+  "resume_script": null,
+  "pause_file": "state/STOP",
+  "related_campaigns": ["2026-12-12-dual-p100-1080ti-qfn-600w", "2026-12-12-dual-p100-1080ti-qwen4-500w"]
+}

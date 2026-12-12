@@ -1,0 +1,152 @@
+{
+  "native": "Nothing from `strata launch` is running.",
+  "model_files": {
+    "C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf": [
+      54817524224,
+      1793097806997196900
+    ],
+    "C:\\Strata-data\\models\\IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf": [
+      28800138432,
+      1792704719386664400
+    ],
+    "C:\\Strata-data\\models\\mmproj-Qwen3.8-Flash-Next-BF16.gguf": [
+      907543008,
+      1792704758244727600
+    ],
+    "C:\\Strata-data\\mtp\\rt\\dense.bin": [
+      116099072,
+      1792705156616752700
+    ],
+    "C:\\Strata-data\\mtp\\rt\\dense.txt": [
+      1880,
+      1792705156618760000
+    ],
+    "C:\\Strata-data\\mtp\\rt\\draft_vocab.bin": [
+      425196,
+      1792705156750593200
+    ],
+    "C:\\Strata-data\\mtp\\rt\\experts.bin": [
+      707788800,
+      1792705155418882100
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\conversions.json": [
+      322,
+      1793097859463064700
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\dense.bin": [
+      1538035200,
+      1793097859461001600
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\index.txt": [
+      93685,
+      1793097859461001600
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\native_experts.txt": [
+      3304,
+      1793097861181112100
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\chat_template.jinja": [
+      9993,
+      1793097861156231300
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\merges.txt": [
+      3600844,
+      1793097860940638200
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\token_type.json": [
+      744960,
+      1793097860956460300
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\tokenizer.json": [
+      554,
+      1793097860956460300
+    ],
+    "C:\\Strata-data\\packs\\iq3_s\\tokenizer\\vocab.json": [
+      5737005,
+      1793097860839276600
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.72\\data\\experimental-speed-projection\\Qwen3.8-Flash-Next-experimental-speed-projection.gguf": [
+      483520,
+      1796295639984448600
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\data\\expert-profile.bin": [
+      196632,
+      1796855499579189100
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\python\\python.exe": [
+      91648,
+      1796295643383698200
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\control\\0.1.78\\serve\\server.py": [
+      686800,
+      1796855502715207700
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.72-windows-x86_64-cuda-cuda12\\strata.exe": [
+      392298496,
+      1796295583714962500
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\engine\\0.1.73-windows-x86_64-cuda-cuda12\\strata-vision.exe": [
+      1746944,
+      1796855437020468900
+    ],
+    "C:\\Users\\John Doe\\AppData\\Local\\Strata\\launch\\dual-p100-tuned-256k.json": [
+      6050,
+      1797081633176307700
+    ]
+  },
+  "original_model": "qwen3.8-flash-next-iq3_s",
+  "original_gpu": [
+    {
+      "index": "0",
+      "uuid": "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "power.limit": "250.00",
+      "power.draw": "27.36",
+      "temperature.gpu": "47",
+      "memory.used": "9",
+      "memory.free": "16280",
+      "utilization.gpu": "0",
+      "clocks.sm": "405",
+      "clocks_event_reasons.hw_power_brake_slowdown": "Not Active",
+      "clocks_event_reasons.sw_power_cap": "Not Active"
+    },
+    {
+      "index": "1",
+      "uuid": "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6",
+      "power.limit": "250.00",
+      "power.draw": "29.04",
+      "temperature.gpu": "49",
+      "memory.used": "9",
+      "memory.free": "16280",
+      "utilization.gpu": "0",
+      "clocks.sm": "405",
+      "clocks_event_reasons.hw_power_brake_slowdown": "Not Active",
+      "clocks_event_reasons.sw_power_cap": "Not Active"
+    },
+    {
+      "index": "2",
+      "uuid": "GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23",
+      "power.limit": "330.00",
+      "power.draw": "18.12",
+      "temperature.gpu": "26",
+      "memory.used": "1282",
+      "memory.free": "9826",
+      "utilization.gpu": "9",
+      "clocks.sm": "607",
+      "clocks_event_reasons.hw_power_brake_slowdown": "Not Active",
+      "clocks_event_reasons.sw_power_cap": "Not Active"
+    }
+  ],
+  "topology": "0, Tesla P100-PCIE-16GB, GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999, 00000000:01:00.0, TCC, 576.57, 3, 8, 250.00, 250.00, 125.00, 250.00\n1, Tesla P100-PCIE-16GB, GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6, 00000000:02:00.0, TCC, 576.57, 3, 8, 250.00, 250.00, 125.00, 250.00\n2, NVIDIA GeForce GTX 1080 Ti, GPU-7d8ccb39-60d5-bc52-5e38-1cb26b742a23, 00000000:04:00.0, WDDM, 576.57, 3, 4, 330.00, 280.00, 140.00, 330.00",
+  "topology_fields": "index,name,uuid,pci.bus_id,driver_model.current,driver_version,pcie.link.gen.current,pcie.link.width.current,power.limit,power.default_limit,power.min_limit,power.max_limit",
+  "low_caps": [
+    180,
+    180,
+    140
+  ],
+  "high_caps": [
+    200,
+    200,
+    200
+  ],
+  "previous_wall_peak_w_user_reported": 540
+}

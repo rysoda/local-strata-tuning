@@ -1,0 +1,5 @@
+# Work log
+
+- User requested the same 500/600 W comparison on the QFN boot model. Read the boot profile without printing credentials and reviewed the pinned executable's help, most recent native startup evidence, and completed QFN engine campaigns. Read-only checks confirmed elevation, all GPU UUIDs and link widths, original 250/250/330 W caps, and no active native service/8080 listener. No Startup or preset changes.
+- Started a new isolated, one-shot screen. Keep the existing projection and MTP settings constant; do not score a quality approximation or compare to published projection-free historical performance. For this topology, both arms use a 1600 MiB display reserve, the installed later reserve and an explicit 8/20/20 placement. Asked the operator to monitor the wall meter again.
+- 15:05 local: all 16 timed pairs complete. The engine confirmed the inherited pipeline-windows option is inactive with batch slots. Higher caps made no meaningful change in mixed aggregate throughput; the short repeats did not show a reliable benefit. Caps and offline state restored and verified; no deployment.

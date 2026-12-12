@@ -1,0 +1,7 @@
+# Plan: QFN cap-only comparison
+
+Use the installed Qwen3.8-Flash-Next IQ3_S model and Windows CUDA12 engine 0.1.72 with Control 0.1.78. Start from the boot profile in a private localhost copy. Keep 262144 max context, int8 KV/32768 resident cells, full routing, CPU vision, inherited prefill arguments, MTP depth 4 and existing reasoning behavior. The boot profile already uses the experimental projection, which is held fixed and is not an optimization tested here. Request two slots, with no per-slot MTP override.
+
+Use [GPU2, GPU0, GPU1] stage order (8/20/20) in both arms: the display x4 1080 Ti is a small first helper and a P100 keeps head/MTP. Increase only the first-stage reserve to 1600 MiB relative to native, fixed across arms, to protect display headroom. Verify actual split, sessions, quality settings and loaded headroom before timing. Installed help indicates the pipeline-windows setting is intended for two GPUs; carry the inherited request through both arms and report no claim about it activating on three GPUs.
+
+Fresh A1/B1/B2/A2 with A = 180/180/140 W, B = 200 W per GPU, same matched two-chat short and mixed prompts as the Qwen4 comparison. Keep native reasoning defaults and report QFN-specific actual token counts. Do not directly compare performance to Qwen4; model, tokenization and effective request behavior may differ. Sample GPU boards, restore original caps and keep Strata offline as found. Operator follows AC wall meter; GPU telemetry is not AC power. No deployment recommendation from a quick screen.

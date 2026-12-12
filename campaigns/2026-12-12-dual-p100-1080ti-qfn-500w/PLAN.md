@@ -1,0 +1,7 @@
+# Matched QFN topology A/B
+
+A1/B1/B2/A2 under identical 180/180/140 W board caps. A uses P100s GPU0/GPU1 at native 24/24 and 640 MiB first-stage reserve; GTX 1080 Ti drives the desktop only. B uses GPU2/GPU0/GPU1 at 8/20/20 with 1600 MiB first-stage reserve to protect the display card as in the previous QFN screen. P100 GPU1 is Main in both; later reserve remains 896 MiB. Compare these usable setups, not a pure GPU-add effect at identical reserves.
+
+Copy the installed QFN native setup into private localhost profiles. Keep QFN IQ3_S weights, engine 0.1.72/Control 0.1.78, 262144 context, int8 KV/32768 cells, full routing, high-level native reasoning behavior, existing projection (fixed, not an optimization tested), CPU vision, prefill settings, MTP depth 4 and two slots with no per-slot MTP override. Verify effective split, slots and reserve; otherwise stop. Same short and mixed two-chat pairs as previous campaigns; collect actual API token counts, aggregate and per-stream rates, time to first generated token, overlap and wall-clock-aligned GPU-board samples. No claim about completed answers, wall AC power, or behavior near 256K.
+
+Native service is offline as found. Check cap changes by UUID, restore 250/250/330 W, verify owned service is gone, leave native service and Startup unchanged. Generate a linked comparison table after validation. No deployment without quality qualification.

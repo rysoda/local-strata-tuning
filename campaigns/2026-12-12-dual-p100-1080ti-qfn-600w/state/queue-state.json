@@ -1,0 +1,26 @@
+{
+  "phase": "screen-complete",
+  "current": null,
+  "runs": {
+    "A1": {
+      "phase": "complete",
+      "owned_pid": 3048
+    },
+    "B1": {
+      "phase": "complete",
+      "owned_pid": 8920
+    },
+    "B2": {
+      "phase": "complete",
+      "owned_pid": 16268
+    },
+    "A2": {
+      "phase": "complete",
+      "owned_pid": 14312
+    }
+  },
+  "original_caps_verified": true,
+  "original_service_offline_verified": true,
+  "updated": "2026-12-12 15:05:14+0100",
+  "restore_errors": []
+}

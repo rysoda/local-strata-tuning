@@ -4,7 +4,22 @@ Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Win
 
 **Latest measured campaign:** [Qwen engine 0.1.72 → 0.1.73](campaigns/2026-12-09-dual-p100-engine-0173/REPORT.md). 53.86 → 50.24 decode and 419.73 → 418.87 prefill tok/s (projection-free). Selected **0.1.72 / inherited**. older engine retained; startup unchanged and service left offline as found. The older results below are historical.
 
-**Qwen4 UD-Q6_K_XL tuning:** [dual-P100 campaign](campaigns/2026-12-12-dual-p100-qwen4-q6/) · [live report](campaigns/2026-12-12-dual-p100-qwen4-q6/REPORT.md) · [two-slot 500 W board-cap comparison with GTX 1080 Ti](campaigns/2026-12-12-dual-p100-1080ti-qwen4-500w/). The [Ultra investigation](campaigns/2026-12-11-p100-qwen4-ultra/REPORT.md) was a separate, closed single-P100 campaign with no deployment.
+**Qwen4 UD-Q6_K_XL tuning:** [dual-P100 campaign](campaigns/2026-12-12-dual-p100-qwen4-q6/) · [live report](campaigns/2026-12-12-dual-p100-qwen4-q6/REPORT.md) · [two-slot 500 W board-cap comparison with GTX 1080 Ti](campaigns/2026-12-12-dual-p100-1080ti-qwen4-500w/) · [three-card 500 W vs 600 W follow-up](campaigns/2026-12-12-dual-p100-1080ti-qwen4-600w/). The [QFN IQ3_S cap comparison](campaigns/2026-12-12-dual-p100-1080ti-qfn-600w/) is separate. The [Ultra investigation](campaigns/2026-12-11-p100-qwen4-ultra/REPORT.md) was a separate, closed single-P100 campaign with no deployment.
+
+## Two-chat GPU comparison
+
+Combined generated tokens per second for two overlapping chats. When only two P100s ran inference, the 1080 Ti was display-only and still counted toward the cap budget.
+
+| Model | Inference GPUs | Total GPU caps | Two short chats | Long prompt during another reply | Evidence |
+|---|---|---:|---:|---:|---|
+| Qwen4 UD-Q6_K_XL | Two P100s | 500 W | 81.68 | 36.42 | [500 W topology A/B](campaigns/2026-12-12-dual-p100-1080ti-qwen4-500w/REPORT.md) |
+| Qwen4 UD-Q6_K_XL | Two P100s + 1080 Ti | 500 W | 84.61 | 36.92 | [500 W topology A/B](campaigns/2026-12-12-dual-p100-1080ti-qwen4-500w/REPORT.md) |
+| Qwen4 UD-Q6_K_XL | Two P100s + 1080 Ti | 600 W | 84.90 | 38.37 | [Cap follow-up](campaigns/2026-12-12-dual-p100-1080ti-qwen4-600w/REPORT.md) |
+| QFN IQ3_S | Two P100s | 500 W | **41.46** | **17.35** | [500 W topology A/B](campaigns/2026-12-12-dual-p100-1080ti-qfn-500w/REPORT.md) |
+| QFN IQ3_S | Two P100s + 1080 Ti | 500 W | 46.47 | 17.42 | [500 W topology A/B](campaigns/2026-12-12-dual-p100-1080ti-qfn-500w/REPORT.md) |
+| QFN IQ3_S | Two P100s + 1080 Ti | 600 W | 43.49 | 17.48 | [Cap follow-up](campaigns/2026-12-12-dual-p100-1080ti-qfn-600w/REPORT.md) |
+
+For QFN at 500 W, adding the 1080 Ti improved short-pair throughput by **12.1%**, but mixed throughput barely changed (**+0.4%**). Use each linked report's own 500 W reference to compare 600 W effects; the topology and power comparisons were separate runs. Board caps are not wall power. Models use different engines, tokenization and reasoning behavior; the table is not a quality or finished-answer comparison.
 
 ## Previous setup at a glance
 
