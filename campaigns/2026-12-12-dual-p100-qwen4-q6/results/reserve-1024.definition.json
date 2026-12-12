@@ -1,0 +1,9 @@
+{
+  "args": {
+    "--vram-reserve-mib": "1024"
+  },
+  "initial_c": [
+    59,
+    59
+  ]
+}

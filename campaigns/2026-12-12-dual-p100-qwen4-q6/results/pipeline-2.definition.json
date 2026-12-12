@@ -1,0 +1,9 @@
+{
+  "args": {
+    "--pipeline-windows": "2"
+  },
+  "initial_c": [
+    60,
+    60
+  ]
+}

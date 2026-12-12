@@ -1,15 +1,612 @@
 {
-  "phase": "running",
-  "current": "default",
+  "phase": "complete",
+  "current": null,
   "runs": {
     "default": {
-      "phase": "benchmark-running",
+      "phase": "complete",
       "server_pid": 10916,
       "started": "2026-12-12 00:18:57",
-      "benchmark_pid": 17740
+      "benchmark_pid": 17740,
+      "metrics": {
+        "decode": 69.31458326409584,
+        "prefill": 951.1677103260923,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:22:44",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:19:01 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12206,
+        12084,
+        12099,
+        12109,
+        12129,
+        12067,
+        12036,
+        12037
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 74,
+          "min_free_mib": 1275,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 73,
+          "min_free_mib": 1429,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "prefill-pipe": {
+      "phase": "complete",
+      "server_pid": 12276,
+      "started": "2026-12-12 00:23:08",
+      "benchmark_pid": 18088,
+      "metrics": {
+        "decode": 65.67376558044784,
+        "prefill": 947.1905843399295,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:26:53",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:23:11 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --prefill-pipe 1 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12051,
+        12047,
+        12166,
+        12044,
+        12018,
+        12142,
+        12099,
+        12087
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "min_free_mib": 1285,
+          "max_util": 99,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 73,
+          "min_free_mib": 1437,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "split-20": {
+      "phase": "complete",
+      "server_pid": 16880,
+      "started": "2026-12-12 00:27:27",
+      "benchmark_pid": 11480,
+      "metrics": {
+        "decode": 65.0531894676189,
+        "prefill": 930.7643746779884,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:31:43",
+      "split": 20,
+      "engine_command": "[strata] 2026-12-12 00:27:31 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --layer-split 20 --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12067,
+        12159,
+        12105,
+        12103,
+        12103,
+        12039,
+        12097,
+        11977
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 72,
+          "min_free_mib": 1285,
+          "max_util": 99,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 72,
+          "min_free_mib": 1431,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "mtp-2": {
+      "phase": "complete",
+      "server_pid": 8924,
+      "started": "2026-12-12 00:32:17",
+      "benchmark_pid": 14084,
+      "metrics": {
+        "decode": 66.79235002127201,
+        "prefill": 947.9389968803134,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:36:01",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:32:20 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 2 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12112,
+        12092,
+        12105,
+        12086,
+        12043,
+        11997,
+        12122,
+        12058
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 74,
+          "min_free_mib": 1289,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 73,
+          "min_free_mib": 1441,
+          "max_util": 99,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "mtp-4": {
+      "phase": "complete",
+      "server_pid": 2884,
+      "started": "2026-12-12 00:36:35",
+      "benchmark_pid": 2464,
+      "metrics": {
+        "decode": 72.7342412614745,
+        "prefill": 952.571990146477,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:40:13",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:36:38 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 4 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12099,
+        12078,
+        12096,
+        12138,
+        12007,
+        12093,
+        12054,
+        12043
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "min_free_mib": 1271,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 72,
+          "min_free_mib": 1423,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "prefill-8192": {
+      "phase": "complete",
+      "server_pid": 10264,
+      "started": "2026-12-12 00:40:37",
+      "benchmark_pid": 17680,
+      "metrics": {
+        "decode": 75.05304507817154,
+        "prefill": 799.4969694717199,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:44:39",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:40:40 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --prefill 8192 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12095,
+        12073,
+        12128,
+        12042,
+        12150,
+        12065,
+        12104,
+        12165
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "min_free_mib": 1276,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 72,
+          "min_free_mib": 1428,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "reserve-1024": {
+      "phase": "complete",
+      "server_pid": 17208,
+      "started": "2026-12-12 00:45:13",
+      "benchmark_pid": 16496,
+      "metrics": {
+        "decode": 71.90021692709331,
+        "prefill": 956.6847466961276,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:48:52",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:45:15 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --kv int8 --vision --max-context 262144 --kv-resident 32768 --vram-reserve-mib 1024 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12071,
+        12261,
+        12118,
+        12038,
+        12122,
+        12086,
+        12040,
+        12130
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 74,
+          "min_free_mib": 1029,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 73,
+          "min_free_mib": 1181,
+          "max_util": 99,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "pipeline-2": {
+      "phase": "complete",
+      "server_pid": 16080,
+      "started": "2026-12-12 00:49:16",
+      "benchmark_pid": 132,
+      "metrics": {
+        "decode": 79.91082219057795,
+        "prefill": 950.1742514074374,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:52:50",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:49:19 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --pipeline-windows 2 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12116,
+        12076,
+        12082,
+        12083,
+        12132,
+        12124,
+        12099,
+        12086
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 72,
+          "min_free_mib": 1319,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 71,
+          "min_free_mib": 1473,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "combined": {
+      "phase": "complete",
+      "server_pid": 11416,
+      "started": "2026-12-12 00:53:14",
+      "benchmark_pid": 14468,
+      "metrics": {
+        "decode": 79.76630978941799,
+        "prefill": 955.4065938961486,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 00:56:48",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:53:16 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --pipeline-windows 2 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 4 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12223,
+        12103,
+        12078,
+        12242,
+        12066,
+        12114,
+        12118,
+        12014
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 72,
+          "min_free_mib": 1289,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 73,
+          "min_free_mib": 1447,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "ref-a": {
+      "phase": "complete",
+      "server_pid": 10220,
+      "started": "2026-12-12 00:57:11",
+      "benchmark_pid": 3856,
+      "metrics": {
+        "decode": 72.8593320081125,
+        "prefill": 977.5076579809119,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "sanity": {
+        "passed": 7,
+        "total": 7
+      },
+      "finished": "2026-12-12 01:07:26",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 00:57:14 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12054,
+        11993,
+        11996,
+        12073,
+        12161,
+        12093,
+        12042,
+        12035
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 80,
+          "min_free_mib": 1262,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 18
+        },
+        "1": {
+          "peak_c": 79,
+          "min_free_mib": 1414,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "long_prompt_tokens": 230108,
+      "reviewed": true
+    },
+    "candidate-a": {
+      "phase": "complete",
+      "server_pid": 2584,
+      "started": "2026-12-12 01:08:10",
+      "benchmark_pid": 2956,
+      "metrics": {
+        "decode": 70.57081456663633,
+        "prefill": 980.5341203024268,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 01:12:46",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 01:08:13 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --pipeline-windows 2 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 4 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12145,
+        12174,
+        12162,
+        12107,
+        12108,
+        12064,
+        12164,
+        12098
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 73,
+          "min_free_mib": 1275,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 72,
+          "min_free_mib": 1433,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
+    },
+    "candidate-b": {
+      "phase": "complete",
+      "server_pid": 17260,
+      "started": "2026-12-12 01:13:10",
+      "benchmark_pid": 18228,
+      "metrics": {
+        "decode": 78.95765664328478,
+        "prefill": 953.3997932023058,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "sanity": {
+        "passed": 7,
+        "total": 7
+      },
+      "finished": "2026-12-12 01:22:44",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 01:13:13 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --pipeline-windows 2 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 4 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12086,
+        12105,
+        12131,
+        12040,
+        12002,
+        12081,
+        12049,
+        12196
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 80,
+          "min_free_mib": 1289,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 16
+        },
+        "1": {
+          "peak_c": 79,
+          "min_free_mib": 1447,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "long_prompt_tokens": 230108,
+      "reviewed": true
+    },
+    "ref-b": {
+      "phase": "complete",
+      "server_pid": 4212,
+      "started": "2026-12-12 01:23:29",
+      "benchmark_pid": 14808,
+      "metrics": {
+        "decode": 71.64035888129604,
+        "prefill": 953.9436209524235,
+        "decode_ok": 5,
+        "prefill_ok": 8,
+        "valid": true
+      },
+      "finished": "2026-12-12 01:27:08",
+      "split": 21,
+      "engine_command": "[strata] 2026-12-12 01:23:31 engine started: C:\\Users\\John Doe\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.77-windows-x86_64-cuda-cuda12\\strata.exe --serve --pack C:\\Strata-data\\packs\\qwen4-35b-a3b-ud-q6_k_xl --native C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --native-dense-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\trunk40-UD-Q6_K_XL.gguf --ple-gguf C:\\Strata-data\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf --expert-profile C:\\Strata-data\\models\\qwen4-35b-a3b\\expert-profile-40x256.bin --expert-cache auto --prefill 4096 --vram-reserve-mib 1280 --kv int8 --vision --max-context 262144 --kv-resident 32768 --layer-split auto --conversation-cache-min-free-mib 8192 --mtp C:\\Strata-data\\models\\qwen4-35b-a3b\\mtp-rt --spec 3 --spec-min-p 0.5",
+      "prefill_tokens": [
+        12149,
+        12244,
+        12092,
+        12079,
+        12026,
+        12213,
+        12058,
+        12130
+      ],
+      "max_prefill_cached": 0,
+      "hardware": {
+        "0": {
+          "peak_c": 74,
+          "min_free_mib": 1285,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        },
+        "1": {
+          "peak_c": 73,
+          "min_free_mib": 1435,
+          "max_util": 100,
+          "timed_thermal_flags": 0,
+          "all_thermal_flags": 0
+        }
+      },
+      "reviewed": true
     }
   },
-  "deployment": "isolated tests; original temporarily stopped",
+  "deployment": "original preset restored; Startup unchanged",
   "supervisor_pid": 14940,
-  "updated": "2026-12-12 00:19:39+0100"
+  "updated": "2026-12-12 01:28:14+0100",
+  "challenger": "combined",
+  "decision": {
+    "selection": "ref-a",
+    "reference": {
+      "decode": 72.24984544470428,
+      "prefill": 965.7256394666676
+    },
+    "candidate": {
+      "decode": 74.76423560496056,
+      "prefill": 966.9669567523663
+    },
+    "ratios": [
+      1.034801322338892,
+      1.0012853726099518
+    ],
+    "block_scores": [
+      0.982392392399075,
+      1.06105556035617
+    ]
+  },
+  "profile": "qwen4-ud-q6-dual-p100-tuned-256k"
 }

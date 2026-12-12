@@ -1,0 +1,27 @@
+Stopped qwen4-default-ud-q6-256k.
+Starting default {}
+default {'decode': 69.31458326409584, 'prefill': 951.1677103260923, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting prefill-pipe {'args': {'--prefill-pipe': '1'}}
+prefill-pipe {'decode': 65.67376558044784, 'prefill': 947.1905843399295, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting split-20 {'split': '20'}
+split-20 {'decode': 65.0531894676189, 'prefill': 930.7643746779884, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting mtp-2 {'mtp': 2}
+mtp-2 {'decode': 66.79235002127201, 'prefill': 947.9389968803134, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting mtp-4 {'mtp': 4}
+mtp-4 {'decode': 72.7342412614745, 'prefill': 952.571990146477, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting prefill-8192 {'args': {'--prefill': '8192'}}
+prefill-8192 {'decode': 75.05304507817154, 'prefill': 799.4969694717199, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting reserve-1024 {'args': {'--vram-reserve-mib': '1024'}}
+reserve-1024 {'decode': 71.90021692709331, 'prefill': 956.6847466961276, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting pipeline-2 {'args': {'--pipeline-windows': '2'}}
+pipeline-2 {'decode': 79.91082219057795, 'prefill': 950.1742514074374, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting combined {'args': {'--pipeline-windows': '2'}, 'mtp': 4}
+combined {'decode': 79.76630978941799, 'prefill': 955.4065938961486, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting ref-a {'quality': True}
+ref-a {'decode': 72.8593320081125, 'prefill': 977.5076579809119, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting candidate-a {'args': {'--pipeline-windows': '2'}, 'mtp': 4}
+candidate-a {'decode': 70.57081456663633, 'prefill': 980.5341203024268, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting candidate-b {'args': {'--pipeline-windows': '2'}, 'mtp': 4, 'quality': True}
+candidate-b {'decode': 78.95765664328478, 'prefill': 953.3997932023058, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}
+Starting ref-b {}
+ref-b {'decode': 71.64035888129604, 'prefill': 953.9436209524235, 'decode_ok': 5, 'prefill_ok': 8, 'valid': True}

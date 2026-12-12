@@ -1,7 +1,7 @@
 {
   "id": "2026-12-12-dual-p100-qwen4-q6",
   "title": "Dual P100 Qwen4 UD-Q6_K_XL 256K tuning",
-  "status": "running",
+  "status": "complete",
   "hardware": {
     "gpu": [
       "P100 16 GiB TCC GPU0",
@@ -28,10 +28,10 @@
   "workload": "../../workloads/betterbench-16k.json",
   "report": "REPORT.md",
   "state": "state/queue-state.json",
-  "completed_phase": null,
-  "completed_benchmarks": 0,
+  "completed_phase": "complete",
+  "completed_benchmarks": 13,
   "rejected_configurations": 0,
-  "recommended_profile": null,
+  "recommended_profile": "recommended.json",
   "resume_script": "scripts/run.py",
   "pause_file": "state/STOP",
   "related_campaigns": [

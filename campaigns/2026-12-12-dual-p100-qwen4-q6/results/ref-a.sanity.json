@@ -1,0 +1,391 @@
+{
+  "checks": [
+    {
+      "name": "stable-unique",
+      "expected": {
+        "result": [
+          3,
+          1,
+          2,
+          4
+        ]
+      },
+      "started": "2026-12-12 01:01:34",
+      "response": {
+        "id": "chatcmpl-c3bbda5a15f446db9f74b715",
+        "object": "chat.completion",
+        "created": 1797033694,
+        "model": "qwen4-35b-a3b-ud-q6_k_xl",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"result\": [3, 1, 2, 4]}",
+              "reasoning_content": "The task: \"Implement stable unique mentally for [3,1,3,2,1,4,2].\" Return only a JSON object with key result containing the output list.\n\nStable unique: remove duplicates keeping first occurrence order.\n\n[3,1,3,2,1,4,2] \u2192 3, 1, 2, 4 \u2192 [3,1,2,4]\n\nReturn JSON only."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 55,
+          "completion_tokens": 109,
+          "total_tokens": 164,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 93
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 55,
+          "prompt_ms": 591.3,
+          "prompt_per_token_ms": 10.751,
+          "prompt_per_second": 93.0,
+          "predicted_n": 109,
+          "predicted_ms": 1445.6,
+          "predicted_per_token_ms": 13.262,
+          "predicted_per_second": 75.4,
+          "draft_n": 79,
+          "draft_n_accepted": 66
+        }
+      },
+      "passed": true,
+      "elapsed_s": 2.0780000000013388
+    },
+    {
+      "name": "python-alias-trace",
+      "expected": {
+        "a": [
+          1,
+          2,
+          3
+        ],
+        "b": [
+          1,
+          2
+        ],
+        "c": [
+          1,
+          2,
+          3
+        ]
+      },
+      "started": "2026-12-12 01:01:36",
+      "response": {
+        "id": "chatcmpl-c057c12e5d96433498ebdbae",
+        "object": "chat.completion",
+        "created": 1797033696,
+        "model": "qwen4-35b-a3b-ud-q6_k_xl",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```json\n{\n  \"a\": [1, 2, 3],\n  \"b\": [1, 2],\n  \"c\": [1, 2, 3]\n}\n```",
+              "reasoning_content": "Thinking: a=[1,2]; b=a[:] \u2192 copy [1,2]; c=a \u2192 same object; c.append(3) \u2192 a becomes [1,2,3], c is [1,2,3], b stays [1,2].\n\nReturn only JSON."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 61,
+          "completion_tokens": 109,
+          "total_tokens": 170,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 61
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 61,
+          "prompt_ms": 563.5,
+          "prompt_per_token_ms": 9.238,
+          "prompt_per_second": 108.3,
+          "predicted_n": 109,
+          "predicted_ms": 1454.6,
+          "predicted_per_token_ms": 13.345,
+          "predicted_per_second": 74.9,
+          "draft_n": 78,
+          "draft_n_accepted": 65
+        }
+      },
+      "passed": true,
+      "elapsed_s": 2.0309999999990396
+    },
+    {
+      "name": "binary-search-trace",
+      "expected": {
+        "left": 1,
+        "right": 4
+      },
+      "started": "2026-12-12 01:01:38",
+      "response": {
+        "id": "chatcmpl-03499c8e851e48eaa1a9ac0d",
+        "object": "chat.completion",
+        "created": 1797033698,
+        "model": "qwen4-35b-a3b-ud-q6_k_xl",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```json\n{\"left\": 1, \"right\": 4}\n```",
+              "reasoning_content": "bisect_left for 3 in [1,3,3,3,8] = 1. bisect_right = 4."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 61,
+          "completion_tokens": 48,
+          "total_tokens": 109,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 30
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 61,
+          "prompt_ms": 565.3,
+          "prompt_per_token_ms": 9.267,
+          "prompt_per_second": 107.9,
+          "predicted_n": 48,
+          "predicted_ms": 570.7,
+          "predicted_per_token_ms": 11.89,
+          "predicted_per_second": 84.1,
+          "draft_n": 32,
+          "draft_n_accepted": 31
+        }
+      },
+      "passed": true,
+      "elapsed_s": 1.1569999999992433
+    },
+    {
+      "name": "tool-call",
+      "expected": null,
+      "started": "2026-12-12 01:01:39",
+      "response": {
+        "id": "chatcmpl-3a052dceda1840208eef434c",
+        "object": "chat.completion",
+        "created": 1797033699,
+        "model": "qwen4-35b-a3b-ud-q6_k_xl",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "I'll look up issue 42 now.",
+              "tool_calls": [
+                {
+                  "id": "call_a56e3ea3a5bd4e48b5f81195",
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_issue",
+                    "arguments": "{\"issue_id\":42}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 40,
+          "total_tokens": 230,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 190,
+          "prompt_ms": 741.3,
+          "prompt_per_token_ms": 3.902,
+          "prompt_per_second": 256.3,
+          "predicted_n": 40,
+          "predicted_ms": 534.4,
+          "predicted_per_token_ms": 13.36,
+          "predicted_per_second": 74.9,
+          "draft_n": 30,
+          "draft_n_accepted": 24
+        }
+      },
+      "passed": true,
+      "elapsed_s": 1.2809999999990396
+    },
+    {
+      "name": "recall-32000",
+      "expected": {
+        "KEY_1": "CEDAR-731",
+        "KEY_2": "MAPLE-284",
+        "KEY_3": "BIRCH-956"
+      },
+      "started": "2026-12-12 01:01:41",
+      "response": {
+        "id": "chatcmpl-d86984a4fbce4e3dab7de73b",
+        "object": "chat.completion",
+        "created": 1797033701,
+        "model": "qwen4-35b-a3b-ud-q6_k_xl",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```json\n{\n  \"KEY_1\": \"CEDAR-731\",\n  \"KEY_2\": \"MAPLE-284\",\n  \"KEY_3\": \"BIRCH-956\"\n}\n```",
+              "reasoning_content": "The user wants a JSON object with the three recorded KEY values."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 32121,
+          "completion_tokens": 69,
+          "total_tokens": 32190,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 14
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 32121,
+          "prompt_ms": 26990.5,
+          "prompt_per_token_ms": 0.84,
+          "prompt_per_second": 1190.1,
+          "predicted_n": 69,
+          "predicted_ms": 921.8,
+          "predicted_per_token_ms": 13.359,
+          "predicted_per_second": 74.9,
+          "draft_n": 48,
+          "draft_n_accepted": 44
+        }
+      },
+      "passed": true,
+      "elapsed_s": 27.98400000000038,
+      "input_content_tokens": 32099
+    },
+    {
+      "name": "recall-119000",
+      "expected": {
+        "KEY_1": "CEDAR-731",
+        "KEY_2": "MAPLE-284",
+        "KEY_3": "BIRCH-956"
+      },
+      "started": "2026-12-12 01:02:09",
+      "response": {
+        "id": "chatcmpl-1e494905e89a48289d3e889e",
+        "object": "chat.completion",
+        "created": 1797033729,
+        "model": "qwen4-35b-a3b-ud-q6_k_xl",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```json\n{\n  \"KEY_1\": \"CEDAR-731\",\n  \"KEY_2\": \"MAPLE-284\",\n  \"KEY_3\": \"BIRCH-956\"\n}\n```",
+              "reasoning_content": "The user wants only the three recorded KEY values as a JSON object.\n\nKEY_1 = CEDAR-731\nKEY_2 = MAPLE-284\nKEY_3 = BIRCH-956"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 119121,
+          "completion_tokens": 104,
+          "total_tokens": 119225,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 49
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 119121,
+          "prompt_ms": 98786.2,
+          "prompt_per_token_ms": 0.829,
+          "prompt_per_second": 1205.8,
+          "predicted_n": 104,
+          "predicted_ms": 1567.1,
+          "predicted_per_token_ms": 15.068,
+          "predicted_per_second": 66.4,
+          "draft_n": 77,
+          "draft_n_accepted": 63
+        }
+      },
+      "passed": true,
+      "elapsed_s": 100.48400000000038,
+      "input_content_tokens": 119099
+    },
+    {
+      "name": "recall-near-256k",
+      "expected": {
+        "KEY_1": "ALDER-628",
+        "KEY_2": "ASPEN-419",
+        "KEY_3": "WILLOW-853"
+      },
+      "started": "2026-12-12 01:03:50",
+      "response": {
+        "id": "chatcmpl-dc177c3347be43849b94c70e",
+        "object": "chat.completion",
+        "created": 1797033830,
+        "model": "qwen4-35b-a3b-ud-q6_k_xl",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```json\n{\n  \"KEY_1\": \"ALDER-628\",\n  \"KEY_2\": \"ASPEN-419\",\n  \"KEY_3\": \"WILLOW-853\"\n}\n```",
+              "reasoning_content": "The user wants the recorded KEY values as JSON. From the text: KEY_1 = ALDER-628, KEY_2 = ASPEN-419, KEY_3 = WILLOW-853."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 230108,
+          "completion_tokens": 104,
+          "total_tokens": 230212,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 49
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 230108,
+          "prompt_ms": 214036.7,
+          "prompt_per_token_ms": 0.93,
+          "prompt_per_second": 1075.1,
+          "predicted_n": 104,
+          "predicted_ms": 1559.9,
+          "predicted_per_token_ms": 14.999,
+          "predicted_per_second": 66.7,
+          "draft_n": 71,
+          "draft_n_accepted": 65
+        }
+      },
+      "passed": true,
+      "elapsed_s": 215.79699999999866,
+      "input_content_tokens": 230086
+    }
+  ],
+  "passed": 7,
+  "total": 7
+}
