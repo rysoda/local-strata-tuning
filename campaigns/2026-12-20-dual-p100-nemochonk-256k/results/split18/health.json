@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "arch": "nemochonk",
+  "model": "nemochonk-nano-95b-ud-q8-k-xl",
+  "gpus": 2,
+  "peer_device": -1,
+  "peer_direct": 0,
+  "mtp": true,
+  "mtp_depth": 2,
+  "max_ctx": 262144,
+  "vram_experts": 6005,
+  "total_experts": 14848,
+  "requests_served": 0
+}

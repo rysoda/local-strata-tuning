@@ -1,0 +1,146 @@
+{
+  "baseline": {
+    "gpus": 2,
+    "gpu_ids": "0,1",
+    "split": 21,
+    "ctx": 262144,
+    "elastic": 0,
+    "chunk": 2048,
+    "conversation_cache_mib": 0,
+    "promote": 0,
+    "expert_profile": "off",
+    "vram_reserve_gb": 0.22,
+    "cpu_threads": 10,
+    "mtp": 1,
+    "mtp_depth": 2,
+    "overlap": 1,
+    "lookup": 0,
+    "peer_direct": 0
+  },
+  "env": {
+    "HGEMM_SM60": 1,
+    "MOE_HGEMM_MIN": 8,
+    "CPU_Q8": 1,
+    "BF16_AS_F16": 1,
+    "PIN_HOST_ARENA": 1,
+    "OUTPUT_Q8": 1
+  },
+  "split": [
+    [
+      "split18",
+      {
+        "split": 18
+      }
+    ],
+    [
+      "split24",
+      {
+        "split": 24
+      }
+    ]
+  ],
+  "draft": [
+    [
+      "mtp-off",
+      {
+        "mtp": 0
+      }
+    ],
+    [
+      "mtp1",
+      {
+        "mtp_depth": 1
+      }
+    ],
+    [
+      "mtp3",
+      {
+        "mtp_depth": 3
+      }
+    ],
+    [
+      "mtp4",
+      {
+        "mtp_depth": 4
+      }
+    ],
+    [
+      "mtp5",
+      {
+        "mtp_depth": 5
+      }
+    ]
+  ],
+  "tuning": [
+    [
+      "cpu6",
+      {
+        "cpu_threads": 6
+      },
+      {}
+    ],
+    [
+      "cpu12",
+      {
+        "cpu_threads": 12
+      },
+      {}
+    ],
+    [
+      "promote2",
+      {
+        "promote": 2
+      },
+      {}
+    ],
+    [
+      "promote4",
+      {
+        "promote": 4
+      },
+      {}
+    ],
+    [
+      "chunk512",
+      {
+        "chunk": 512
+      },
+      {}
+    ],
+    [
+      "chunk256",
+      {
+        "chunk": 256
+      },
+      {}
+    ],
+    [
+      "reserve640",
+      {
+        "vram_reserve_gb": 0.625
+      },
+      {}
+    ],
+    [
+      "overlap-off",
+      {
+        "overlap": 0
+      },
+      {}
+    ],
+    [
+      "lookup4",
+      {
+        "lookup": 4
+      },
+      {}
+    ],
+    [
+      "cpu-f32",
+      {},
+      {
+        "CPU_Q8": 0
+      }
+    ]
+  ]
+}

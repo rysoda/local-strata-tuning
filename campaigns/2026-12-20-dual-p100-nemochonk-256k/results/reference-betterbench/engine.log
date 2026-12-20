@@ -1,0 +1,25 @@
+[nc] Tekken v15 tokenizer loaded (262144 vocab) in 0.35s
+[nc] Loading Mistral 5 NemoChonk [native GGUF] (40 blocks: 32 GDP, 8 DSA, 28 MoE, 4 Dense, H=3072) on 2 GPU(s)...
+[nc] Loaded in 92.96s | CPU=10 thr (mxfp4=avx2-fma, sk=avx2) | FP8=0 KQ_lin=11 KQ_exp=0 SK=0 | P2P=1 | overlap=1 | promote=0 | MTP=1 | eprof=0 | chunk=2048
+[nc]   GPU 0 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 0..20): dense=4.83 GiB, kv+scratch=0.57 GiB, experts=9.81 GiB (210/512 slots/MoE = 41.0%)
+[nc]   GPU 1 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 21..39): dense=5.72 GiB, kv+scratch=0.57 GiB, experts=8.89 GiB (204/512 slots/MoE = 39.8%)
+[nc]   Total VRAM experts: 6006/14848 (40.4%, peer=0) | Host RAM experts: 27.52 GiB
+[nc-http] OpenAI-compatible HTTP+SSE server listening on http://127.0.0.1:18122/v1
+[nc-http] model=nemochonk-nano-95b-ud-q8-k-xl gpus=2 peer=-1 mtp=1 (depth=2) max_ctx=262144 vram_experts=6006/14848
+[nc-http] Strata Web UI: add OpenAI-compatible connection with base URL http://127.0.0.1:18122/v1
+[nc-http] #1 SSE pp=71 (130.1 tok/s) tg=443 (50.19 tok/s) hit=41.6% mtp=77.3% finish=stop
+[nc-http] #2 SSE pp=70 (160.4 tok/s) tg=600 (49.08 tok/s) hit=41.6% mtp=73.0% finish=length
+[nc-http] #3 SSE pp=69 (158.5 tok/s) tg=346 (45.58 tok/s) hit=41.8% mtp=64.9% finish=stop
+[nc-http] #4 SSE pp=71 (163.0 tok/s) tg=300 (50.42 tok/s) hit=40.5% mtp=77.1% finish=length
+[nc-http] #5 SSE pp=82 (170.0 tok/s) tg=800 (43.87 tok/s) hit=40.3% mtp=59.4% finish=length
+[nc-http] #6 SSE pp=72 (163.1 tok/s) tg=494 (49.00 tok/s) hit=41.3% mtp=73.1% finish=stop
+[nc-http] #7 SSE pp=12159 (366.3 tok/s) tg=16 (34.36 tok/s) hit=42.0% mtp=44.4% finish=length
+[nc-http] #8 SSE pp=12235 (367.2 tok/s) tg=16 (44.08 tok/s) hit=41.5% mtp=71.4% finish=length
+[nc-http] #9 SSE pp=12151 (369.3 tok/s) tg=16 (51.49 tok/s) hit=41.5% mtp=75.0% finish=length
+[nc-http] #10 SSE pp=12216 (365.4 tok/s) tg=16 (38.72 tok/s) hit=41.9% mtp=43.8% finish=length
+[nc-http] #11 SSE pp=12239 (368.4 tok/s) tg=16 (51.53 tok/s) hit=41.5% mtp=75.0% finish=length
+[nc-http] #12 SSE pp=12217 (367.7 tok/s) tg=16 (39.44 tok/s) hit=42.1% mtp=43.8% finish=length
+[nc-http] #13 SSE pp=12162 (363.4 tok/s) tg=16 (39.48 tok/s) hit=42.2% mtp=43.8% finish=length
+[nc-http] #14 SSE pp=12218 (363.8 tok/s) tg=16 (34.42 tok/s) hit=41.9% mtp=44.4% finish=length
+[nc-http] #15 SSE pp=12182 (366.8 tok/s) tg=16 (34.83 tok/s) hit=41.8% mtp=44.4% finish=length
+[nc-http] #16 SSE pp=12277 (360.0 tok/s) tg=16 (51.77 tok/s) hit=41.8% mtp=75.0% finish=length

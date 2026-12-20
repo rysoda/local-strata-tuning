@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797796389-2",
+      "object": "chat.completion",
+      "created": 1797796389,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. I can support capacity >=0, zero means no storage, or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Could define capacity int >=0, TypeError if not int, ValueError negative. get missing returns None or default? Typical get(key) -> Optional value, but values can None. Could use sentinel? Simplicity get(key, default=None) supports default"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 375.92,
+        "prompt_per_second": 164.929,
+        "predicted_n": 191,
+        "predicted_ms": 4035.25,
+        "predicted_per_second": 47.3329,
+        "vram_hit_pct": 65.9865,
+        "mtp_accept_pct": 52.6882
+      }
+    },
+    "elapsed_s": 4.451459100000648,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 375.92,
+      "prompt_per_second": 164.929,
+      "predicted_n": 191,
+      "predicted_ms": 4035.25,
+      "predicted_per_second": 47.3329,
+      "cache_n": 0,
+      "vram_hit_pct": 65.9865,
+      "mtp_accept_pct": 52.6882
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797796394-3",
+      "object": "chat.completion",
+      "created": 1797796394,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should avoid jumping to atomic writes as sole fix. Should reproduce, logs, crash consistency, file system, power loss, OS crash, app crash, process kill, disk full, permissions, sync, multiple instances, autosave, dirty state, temp files, fsync, directory fsync, Windows specifics, macOS, Linux. Instrumentation privacy. Atomic write design: write temp same directory, flush/fsync, rename, fsync directory, preserve permissions, backup, recovery"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 344.105,
+        "prompt_per_second": 162.741,
+        "predicted_n": 191,
+        "predicted_ms": 3721.3,
+        "predicted_per_second": 51.3261,
+        "vram_hit_pct": 67.0349,
+        "mtp_accept_pct": 58.5227
+      }
+    },
+    "elapsed_s": 4.092263700000331,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 344.105,
+      "prompt_per_second": 162.741,
+      "predicted_n": 191,
+      "predicted_ms": 3721.3,
+      "predicted_per_second": 51.3261,
+      "cache_n": 0,
+      "vram_hit_pct": 67.0349,
+      "mtp_accept_pct": 58.5227
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797796398-4",
+      "object": "chat.completion",
+      "created": 1797796398,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll produce a small TS module calculating calendar availability from half-open intervals. Should interpret: likely given busy intervals, compute free availability within window, half-open [start,end). Explicit validation. Tests illustrative. Explain two tradeoffs. Make sure the code is robust. I should decide API. Could implement merge busy intervals and subtract from window. Inputs timestamps numbers ms or Date? Small module. Use number epoch ms, half-open. Validate finite numbers, start < end, intervals within? Could allow busy outside window clipped. Should define. Function availability(windowStart, windowEnd, busy: readonly Interval[]): Interval[] returns free intervals. Validate window and each busy. Sort copy, merge overlapping/adjacent? Half-open adjacency [a,b),[b"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 311.411,
+        "prompt_per_second": 147.715,
+        "predicted_n": 191,
+        "predicted_ms": 4370.27,
+        "predicted_per_second": 43.7044,
+        "vram_hit_pct": 63.1581,
+        "mtp_accept_pct": 46.5
+      }
+    },
+    "elapsed_s": 4.724336499999481,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 311.411,
+      "prompt_per_second": 147.715,
+      "predicted_n": 191,
+      "predicted_ms": 4370.27,
+      "predicted_per_second": 43.7044,
+      "cache_n": 0,
+      "vram_hit_pct": 63.1581,
+      "mtp_accept_pct": 46.5
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797796403-5",
+      "object": "chat.completion",
+      "created": 1797796403,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user request. Should review 210 modules identical implementation differing names/default minimum and comments. Propose refactor reusable Python code, edge cases tests, no elide code. Should provide complete code likely generic function, factory perhaps registry preserving APIs? Should decide best response. Should be thorough but not absurd. Should mention all modules same body, only metadata/default differ. Refactor to single function read_entries(records, minimum) returning list tuples index,row for row >= minimum. Could use factory to preserve module functions and defaults, or explicit wrappers? User says do not elide code. I should provide reusable code and tests. Could propose one generic function plus optional factory for compatibility. Should include edge cases: empty, threshold inclusive, negative, nonnumeric? Type errors, bool? records iterable vs sequence, enumerate works any iterable. Return list. NaN behavior? row >= minimum false for nan. Mixed types TypeError. minimum None"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 37066.1,
+        "prompt_per_second": 325.392,
+        "predicted_n": 191,
+        "predicted_ms": 4623.82,
+        "predicted_per_second": 41.3078,
+        "vram_hit_pct": 68.8896,
+        "mtp_accept_pct": 43.6275
+      }
+    },
+    "elapsed_s": 41.734334200002195,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 37066.1,
+      "prompt_per_second": 325.392,
+      "predicted_n": 191,
+      "predicted_ms": 4623.82,
+      "predicted_per_second": 41.3078,
+      "cache_n": 0,
+      "vram_hit_pct": 68.8896,
+      "mtp_accept_pct": 43.6275
+    }
+  }
+}

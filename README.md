@@ -4,6 +4,10 @@ Hardware-specific tuning of **Qwen3.8-Flash-Next IQ3_S**, using the existing Win
 
 **Latest measured campaign:** [Qwen engine 0.1.72 → 0.1.73](campaigns/2026-12-09-dual-p100-engine-0173/REPORT.md). 53.86 → 50.24 decode and 419.73 → 418.87 prefill tok/s (projection-free). Selected **0.1.72 / inherited**. older engine retained; startup unchanged and service left offline as found. The older results below are historical.
 
+**NemoChonk 256K sustained decode:** [isolated router experiment](campaigns/2026-12-20-p100-nemo-router/REPORT.md) · [checkpoint](campaigns/2026-12-20-p100-nemo-router/state/queue-state.json). No automatic deployment.
+
+**NemoChonk 95B at 256K:** [dual-P100 Windows decode-first campaign](campaigns/2026-12-20-dual-p100-nemochonk-256k/) · [live results](campaigns/2026-12-20-dual-p100-nemochonk-256k/REPORT.md). Separate binary, model, and localhost launcher; the existing QFN startup is unchanged.
+
 **Qwen4 UD-Q6_K_XL tuning:** [dual-P100 campaign](campaigns/2026-12-12-dual-p100-qwen4-q6/) · [live report](campaigns/2026-12-12-dual-p100-qwen4-q6/REPORT.md) · [two-slot 500 W board-cap comparison with GTX 1080 Ti](campaigns/2026-12-12-dual-p100-1080ti-qwen4-500w/) · [three-card 500 W vs 600 W follow-up](campaigns/2026-12-12-dual-p100-1080ti-qwen4-600w/). The [QFN IQ3_S cap comparison](campaigns/2026-12-12-dual-p100-1080ti-qfn-600w/) is separate. The [Ultra investigation](campaigns/2026-12-11-p100-qwen4-ultra/REPORT.md) was a separate, closed single-P100 campaign with no deployment.
 
 ## Two-chat GPU comparison

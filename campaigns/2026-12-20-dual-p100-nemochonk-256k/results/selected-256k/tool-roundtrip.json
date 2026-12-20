@@ -1,0 +1,111 @@
+{
+  "first": {
+    "response": {
+      "id": "chatcmpl-nc-1797786100-1",
+      "object": "chat.completion",
+      "created": 1797786100,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "tool_calls": [
+              {
+                "id": "call_nc_1_0",
+                "type": "function",
+                "function": {
+                  "name": "get_inventory",
+                  "arguments": "{\"sku\": \"MARBLE-102\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 71,
+        "completion_tokens": 13,
+        "total_tokens": 84,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 525.141,
+        "prompt_per_second": 135.202,
+        "predicted_n": 12,
+        "predicted_ms": 257.843,
+        "predicted_per_second": 46.54,
+        "vram_hit_pct": 53.183,
+        "mtp_accept_pct": 100
+      }
+    },
+    "elapsed_s": 0.8307581000008213,
+    "timings": {
+      "prompt_n": 71,
+      "prompt_ms": 525.141,
+      "prompt_per_second": 135.202,
+      "predicted_n": 12,
+      "predicted_ms": 257.843,
+      "predicted_per_second": 46.54,
+      "cache_n": 0,
+      "vram_hit_pct": 53.183,
+      "mtp_accept_pct": 100
+    }
+  },
+  "passed": true,
+  "second": {
+    "response": {
+      "id": "chatcmpl-nc-1797786101-2",
+      "object": "chat.completion",
+      "created": 1797786101,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "The stock count for SKU **MARBLE-102** is **17 units**."
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 93,
+        "completion_tokens": 16,
+        "total_tokens": 109,
+        "prompt_tokens_details": {
+          "cached_tokens": 69
+        }
+      },
+      "timings": {
+        "cache_n": 69,
+        "prompt_n": 24,
+        "prompt_ms": 305.152,
+        "prompt_per_second": 78.6494,
+        "predicted_n": 15,
+        "predicted_ms": 279.608,
+        "predicted_per_second": 53.6466,
+        "vram_hit_pct": 55.1754,
+        "mtp_accept_pct": 100
+      }
+    },
+    "elapsed_s": 0.6344793000007485,
+    "timings": {
+      "prompt_n": 24,
+      "prompt_ms": 305.152,
+      "prompt_per_second": 78.6494,
+      "predicted_n": 15,
+      "predicted_ms": 279.608,
+      "predicted_per_second": 53.6466,
+      "cache_n": 69,
+      "vram_hit_pct": 55.1754,
+      "mtp_accept_pct": 100
+    }
+  }
+}

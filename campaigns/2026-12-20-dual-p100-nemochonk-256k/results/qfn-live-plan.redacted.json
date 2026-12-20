@@ -1,0 +1,14 @@
+{
+  "preset": "Dual P100 Tuned 256K",
+  "settings": {
+    "model": "IQ3_S",
+    "context": 262144,
+    "kv": "int8",
+    "vision": "cpu",
+    "mtp": "on",
+    "access": "lan",
+    "port": 8080,
+    "drafting": "mtp"
+  },
+  "inference_launched": false
+}

@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797796792-2",
+      "object": "chat.completion",
+      "created": 1797796792,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: capacity must be non-negative int, bool rejected perhaps. get missing returns None, but values can be None ambiguity. Could use sentinel? Typical get(key, default=None) supports default. Implement get(key, default=None) -> Any. put key"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 413.223,
+        "prompt_per_second": 150.04,
+        "predicted_n": 191,
+        "predicted_ms": 4008.32,
+        "predicted_per_second": 47.6509,
+        "vram_hit_pct": 77.8977,
+        "mtp_accept_pct": 61.8644
+      }
+    },
+    "elapsed_s": 4.447046699999191,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 413.223,
+      "prompt_per_second": 150.04,
+      "predicted_n": 191,
+      "predicted_ms": 4008.32,
+      "predicted_per_second": 47.6509,
+      "cache_n": 0,
+      "vram_hit_pct": 77.8977,
+      "mtp_accept_pct": 61.8644
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797796796-3",
+      "object": "chat.completion",
+      "created": 1797796796,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should distinguish causes: write buffering, non-atomic save, crash during truncate/write, wrong path/symlink, autosave debounce, process kill, power loss, filesystem, permissions, disk full, backup restore, multiple instances, file watchers, temp cleanup. Should plan reproduce, preserve evidence, logs, telemetry privacy. Instrumentation around save pipeline: note ID, revision, operation, timestamps monotonic/wall, phase, bytes, temp path, fsync file/"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 375.578,
+        "prompt_per_second": 149.104,
+        "predicted_n": 191,
+        "predicted_ms": 3989.24,
+        "predicted_per_second": 47.8788,
+        "vram_hit_pct": 76.0244,
+        "mtp_accept_pct": 61.8644
+      }
+    },
+    "elapsed_s": 4.392489999998361,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 375.578,
+      "prompt_per_second": 149.104,
+      "predicted_n": 191,
+      "predicted_ms": 3989.24,
+      "predicted_per_second": 47.8788,
+      "cache_n": 0,
+      "vram_hit_pct": 76.0244,
+      "mtp_accept_pct": 61.8644
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797796800-4",
+      "object": "chat.completion",
+      "created": 1797796800,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll design a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality: merge intervals, subtract busy from free? Calendar availability from half-open intervals. I'll provide code with validation and tests. Explain two tradeoffs. Make sure the code is correct. I can create module with types, validation finite numbers, start < end, half-open [start,end), normalize/merge overlapping/adjacent? Availability = complement of busy intervals within window. Functions mergeIntervals and availability maybe. Small module. Tests using node:test or simple assert. I'll include explicit input validation. I should decide scope and clarity.\n\nCould write `availability.ts`:\n\nexport type Interval = readonly [start: number, end: number];\n\nfunction assertInterval..."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 344.047,
+        "prompt_per_second": 133.703,
+        "predicted_n": 191,
+        "predicted_ms": 3978.88,
+        "predicted_per_second": 48.0035,
+        "vram_hit_pct": 76.1284,
+        "mtp_accept_pct": 63.2479
+      }
+    },
+    "elapsed_s": 4.363623400000506,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 344.047,
+      "prompt_per_second": 133.703,
+      "predicted_n": 191,
+      "predicted_ms": 3978.88,
+      "predicted_per_second": 48.0035,
+      "cache_n": 0,
+      "vram_hit_pct": 76.1284,
+      "mtp_accept_pct": 63.2479
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797796805-5",
+      "object": "chat.completion",
+      "created": 1797796805,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user request. Should review 210 modules identical implementation differing names/default minimum and comments. Propose refactor reusable Python code, edge cases tests, no elide code. Should provide complete code likely generic function, factory perhaps registry preserving APIs? Should decide scope. User wants avoid repeated implementation. I can give single reusable function and optional factory to preserve module functions/defaults. Should include all defaults? \"Do not elide code\" means full code and tests, no placeholders. Could provide generic read_entries(records, minimum) and factory make_reader(minimum, entry_kind, container) with docstrings. Then perhaps show usage and migration. But if preserving all 210 public functions, would require listing all defaults? Could avoid by saying replace modules with one generic function and call sites pass minimum; if compatibility required, factory and complete registry? User likely expects refactor pattern, not necessarily enumerate 210. Should be thorough. Should analyze semantics"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 39140.1,
+        "prompt_per_second": 308.149,
+        "predicted_n": 191,
+        "predicted_ms": 4409.08,
+        "predicted_per_second": 43.3197,
+        "vram_hit_pct": 68.1804,
+        "mtp_accept_pct": 57.8512
+      }
+    },
+    "elapsed_s": 43.580236999998306,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 39140.1,
+      "prompt_per_second": 308.149,
+      "predicted_n": 191,
+      "predicted_ms": 4409.08,
+      "predicted_per_second": 43.3197,
+      "cache_n": 0,
+      "vram_hit_pct": 68.1804,
+      "mtp_accept_pct": 57.8512
+    }
+  }
+}

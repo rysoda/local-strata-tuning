@@ -1,0 +1,29 @@
+{
+  "request": {
+    "model": "nemochonk-nano-95b-ud-q8-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement a thread-safe LRU cache in Python with O(1) get and put using a dictionary and a doubly linked list. Include a thorough suite of unittest tests covering edge cases, eviction order and concurrency. Provide complete code and a short explanation of the invariants."
+      }
+    ],
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "min_p": 0.005,
+    "max_tokens": 1835,
+    "stream": false
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 71,
+    "prompt_ms": 466.056,
+    "prompt_per_second": 152.342,
+    "predicted_n": 1834,
+    "predicted_ms": 38341.7,
+    "predicted_per_second": 47.8331,
+    "vram_hit_pct": 60.726,
+    "mtp_accept_pct": 66.5758
+  },
+  "elapsed": 38.84400000000096,
+  "finish": "length"
+}

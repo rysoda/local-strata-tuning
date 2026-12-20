@@ -1,0 +1,251 @@
+{
+  "phase": "complete",
+  "current": null,
+  "runs": {
+    "reference": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 513.627,
+        "prompt_per_second": 138.233,
+        "predicted_n": 1834,
+        "predicted_ms": 37724.7,
+        "predicted_per_second": 48.6154,
+        "vram_hit_pct": 61.6422,
+        "mtp_accept_pct": 68.2569
+      },
+      "screen": {
+        "decode": 49.216,
+        "long_decode": 44.9016,
+        "prefill": 328.683,
+        "long_prompt_n": 12061,
+        "expert_hit": 65.946,
+        "mtp": 64.655
+      },
+      "phase": "complete"
+    },
+    "compact": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 497.872,
+        "prompt_per_second": 142.607,
+        "predicted_n": 1834,
+        "predicted_ms": 39174.1,
+        "predicted_per_second": 46.8167,
+        "vram_hit_pct": 60.5502,
+        "mtp_accept_pct": 67.4886
+      },
+      "screen": {
+        "decode": 47.891,
+        "long_decode": 45.0434,
+        "prefill": 327.575,
+        "long_prompt_n": 12061,
+        "expert_hit": 66.797,
+        "mtp": 63.248
+      },
+      "matches": {
+        "code": false,
+        "agent": false,
+        "sampled": false,
+        "code-16k": false
+      },
+      "phase": "complete"
+    },
+    "diagnostic": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 517.971,
+        "prompt_per_second": 137.073,
+        "predicted_n": 383,
+        "predicted_ms": 10026.8,
+        "predicted_per_second": 38.1976,
+        "vram_hit_pct": 65.0751,
+        "mtp_accept_pct": 62.2881
+      },
+      "phase": "complete"
+    },
+    "depth2": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 530.622,
+        "prompt_per_second": 133.805,
+        "predicted_n": 1834,
+        "predicted_ms": 41058,
+        "predicted_per_second": 44.6685,
+        "vram_hit_pct": 60.934,
+        "mtp_accept_pct": 49.7824
+      },
+      "screen": {
+        "decode": 47.333,
+        "long_decode": 41.3078,
+        "prefill": 325.392,
+        "long_prompt_n": 12061,
+        "expert_hit": 65.987,
+        "mtp": 52.688
+      },
+      "phase": "complete"
+    },
+    "depth2-promo": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 556.715,
+        "prompt_per_second": 127.534,
+        "predicted_n": 1834,
+        "predicted_ms": 40063,
+        "predicted_per_second": 45.7779,
+        "vram_hit_pct": 65.3829,
+        "mtp_accept_pct": 50.8801
+      },
+      "screen": {
+        "decode": 46.695,
+        "long_decode": 40.2701,
+        "prefill": 308.701,
+        "long_prompt_n": 12061,
+        "expert_hit": 76.186,
+        "mtp": 46.465
+      },
+      "phase": "complete"
+    },
+    "depth1-promo": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 559.168,
+        "prompt_per_second": 126.974,
+        "predicted_n": 1834,
+        "predicted_ms": 38332.5,
+        "predicted_per_second": 47.8446,
+        "vram_hit_pct": 68.4622,
+        "mtp_accept_pct": 65.4644
+      },
+      "screen": {
+        "decode": 47.879,
+        "long_decode": 43.3197,
+        "prefill": 308.149,
+        "long_prompt_n": 12061,
+        "expert_hit": 76.128,
+        "mtp": 61.864
+      },
+      "phase": "complete"
+    },
+    "compact-repeat": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 522.535,
+        "prompt_per_second": 135.876,
+        "predicted_n": 1834,
+        "predicted_ms": 38225.2,
+        "predicted_per_second": 47.9788,
+        "vram_hit_pct": 61.892,
+        "mtp_accept_pct": 66.2738
+      },
+      "screen": {
+        "decode": 47.972,
+        "long_decode": 44.774,
+        "prefill": 326.742,
+        "long_prompt_n": 12061,
+        "expert_hit": 66.763,
+        "mtp": 64.655
+      },
+      "matches": {
+        "code": false,
+        "agent": false,
+        "sampled": false,
+        "code-16k": false
+      },
+      "betterbench": {
+        "decode": 52.413,
+        "prefill": 363.078,
+        "decode_n": 5,
+        "prefill_n": 8
+      },
+      "phase": "complete"
+    },
+    "reference-repeat": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 537.584,
+        "prompt_per_second": 132.072,
+        "predicted_n": 1834,
+        "predicted_ms": 38733.4,
+        "predicted_per_second": 47.3493,
+        "vram_hit_pct": 61.791,
+        "mtp_accept_pct": 64.7799
+      },
+      "screen": {
+        "decode": 48.399,
+        "long_decode": 42.8186,
+        "prefill": 328.824,
+        "long_prompt_n": 12061,
+        "expert_hit": 65.887,
+        "mtp": 66.087
+      },
+      "betterbench": {
+        "decode": 51.643,
+        "prefill": 367.038,
+        "decode_n": 5,
+        "prefill_n": 8
+      },
+      "phase": "complete"
+    },
+    "single-profile": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 667.276,
+        "prompt_per_second": 106.403,
+        "predicted_n": 1834,
+        "predicted_ms": 51300.5,
+        "predicted_per_second": 35.7502,
+        "vram_hit_pct": 20.8586,
+        "mtp_accept_pct": 64.8697
+      },
+      "screen": {
+        "decode": 34.894,
+        "long_decode": 36.3129,
+        "prefill": 289.005,
+        "long_prompt_n": 12061,
+        "expert_hit": 23.303,
+        "mtp": 58.678
+      },
+      "phase": "complete"
+    },
+    "single-promo": {
+      "coding": {
+        "cache_n": 0,
+        "prompt_n": 71,
+        "prompt_ms": 701.208,
+        "prompt_per_second": 101.254,
+        "predicted_n": 1834,
+        "predicted_ms": 55270.4,
+        "predicted_per_second": 33.1823,
+        "vram_hit_pct": 27.2184,
+        "mtp_accept_pct": 49.8911
+      },
+      "screen": {
+        "decode": 36.324,
+        "long_decode": 32.4219,
+        "prefill": 292.773,
+        "long_prompt_n": 12061,
+        "expert_hit": 37.656,
+        "mtp": 49.479
+      },
+      "phase": "complete"
+    }
+  },
+  "signature": {
+    "original": {
+      "strata-nemochonk.exe": "38ff07254f335b226d3b93ddfd8de3c7440eda95a2b0fe87c6ce9f2bd3251ef3",
+      "nc-vision-cpu.exe": "9bd5b933e5ab88620fc9ecb6de0a6a7ff3b7e8b7267250063131eaeae13476e6"
+    },
+    "candidate": "f3b4589b2154570434589f32fa0faed552190cdf25d5f24337c4a967840d1de4",
+    "expert": "ee2b24e2e1154f7b264081d5f68a78827b25c33b964eb256db84d303a1bb070a",
+    "coding": "9077452cb63a03f08d1747a4e3da17b8a54547211a69ad62e553ae9ead9d9108"
+  }
+}

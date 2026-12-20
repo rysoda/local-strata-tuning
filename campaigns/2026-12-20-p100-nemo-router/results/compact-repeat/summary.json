@@ -1,0 +1,33 @@
+{
+  "coding": {
+    "cache_n": 0,
+    "prompt_n": 71,
+    "prompt_ms": 522.535,
+    "prompt_per_second": 135.876,
+    "predicted_n": 1834,
+    "predicted_ms": 38225.2,
+    "predicted_per_second": 47.9788,
+    "vram_hit_pct": 61.892,
+    "mtp_accept_pct": 66.2738
+  },
+  "screen": {
+    "decode": 47.972,
+    "long_decode": 44.774,
+    "prefill": 326.742,
+    "long_prompt_n": 12061,
+    "expert_hit": 66.763,
+    "mtp": 64.655
+  },
+  "matches": {
+    "code": false,
+    "agent": false,
+    "sampled": false,
+    "code-16k": false
+  },
+  "betterbench": {
+    "decode": 52.413,
+    "prefill": 363.078,
+    "decode_n": 5,
+    "prefill_n": 8
+  }
+}

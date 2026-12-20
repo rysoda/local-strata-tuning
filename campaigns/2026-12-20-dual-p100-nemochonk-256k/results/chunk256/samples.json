@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797782834-1",
+      "object": "chat.completion",
+      "created": 1797782834,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design.\n\nI can write class Node with key value prev next, type hints. LRUCache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive and test invalid. Better support zero capacity gracefully? Typical LRU cache capacity positive. Include edge cases: invalid capacity, get missing, put existing updates recency, eviction least recently used, get updates recency, put updates recency, capacity 1, zero capacity maybe. Use dict and doubly linked list. Sentinel head/tail to simplify. Ordered from head.next most recent to tail.prev least recent. _nodes"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 603.053,
+        "prompt_per_second": 102.81,
+        "predicted_n": 191,
+        "predicted_ms": 4598.02,
+        "predicted_per_second": 41.5396,
+        "vram_hit_pct": 42.9196,
+        "mtp_accept_pct": 59.1667
+      }
+    },
+    "elapsed_s": 5.246664399999645,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 603.053,
+      "prompt_per_second": 102.81,
+      "predicted_n": 191,
+      "predicted_ms": 4598.02,
+      "predicted_per_second": 41.5396,
+      "cache_n": 0,
+      "vram_hit_pct": 42.9196,
+      "mtp_accept_pct": 59.1667
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797782839-2",
+      "object": "chat.completion",
+      "created": 1797782839,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should avoid jumping to atomic writes as sole fix. Should reproduce, gather evidence, distinguish app-level loss vs persistence vs crash timing. Instrumentation privacy, no note contents. Atomic write design temp same dir, flush fsync file, rename, fsync directory, permissions, Windows specifics, crash consistency, backup, recovery, versioned schema, rollback. Reversible migration: dual-write? Should be careful dual-write can reintroduce stale overwrite. Better read fallback and write new"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 464.254,
+        "prompt_per_second": 120.624,
+        "predicted_n": 191,
+        "predicted_ms": 4438.38,
+        "predicted_per_second": 43.0337,
+        "vram_hit_pct": 41.275,
+        "mtp_accept_pct": 64.6552
+      }
+    },
+    "elapsed_s": 4.929089799999929,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 464.254,
+      "prompt_per_second": 120.624,
+      "predicted_n": 191,
+      "predicted_ms": 4438.38,
+      "predicted_per_second": 43.0337,
+      "cache_n": 0,
+      "vram_hit_pct": 41.275,
+      "mtp_accept_pct": 64.6552
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797782844-3",
+      "object": "chat.completion",
+      "created": 1797782844,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll design a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality: merge intervals, subtract busy from free windows, perhaps calculate availability. I'll include explicit validation and tests. Explain two tradeoffs. I should provide concise but complete code, tests using node:test perhaps no dependencies. Make sure the half-open semantics are correct: [start,end), touching intervals merge, zero-length invalid or allowed? Explicit validation. Use milliseconds numbers or Date? Small module. Could define Interval {start:number; end:number}; validate finite numbers, start < end (reject empty), perhaps safe integers? Dates? Use epoch ms. Functions normalize/merge and availability(total window, busy intervals): Interval[] free. Input validation for window and busy."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 404.356,
+        "prompt_per_second": 113.761,
+        "predicted_n": 191,
+        "predicted_ms": 4549.21,
+        "predicted_per_second": 41.9853,
+        "vram_hit_pct": 43.8552,
+        "mtp_accept_pct": 60.5042
+      }
+    },
+    "elapsed_s": 4.996898399998827,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 404.356,
+      "prompt_per_second": 113.761,
+      "predicted_n": 191,
+      "predicted_ms": 4549.21,
+      "predicted_per_second": 41.9853,
+      "cache_n": 0,
+      "vram_hit_pct": 43.8552,
+      "mtp_accept_pct": 60.5042
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797782849-4",
+      "object": "chat.completion",
+      "created": 1797782849,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user asking review 210 modules repeated implementation, propose refactor reusable Python code edge cases tests no elide code. Should think thorough. I'll provide code complete, tests complete. Should identify semantics: each function returns list of (index,row) for row >= minimum, enumerate records. Comments labels irrelevant metadata. Defaults vary. Refactor generic helper filter_indexed(records, minimum), wrappers? Avoid repeated implementation. Could generate wrappers preserving public API and defaults, or single function with metadata. Should decide best proposal. I should mention all 210 functions same body, only names/defaults/comments differ. Could centralize core and either keep thin wrappers or dynamically generate. User wants reusable Python code, edge cases tests. No elide code means don't use \"...\". I can provide full generic implementation and tests, perhaps compatibility wrappers generated from table. Should avoid enormous 210 wrappers? Could show data-driven registry with"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 48467.2,
+        "prompt_per_second": 248.849,
+        "predicted_n": 191,
+        "predicted_ms": 4518.68,
+        "predicted_per_second": 42.269,
+        "vram_hit_pct": 42.3392,
+        "mtp_accept_pct": 60
+      }
+    },
+    "elapsed_s": 53.027549599999475,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 48467.2,
+      "prompt_per_second": 248.849,
+      "predicted_n": 191,
+      "predicted_ms": 4518.68,
+      "predicted_per_second": 42.269,
+      "cache_n": 0,
+      "vram_hit_pct": 42.3392,
+      "mtp_accept_pct": 60
+    }
+  }
+}

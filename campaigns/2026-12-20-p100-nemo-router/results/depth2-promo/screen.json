@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797796593-2",
+      "object": "chat.completion",
+      "created": 1797796593,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. I can support capacity >=0, zero cache no storage. Validate capacity int nonnegative, bool? Could choose positive capacity and test invalid. Better support zero as valid edge case, reject negative and non-int. get missing returns None or default? Typical get(key) -> Optional value, but values can None. Could use sentinel? Simplicity get returns value or None, put allows None. Tests. Could include contains? Not requested. I"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 415.73,
+        "prompt_per_second": 149.135,
+        "predicted_n": 191,
+        "predicted_ms": 4090.41,
+        "predicted_per_second": 46.6946,
+        "vram_hit_pct": 77.303,
+        "mtp_accept_pct": 47.449
+      }
+    },
+    "elapsed_s": 4.55253669999729,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 415.73,
+      "prompt_per_second": 149.135,
+      "predicted_n": 191,
+      "predicted_ms": 4090.41,
+      "predicted_per_second": 46.6946,
+      "cache_n": 0,
+      "vram_hit_pct": 77.303,
+      "mtp_accept_pct": 47.449
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797796597-3",
+      "object": "chat.completion",
+      "created": 1797796597,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should avoid jumping to atomic writes as sole fix. Should reproduce, gather evidence, distinguish app-level loss vs persistence vs crash timing. Instrumentation privacy, no note contents. Atomic write design temp same dir, flush fsync file, rename, fsync directory, permissions, Windows specifics, crash consistency, backup, recovery, versioned schema, rollback. Reversible migration: dual-write? Should be careful dual-write can reintroduce stale overwrite. Better staged read fallback and write"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 377.256,
+        "prompt_per_second": 148.44,
+        "predicted_n": 191,
+        "predicted_ms": 4073.43,
+        "predicted_per_second": 46.8892,
+        "vram_hit_pct": 75.3394,
+        "mtp_accept_pct": 46.4646
+      }
+    },
+    "elapsed_s": 4.477864000000409,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 377.256,
+      "prompt_per_second": 148.44,
+      "predicted_n": 191,
+      "predicted_ms": 4073.43,
+      "predicted_per_second": 46.8892,
+      "cache_n": 0,
+      "vram_hit_pct": 75.3394,
+      "mtp_accept_pct": 46.4646
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797796602-4",
+      "object": "chat.completion",
+      "created": 1797796602,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll produce a small TS module calculating calendar availability from half-open intervals. Should interpret: likely merge intervals, subtract busy from free? Should design clear. I should include explicit validation and tests. Explain two tradeoffs. Should decide scope. Could implement availability as free intervals within working window given busy intervals, half-open [start,end). Or calculate availability from intervals perhaps union. I should make useful module: given day/window and busy intervals, return free intervals. Half-open semantics means touching intervals merge, zero-length invalid, start<end, finite valid dates. Use epoch milliseconds numbers to avoid Date mutation/timezone. Explicit input validation. Tests using node:test or simple custom assert. Small module with types, functions. Could include `getAvailability(window:"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 333.411,
+        "prompt_per_second": 137.968,
+        "predicted_n": 191,
+        "predicted_ms": 4273.06,
+        "predicted_per_second": 44.6986,
+        "vram_hit_pct": 76.1865,
+        "mtp_accept_pct": 42.7184
+      }
+    },
+    "elapsed_s": 4.6347561000002315,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 333.411,
+      "prompt_per_second": 137.968,
+      "predicted_n": 191,
+      "predicted_ms": 4273.06,
+      "predicted_per_second": 44.6986,
+      "cache_n": 0,
+      "vram_hit_pct": 76.1865,
+      "mtp_accept_pct": 42.7184
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797796606-5",
+      "object": "chat.completion",
+      "created": 1797796606,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user request. Should review 210 modules identical implementation differing names/default minimum and comments. Propose refactor reusable Python code, edge cases tests, no elide code. Should provide complete code likely generic function, factory perhaps registry preserving APIs? Should decide best response. Should be thorough but not absurd. Should mention all modules same body, only metadata/default differ. Refactor to single function read_entries(records, minimum) returning list tuples index,row for row >= minimum. Could use factory to preserve module functions and defaults, or explicit wrappers? User says do not elide code. I should provide reusable code and tests. Could propose one generic function plus optional factory for compatibility. Should include edge cases: empty, threshold inclusive, negative, nonnumeric? Type errors, bool? generators, one-shot, stable order, original indices, no mutation, NaN behavior, custom comparable, minimum None? Should define contract. Tests using unittest"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 39070.2,
+        "prompt_per_second": 308.701,
+        "predicted_n": 191,
+        "predicted_ms": 4742.98,
+        "predicted_per_second": 40.2701,
+        "vram_hit_pct": 68.8361,
+        "mtp_accept_pct": 41.4286
+      }
+    },
+    "elapsed_s": 43.84187169999859,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 39070.2,
+      "prompt_per_second": 308.701,
+      "predicted_n": 191,
+      "predicted_ms": 4742.98,
+      "predicted_per_second": 40.2701,
+      "cache_n": 0,
+      "vram_hit_pct": 68.8361,
+      "mtp_accept_pct": 41.4286
+    }
+  }
+}

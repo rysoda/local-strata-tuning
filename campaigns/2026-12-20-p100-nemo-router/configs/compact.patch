@@ -1,0 +1,143 @@
+--- strata/engine/src/nemochonk/nc_engine.cu	2026-12-20 10:19:45.128519800 +0100
++++ router/strata/engine/src/nemochonk/nc_engine.cu	2026-12-20 20:39:52.124190500 +0100
+@@ -372,7 +372,20 @@
+     float          weights[MAX_K];
+ };
+ 
++// Keep all tasks and original FP32 router values. Only the transfer layout changes.
++struct VerifyTasks {
++    static constexpr int capacity = 3 * GpuTaskPacket::MAX_K;
++    int32_t tok[capacity];
++    float wt[capacity];
++    GpuExpertGroup groups[capacity];
++};
++
+ struct GpuCtx {
++    VerifyTasks *h_verify = nullptr, *d_verify = nullptr;
++    bool packed_groups = false;
++    bool compact_router(int t, int k) const {
++        return t >= 1 && t <= 3 && k <= GpuTaskPacket::MAX_K && d_router_d2h && h_router_d2h;
++    }
+     static constexpr int PROMO_RING    = 8;
+     static constexpr int TASK_PKT_RING = 32;
+     static constexpr int CPU_OUT_RING  = 4;
+@@ -563,6 +576,7 @@
+         free_host(h_groups);
+         free_host(h_task_pkt);
+         free_host(h_router_d2h);
++        free_host(h_verify);
+         for (int i = 0; i < CPU_OUT_RING; ++i) {
+             if (cpu_ring_ev[i]) { cudaEventDestroy(cpu_ring_ev[i]); cpu_ring_ev[i] = nullptr; }
+             if (h_latent_cpu_ring[i]) { cudaFreeHost(h_latent_cpu_ring[i]); h_latent_cpu_ring[i] = nullptr; }
+@@ -2525,10 +2539,10 @@
+             m.promo_count = 0;
+         }
+ 
+-        const bool single_d2h = (T == 1 && K <= GpuTaskPacket::MAX_K && g.d_router_d2h != nullptr);
++        const bool single_d2h = g.compact_router(T, K);
+         int32_t* d_tids = single_d2h ? reinterpret_cast<int32_t*>(g.d_router_d2h) : g.d_topk_ids;
+-        float*   d_twts = single_d2h ? reinterpret_cast<float*>(g.d_router_d2h + 64) : g.d_topk_wts;
+-        float*   d_latf = single_d2h ? reinterpret_cast<float*>(g.d_router_d2h + 128) : g.d_latent_in_f32;
++        float*   d_twts = single_d2h ? reinterpret_cast<float*>(g.d_router_d2h + 64 * T) : g.d_topk_wts;
++        float*   d_latf = single_d2h ? reinterpret_cast<float*>(g.d_router_d2h + 128 * T) : g.d_latent_in_f32;
+ 
+         nc_linear_f32(g.cublas, shortcut_in, m.gate, g.d_router_logits, T, g.d_fp8_deq, g.stream, shortcut_q8, g.d_act_q8, g.fp8_deq_elems);
+         nc_moe_router_topk(g.d_router_logits, m.router_biases, d_tids, d_twts,
+@@ -2538,7 +2552,7 @@
+         nc_bf16_to_f32(g.d_latent_in, d_latf, (int64_t)T * L, g.stream, lat_q8_out);
+ 
+         if (single_d2h) {
+-            cudaMemcpyAsync(g.h_router_d2h, g.d_router_d2h, 128u + (size_t)L * sizeof(float),
++            cudaMemcpyAsync(g.h_router_d2h, g.d_router_d2h, T * (128u + (size_t)L * sizeof(float)),
+                             cudaMemcpyDeviceToHost, g.stream);
+         } else {
+             cudaMemcpyAsync(g.h_topk_ids, g.d_topk_ids, (size_t)T * K * sizeof(int32_t), cudaMemcpyDeviceToHost, g.stream);
+@@ -2588,10 +2602,11 @@
+         plan.use_grouped_gpu = (T > 1);
+         plan.use_task_pkt = (!plan.use_grouped_gpu && K <= GpuTaskPacket::MAX_K);
+ 
+-        const bool single_d2h = (T == 1 && K <= GpuTaskPacket::MAX_K && g.h_router_d2h != nullptr);
++        const bool single_d2h = g.compact_router(T, K);
++        g.packed_groups = false;
+         const int32_t* h_tids = single_d2h ? reinterpret_cast<const int32_t*>(g.h_router_d2h) : g.h_topk_ids;
+-        const float*   h_twts = single_d2h ? reinterpret_cast<const float*>(g.h_router_d2h + 64) : g.h_topk_wts;
+-        const float*   h_latf = single_d2h ? reinterpret_cast<const float*>(g.h_router_d2h + 128) : g.h_latent_in;
++        const float*   h_twts = single_d2h ? reinterpret_cast<const float*>(g.h_router_d2h + 64 * T) : g.h_topk_wts;
++        const float*   h_latf = single_d2h ? reinterpret_cast<const float*>(g.h_router_d2h + 128 * T) : g.h_latent_in;
+ 
+         if (!plan.use_grouped_gpu) {
+             int gcnt = 0;
+@@ -2710,9 +2725,9 @@
+             }
+             for (int t = 0; t < T; ++t) {
+                 for (int k = 0; k < K; ++k) {
+-                    int e = g.h_topk_ids[t * K + k];
++                    int e = h_tids[t * K + k];
+                     if (e < 0 || e >= E) continue;
+-                    float wt = g.h_topk_wts[t * K + k];
++                    float wt = h_twts[t * K + k];
+                     stats.total_expert_lookups++;
+                     if ((size_t)e < m.profile_hits.size()) m.profile_hits[(size_t)e]++;
+                     int slot = m.expert_to_slot[(size_t)e];
+@@ -2922,11 +2937,20 @@
+             plan.n_peer_tasks = p_tok_off;
+             plan.n_peer_groups = p_grp_cnt;
+             if (grp_cnt > 0 || !plan.gpu_hgemm_batches.empty() || !plan.cold_hgemm_batches.empty()) {
+-                if (grp_cnt > 0) {
+-                    cudaMemcpyAsync(g.d_groups, g.h_groups, (size_t)grp_cnt * sizeof(GpuExpertGroup), cudaMemcpyHostToDevice, g.stream);
++                // Existing ev_h2d_groups wait protects the pinned packet from early reuse.
++                g.packed_groups = single_d2h && !m.is_kquant && grp_cnt > 0 &&
++                    plan.gpu_hgemm_batches.empty() && plan.cold_hgemm_batches.empty() &&
++                    tok_off <= VerifyTasks::capacity && grp_cnt <= VerifyTasks::capacity;
++                if (g.packed_groups) {
++                    std::memcpy(g.h_verify->tok, g.h_task_tok, tok_off * sizeof(int32_t));
++                    std::memcpy(g.h_verify->wt, g.h_task_wt, tok_off * sizeof(float));
++                    std::memcpy(g.h_verify->groups, g.h_groups, grp_cnt * sizeof(GpuExpertGroup));
++                    cudaMemcpyAsync(g.d_verify, g.h_verify, offsetof(VerifyTasks, groups) + grp_cnt * sizeof(GpuExpertGroup), cudaMemcpyHostToDevice, g.stream);
++                } else {
++                    if (grp_cnt > 0) cudaMemcpyAsync(g.d_groups, g.h_groups, (size_t)grp_cnt * sizeof(GpuExpertGroup), cudaMemcpyHostToDevice, g.stream);
++                    cudaMemcpyAsync(g.d_task_tok, g.h_task_tok, (size_t)tok_off * sizeof(int32_t), cudaMemcpyHostToDevice, g.stream);
++                    cudaMemcpyAsync(g.d_task_wt, g.h_task_wt, (size_t)tok_off * sizeof(float), cudaMemcpyHostToDevice, g.stream);
+                 }
+-                cudaMemcpyAsync(g.d_task_tok, g.h_task_tok, (size_t)tok_off * sizeof(int32_t), cudaMemcpyHostToDevice, g.stream);
+-                cudaMemcpyAsync(g.d_task_wt, g.h_task_wt, (size_t)tok_off * sizeof(float), cudaMemcpyHostToDevice, g.stream);
+                 cudaEventRecord(g.ev_h2d_groups, g.stream);
+                 g.h2d_groups_pending = true;
+             }
+@@ -3126,8 +3150,9 @@
+                 }
+                 if (plan.n_gpu_groups > 0) {
+                     nc_mxfp4_experts_gpu_grouped(
+-                        g.d_latent_in, g.d_groups, plan.n_gpu_groups,
+-                        g.d_task_tok, g.d_task_wt, g.d_moe_inter, g.d_latent_accum,
++                        g.d_latent_in, g.packed_groups ? g.d_verify->groups : g.d_groups, plan.n_gpu_groups,
++                        g.packed_groups ? g.d_verify->tok : g.d_task_tok,
++                        g.packed_groups ? g.d_verify->wt : g.d_task_wt, g.d_moe_inter, g.d_latent_accum,
+                         L, I, cfg.clamp_scale, g.stream);
+                 }
+                 for (int ci = 0; ci < (int)plan.cold_hgemm_batches.size(); ++ci) {
+@@ -3185,8 +3210,8 @@
+                 cpu_pool->wait_groups_async();
+                 plan.cpu_async_started = false;
+             } else {
+-                const float* h_lat_sync = (T == 1 && cfg.num_experts_per_tok <= GpuTaskPacket::MAX_K && g.h_router_d2h != nullptr)
+-                                        ? reinterpret_cast<const float*>(g.h_router_d2h + 128) : g.h_latent_in;
++                const float* h_lat_sync = g.compact_router(T, cfg.num_experts_per_tok)
++                                        ? reinterpret_cast<const float*>(g.h_router_d2h + 128 * T) : g.h_latent_in;
+                 cpu_pool->run_groups(plan.cpu_groups.data(), (int)plan.cpu_groups.size(),
+                                      h_lat_sync, h_cpu, T, L, I, cfg.clamp_scale);
+             }
+@@ -3776,8 +3801,11 @@
+         NC_CUDA_CHECK(cudaMallocHost(&g.h_task_tok, (size_t)Tmax * K * sizeof(int32_t)));
+         NC_CUDA_CHECK(cudaMallocHost(&g.h_task_wt, (size_t)Tmax * K * sizeof(float)));
+         NC_CUDA_CHECK(cudaMallocHost(&g.h_groups, (size_t)Tmax * K * sizeof(GpuExpertGroup)));
+-        if (!(g.d_router_d2h = g.dev_alloc<uint8_t>(128u + (size_t)L * sizeof(float), err))) return false;
+-        NC_CUDA_CHECK(cudaMallocHost(&g.h_router_d2h, 128u + (size_t)L * sizeof(float)));
++        const size_t verify_bytes = 3 * (128u + (size_t)L * sizeof(float));
++        if (!(g.d_router_d2h = g.dev_alloc<uint8_t>(verify_bytes, err))) return false;
++        NC_CUDA_CHECK(cudaMallocHost(&g.h_router_d2h, verify_bytes));
++        if (!(g.d_verify = g.dev_alloc<VerifyTasks>(1, err))) return false;
++        NC_CUDA_CHECK(cudaMallocHost(&g.h_verify, sizeof(VerifyTasks)));
+         if (!(g.d_task_pkt = g.dev_alloc<GpuTaskPacket>(GpuCtx::TASK_PKT_RING, err))) return false;
+         NC_CUDA_CHECK(cudaMallocHost(&g.h_task_pkt, (size_t)GpuCtx::TASK_PKT_RING * sizeof(GpuTaskPacket)));
+         NC_CUDA_CHECK(cudaEventCreateWithFlags(&g.ev_router, cudaEventDisableTiming));

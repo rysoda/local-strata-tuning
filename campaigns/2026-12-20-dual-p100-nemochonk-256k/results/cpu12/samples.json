@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797782201-1",
+      "object": "chat.completion",
+      "created": 1797782201,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: capacity must be non-negative int, bool rejected perhaps. get missing returns None, but values can be None ambiguity. Could use sentinel? Typical get(key, default=None) supports default. Implement get(key, default=None) -> Any. put returns"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 615.19,
+        "prompt_per_second": 100.782,
+        "predicted_n": 191,
+        "predicted_ms": 5147.97,
+        "predicted_per_second": 37.102,
+        "vram_hit_pct": 39.8469,
+        "mtp_accept_pct": 61.8644
+      }
+    },
+    "elapsed_s": 5.800434799999493,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 615.19,
+      "prompt_per_second": 100.782,
+      "predicted_n": 191,
+      "predicted_ms": 5147.97,
+      "predicted_per_second": 37.102,
+      "cache_n": 0,
+      "vram_hit_pct": 39.8469,
+      "mtp_accept_pct": 61.8644
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797782207-2",
+      "object": "chat.completion",
+      "created": 1797782207,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should avoid jumping to atomic writes as sole fix. Should reproduce, gather evidence, distinguish app-level loss vs persistence vs crash timing. Plan: define failure, capture versions, OS, file system, storage, sync, autosave, dirty state, crash vs kill, power loss, file paths, backups. Instrument without sensitive note content: event IDs, timestamps monotonic + wall, operation IDs, note IDs hashed, sequence numbers, state transitions, write attempts, temp file, fsync"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 494.558,
+        "prompt_per_second": 113.232,
+        "predicted_n": 191,
+        "predicted_ms": 5158.33,
+        "predicted_per_second": 37.0275,
+        "vram_hit_pct": 38.9916,
+        "mtp_accept_pct": 60.5042
+      }
+    },
+    "elapsed_s": 5.704511399999319,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 494.558,
+      "prompt_per_second": 113.232,
+      "predicted_n": 191,
+      "predicted_ms": 5158.33,
+      "predicted_per_second": 37.0275,
+      "cache_n": 0,
+      "vram_hit_pct": 38.9916,
+      "mtp_accept_pct": 60.5042
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797782212-3",
+      "object": "chat.completion",
+      "created": 1797782212,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll design a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality: merge busy intervals, subtract from availability window, return free intervals. Half-open [start,end), validation finite dates, start<end, sorted? I can accept unsorted, merge overlaps/adjacent. Availability within [windowStart, windowEnd). Explicit input validation. Tests illustrative using node:test and assert. Explain two tradeoffs. Keep it small but complete. Should decide types and code. Could use number timestamps for simplicity or Date. TypeScript module with Date inputs, outputs Date. Validation invalid dates, start<end, window. Busy intervals can be outside window clipped. Merge sorted. Free intervals. Half-open adjacency: busy ["
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 394.293,
+        "prompt_per_second": 116.664,
+        "predicted_n": 191,
+        "predicted_ms": 4881.95,
+        "predicted_per_second": 39.1237,
+        "vram_hit_pct": 41.0219,
+        "mtp_accept_pct": 67.5439
+      }
+    },
+    "elapsed_s": 5.303909599999315,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 394.293,
+      "prompt_per_second": 116.664,
+      "predicted_n": 191,
+      "predicted_ms": 4881.95,
+      "predicted_per_second": 39.1237,
+      "cache_n": 0,
+      "vram_hit_pct": 41.0219,
+      "mtp_accept_pct": 67.5439
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797782218-4",
+      "object": "chat.completion",
+      "created": 1797782218,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user request. Should review 210 modules identical implementation differing names/default minimum and comments. Propose refactor reusable Python code, edge cases tests, no elide code. Should provide complete code likely generic function, factory perhaps registry preserving APIs? Should decide best response. Should be thorough but not absurd. Should mention all modules same body, only metadata/default threshold differ. Refactor to single function read_entries(records, minimum) returning list tuples index,row for row >= minimum. Could use factory to preserve module functions and defaults, or explicit wrappers? User says do not elide code. I should provide reusable code and tests. Could include full mapping of 210 defaults? That would be huge but perhaps necessary if preserving all APIs. I can propose generic function plus factory and table of configurations. \"Do not elide code\" means no ... placeholders. I can provide complete reusable implementation and tests, not necessarily reproduce all 210"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 39298.8,
+        "prompt_per_second": 306.905,
+        "predicted_n": 191,
+        "predicted_ms": 5092.67,
+        "predicted_per_second": 37.5049,
+        "vram_hit_pct": 39.6194,
+        "mtp_accept_pct": 62.7119
+      }
+    },
+    "elapsed_s": 44.42149529999915,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 39298.8,
+      "prompt_per_second": 306.905,
+      "predicted_n": 191,
+      "predicted_ms": 5092.67,
+      "predicted_per_second": 37.5049,
+      "cache_n": 0,
+      "vram_hit_pct": 39.6194,
+      "mtp_accept_pct": 62.7119
+    }
+  }
+}

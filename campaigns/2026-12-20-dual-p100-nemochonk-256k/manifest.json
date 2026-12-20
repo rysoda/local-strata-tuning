@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-20-dual-p100-nemochonk-256k",
+  "title": "Dual P100 Windows: NemoChonk 95B at 256K, decode-first",
+  "status": "complete",
+  "hardware": {
+    "gpu": [
+      "Tesla P100 16GB TCC GPU0",
+      "Tesla P100 16GB TCC GPU1"
+    ],
+    "cpu": "Intel Core i5-11400F 6C/12T",
+    "ram_gib": 63.89,
+    "pcie": "PCIe 3 x8/x8; 1080 Ti display-only"
+  },
+  "software": {
+    "engine": "Isolated Strata Nano NemoChonk 0.1.84 P100 patch and Windows peer-module separation",
+    "build": "../../../Mistral/p100-20261220-101306",
+    "cuda": "12.9",
+    "driver": "576.57",
+    "betterbench": "0.6.1"
+  },
+  "model": {
+    "name": "NemoChonk-Nano-95B-A7B-Preview",
+    "quant": "UD-Q8_K_XL",
+    "draft": "Q8_0",
+    "context": 262144,
+    "kv": "fixed BF16"
+  },
+  "workload": "../../workloads/betterbench-16k.json",
+  "report": "REPORT.md",
+  "state": "state/queue-state.json",
+  "completed_phase": "complete",
+  "resume_script": "scripts/run.py",
+  "pause_file": "state/STOP",
+  "related_campaigns": [
+    "2026-12-09-dual-p100-engine-0173",
+    "2026-12-12-dual-p100-1080ti-qfn-500w"
+  ],
+  "completed_benchmarks": 31,
+  "rejected_configurations": 0
+}

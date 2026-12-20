@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797781222-1",
+      "object": "chat.completion",
+      "created": 1797781222,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. I can support capacity >=0, zero cache no storage. Validate capacity int nonnegative, bool? Could choose capacity must be non-negative int, bool rejected. Simpler capacity positive? Include zero edge case. get missing returns None or default? Typical get(key) -> Optional value, but values can None. Better get(key, default=None) supports sentinel? Could implement get(key) returns value or None, contains? Tests. To distinguish missing"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 590.319,
+        "prompt_per_second": 105.028,
+        "predicted_n": 191,
+        "predicted_ms": 4708.33,
+        "predicted_per_second": 40.5664,
+        "vram_hit_pct": 43.1937,
+        "mtp_accept_pct": 0
+      }
+    },
+    "elapsed_s": 5.330373400000099,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 590.319,
+      "prompt_per_second": 105.028,
+      "predicted_n": 191,
+      "predicted_ms": 4708.33,
+      "predicted_per_second": 40.5664,
+      "cache_n": 0,
+      "vram_hit_pct": 43.1937,
+      "mtp_accept_pct": 0
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797781228-2",
+      "object": "chat.completion",
+      "created": 1797781228,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should distinguish crash vs power loss, OS crash, app crash, file system, sync, autosave, memory, temp files, permissions, path, multiple instances, file locking, symlinks, network drives, encryption, backups. Should plan reproduce, logs, telemetry privacy, crash dumps, file metadata, hashes, fsync, atomic write temp same dir, flush, rename, directory fsync, Windows specifics ReplaceFile/MoveFileEx, backup, preserve permissions, ACL"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 455.624,
+        "prompt_per_second": 122.908,
+        "predicted_n": 191,
+        "predicted_ms": 4654.93,
+        "predicted_per_second": 41.0318,
+        "vram_hit_pct": 43.0385,
+        "mtp_accept_pct": 0
+      }
+    },
+    "elapsed_s": 5.16076620000058,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 455.624,
+      "prompt_per_second": 122.908,
+      "predicted_n": 191,
+      "predicted_ms": 4654.93,
+      "predicted_per_second": 41.0318,
+      "cache_n": 0,
+      "vram_hit_pct": 43.0385,
+      "mtp_accept_pct": 0
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797781233-3",
+      "object": "chat.completion",
+      "created": 1797781233,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll produce a small TS module calculating calendar availability from half-open intervals. Should decide semantics. Could be busy intervals -> free availability within window, or availability intervals union? \"calculates calendar availability from half-open time intervals\" likely busy intervals and free slots. I'll include explicit input validation and tests. Explain two tradeoffs. I should provide code self-contained, perhaps no dependencies, tests using node:test and assert. Should handle half-open [start,end), merging overlapping/adjacent busy intervals, compute free gaps within [windowStart, windowEnd). Validate finite numbers, start<end, window valid, busy intervals array, perhaps no mutation. Use milliseconds since epoch or ISO strings? Small module with numbers simpler. Could use branded? Explicit validation."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 378.021,
+        "prompt_per_second": 121.686,
+        "predicted_n": 191,
+        "predicted_ms": 4919.29,
+        "predicted_per_second": 38.8267,
+        "vram_hit_pct": 43.8482,
+        "mtp_accept_pct": 0
+      }
+    },
+    "elapsed_s": 5.337797399999545,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 378.021,
+      "prompt_per_second": 121.686,
+      "predicted_n": 191,
+      "predicted_ms": 4919.29,
+      "predicted_per_second": 38.8267,
+      "cache_n": 0,
+      "vram_hit_pct": 43.8482,
+      "mtp_accept_pct": 0
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797781238-4",
+      "object": "chat.completion",
+      "created": 1797781238,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user asking review huge repetitive modules, propose refactor avoid repeated implementation, reusable Python code, edge cases tests, no elide code. I'll provide complete code, likely generic function factory or single function, comments metadata? Should understand all modules identical except names/default minimum and labels. I'll propose reusable code. Could provide generic read_entries(records, minimum, entry_kind=None, container=None) returning list tuples. Factory make_reader perhaps preserves module APIs and defaults. I'll include all 210 modules? \"Do not elide code\" means don't use ... in code. I should provide reusable Python code and tests complete. Could avoid listing 210 wrappers by dynamic registration? Should decide best response. I should review: all 210 functions same implementation, only function name, default threshold, docstring labels differ. Refactor to one generic function plus factory to generate named readers with defaults and docstrings. Provide code that defines all"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 39262.4,
+        "prompt_per_second": 307.189,
+        "predicted_n": 191,
+        "predicted_ms": 4714.62,
+        "predicted_per_second": 40.5123,
+        "vram_hit_pct": 43.0011,
+        "mtp_accept_pct": 0
+      }
+    },
+    "elapsed_s": 44.02316599999904,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 39262.4,
+      "prompt_per_second": 307.189,
+      "predicted_n": 191,
+      "predicted_ms": 4714.62,
+      "predicted_per_second": 40.5123,
+      "cache_n": 0,
+      "vram_hit_pct": 43.0011,
+      "mtp_accept_pct": 0
+    }
+  }
+}

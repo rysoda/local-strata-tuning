@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-nc-1797796226-1",
+  "object": "chat.completion",
+  "created": 1797796226,
+  "model": "nemochonk-nano-95b-ud-q8-k-xl",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "I'll respond with complete code for a thread-safe LRU cache in Python using O(1) get and put with a dict and doubly linked list, thorough unittest edge cases eviction order concurrency, short explanation invariants. Should carefully design. Should decide semantics: capacity, get updates recency, put existing updates value recency, put new evicts LRU if over capacity. capacity positive perhaps allow 0? Edge cases. Thread-safe lock RLock/Lock. Node with key value prev next. Sentinel head/tail for MRU/LRU. Dictionary key->node. All operations under lock. O(1). Perhaps len, clear? Could include to test. Should be robust with concurrency tests deterministic. Should avoid flaky tests. Tests unittest. Complete code perhaps single file. Node __slots__. Cache class LRUCache. __init__(capacity) validate integral? Simpler if capacity < 1 raise ValueError. Type? bool? Could accept. Tests invalid 0 negative. get returns Optional? Missing sentinel? Use get(key, default=None) perhaps standard. Should distinguish missing vs stored None? Could implement get(key, default=None) returning default. put. __len__, perhaps items for testing? Tests can inspect order via public method? Could use internal _lru_keys helper only tests? Better provide keys? Not necessary. Test eviction order via get behavior. But get mutates recency, complicates. Could inspect internal list under lock in tests or provide snapshot. Thorough tests can use internal _order for verification. Should have code quality.\n\nConcurrency: lock ensures dict/list consistency. Tests:\n- invalid capacities\n- get missing default\n- put/get basic, None values\n- update existing doesn't grow and refreshes\n- capacity 1 eviction\n- LRU eviction order: put a,b,c; get a; put d"
+      },
+      "finish_reason": "length"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 71,
+    "completion_tokens": 384,
+    "total_tokens": 455,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 71,
+    "prompt_ms": 517.971,
+    "prompt_per_second": 137.073,
+    "predicted_n": 383,
+    "predicted_ms": 10026.8,
+    "predicted_per_second": 38.1976,
+    "vram_hit_pct": 65.0751,
+    "mtp_accept_pct": 62.2881
+  }
+}

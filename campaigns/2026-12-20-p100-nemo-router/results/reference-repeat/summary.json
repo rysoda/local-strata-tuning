@@ -1,0 +1,27 @@
+{
+  "coding": {
+    "cache_n": 0,
+    "prompt_n": 71,
+    "prompt_ms": 537.584,
+    "prompt_per_second": 132.072,
+    "predicted_n": 1834,
+    "predicted_ms": 38733.4,
+    "predicted_per_second": 47.3493,
+    "vram_hit_pct": 61.791,
+    "mtp_accept_pct": 64.7799
+  },
+  "screen": {
+    "decode": 48.399,
+    "long_decode": 42.8186,
+    "prefill": 328.824,
+    "long_prompt_n": 12061,
+    "expert_hit": 65.887,
+    "mtp": 66.087
+  },
+  "betterbench": {
+    "decode": 51.643,
+    "prefill": 367.038,
+    "decode_n": 5,
+    "prefill_n": 8
+  }
+}

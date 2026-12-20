@@ -1,0 +1,21 @@
+{
+  "coding": {
+    "cache_n": 0,
+    "prompt_n": 71,
+    "prompt_ms": 559.168,
+    "prompt_per_second": 126.974,
+    "predicted_n": 1834,
+    "predicted_ms": 38332.5,
+    "predicted_per_second": 47.8446,
+    "vram_hit_pct": 68.4622,
+    "mtp_accept_pct": 65.4644
+  },
+  "screen": {
+    "decode": 47.879,
+    "long_decode": 43.3197,
+    "prefill": 308.149,
+    "long_prompt_n": 12061,
+    "expert_hit": 76.128,
+    "mtp": 61.864
+  }
+}

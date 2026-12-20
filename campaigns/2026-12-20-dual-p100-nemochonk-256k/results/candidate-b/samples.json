@@ -1,0 +1,352 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797784278-1",
+      "object": "chat.completion",
+      "created": 1797784278,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: capacity must be non-negative int, bool rejected perhaps. get missing returns None; values can be None? If get returns None ambiguous but okay. put updates existing value and recency, evicts LRU when over capacity. Zero capacity no-op"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 462.999,
+        "prompt_per_second": 133.909,
+        "predicted_n": 191,
+        "predicted_ms": 4020.13,
+        "predicted_per_second": 47.5109,
+        "vram_hit_pct": 67.1543,
+        "mtp_accept_pct": 61.8644
+      }
+    },
+    "elapsed_s": 4.527795699999842,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 462.999,
+      "prompt_per_second": 133.909,
+      "predicted_n": 191,
+      "predicted_ms": 4020.13,
+      "predicted_per_second": 47.5109,
+      "cache_n": 0,
+      "vram_hit_pct": 67.1543,
+      "mtp_accept_pct": 61.8644
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797784283-2",
+      "object": "chat.completion",
+      "created": 1797784283,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should distinguish causes: write buffering, non-atomic save, crash during truncate/write, wrong path/symlink, autosave debounce, process kill, power loss, filesystem, permissions, disk full, backup restore, multiple instances, sync conflicts. Should plan reproduce, preserve evidence, logs, telemetry privacy. Instrumentation: save pipeline events with correlation IDs, note IDs hashed, timestamps monotonic, phase, bytes, temp path, fsync, rename, directory fsync,"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 353.211,
+        "prompt_per_second": 158.546,
+        "predicted_n": 191,
+        "predicted_ms": 3839.76,
+        "predicted_per_second": 49.7427,
+        "vram_hit_pct": 67.5133,
+        "mtp_accept_pct": 66.9565
+      }
+    },
+    "elapsed_s": 4.220251500000813,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 353.211,
+      "prompt_per_second": 158.546,
+      "predicted_n": 191,
+      "predicted_ms": 3839.76,
+      "predicted_per_second": 49.7427,
+      "cache_n": 0,
+      "vram_hit_pct": 67.5133,
+      "mtp_accept_pct": 66.9565
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797784287-3",
+      "object": "chat.completion",
+      "created": 1797784287,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll design a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality. I should provide code with validation and tests. Explain two tradeoffs. Should think robustly. I can define intervals [start,end), merge overlapping/adjacent? Availability from busy intervals within window: subtract busy intervals from availability window, return free intervals. Half-open semantics important: touching intervals merge, zero-length invalid perhaps allow? Explicit validation finite dates, start<end, window valid, busy sorted? Could accept unsorted and merge. Output free intervals. Tests using node:test or simple custom. Small module. Should decide timestamps numbers vs Date. Use milliseconds since epoch numbers for easy tests and validation. Types Interval = {start:number; end:number};"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 305.085,
+        "prompt_per_second": 150.778,
+        "predicted_n": 191,
+        "predicted_ms": 3955.34,
+        "predicted_per_second": 48.2892,
+        "vram_hit_pct": 65.4189,
+        "mtp_accept_pct": 65.5172
+      }
+    },
+    "elapsed_s": 4.287172000000282,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 305.085,
+      "prompt_per_second": 150.778,
+      "predicted_n": 191,
+      "predicted_ms": 3955.34,
+      "predicted_per_second": 48.2892,
+      "cache_n": 0,
+      "vram_hit_pct": 65.4189,
+      "mtp_accept_pct": 65.5172
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797784291-4",
+      "object": "chat.completion",
+      "created": 1797784291,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user request. Should review 210 modules identical implementation differing names/default minimum and comments. Propose refactor reusable Python code, edge cases tests, no elide code. Should provide complete code likely generic function, factory perhaps registry preserving APIs? Should decide best response. Should be thorough but not absurd. Should mention all modules same body, only metadata/default threshold differ. Refactor to single function filter_indexed(records, minimum) returning list tuples. Could provide compatibility wrappers? User asks reusable Python code, edge cases and tests, do not elide code. I should give full implementation and tests. Could include table of defaults? 210 entries huge. Perhaps propose generic function and optional factory to preserve module APIs. Should avoid eliding code means no \"...\". I can provide complete reusable module and tests. Could mention delete 210 modules and call generic with desired minimum. If compatibility required, factory can generate wrappers but explicit defaults?"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 36552,
+        "prompt_per_second": 329.969,
+        "predicted_n": 191,
+        "predicted_ms": 4337.62,
+        "predicted_per_second": 44.0333,
+        "vram_hit_pct": 70.0665,
+        "mtp_accept_pct": 54.0323
+      }
+    },
+    "elapsed_s": 40.93127710000044,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 36552,
+      "prompt_per_second": 329.969,
+      "predicted_n": 191,
+      "predicted_ms": 4337.62,
+      "predicted_per_second": 44.0333,
+      "cache_n": 0,
+      "vram_hit_pct": 70.0665,
+      "mtp_accept_pct": 54.0323
+    }
+  },
+  "sampled-repeat": {
+    "response": {
+      "id": "chatcmpl-nc-1797784332-5",
+      "object": "chat.completion",
+      "created": 1797784332,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI should design a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality. I should provide code, validation, tests, tradeoffs. Should be careful half-open [start,end), merging, subtract busy from availability window perhaps. I should define module functions: mergeIntervals, subtractIntervals, availability perhaps. Inputs Date? Better numeric timestamps milliseconds to avoid Date invalid issues, or ISO strings? Small module. Could use branded? Explicit validation finite numbers, start < end, safe integers? Calendar availability from half-open time intervals. I can implement `getAvailability(window: Interval, busy: Interval[]): Interval[]` returns free intervals within window after subtracting busy. Half-open semantics: touching intervals merge, zero-length free gaps omitted."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 305.541,
+        "prompt_per_second": 150.553,
+        "predicted_n": 191,
+        "predicted_ms": 3933.13,
+        "predicted_per_second": 48.5619,
+        "vram_hit_pct": 65.3962,
+        "mtp_accept_pct": 64.6552
+      }
+    },
+    "elapsed_s": 4.265148500000578,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 305.541,
+      "prompt_per_second": 150.553,
+      "predicted_n": 191,
+      "predicted_ms": 3933.13,
+      "predicted_per_second": 48.5619,
+      "cache_n": 0,
+      "vram_hit_pct": 65.3962,
+      "mtp_accept_pct": 64.6552
+    }
+  },
+  "agent-repeat": {
+    "response": {
+      "id": "chatcmpl-nc-1797784336-6",
+      "object": "chat.completion",
+      "created": 1797784336,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should avoid jumping to atomic writes as sole fix. Should reproduce, gather evidence, distinguish app-level loss vs persistence vs crash consistency vs OS power loss. Define invariants: acknowledged edits durable, no acknowledged edit lost, unacknowledged may be lost, no corruption, backups. Instrumentation with privacy, no note content, IDs hashes, event IDs, monotonic timestamps, process IDs, sequence numbers, file metadata, fsync results, crash markers, journal. Capture before/"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 343.479,
+        "prompt_per_second": 163.038,
+        "predicted_n": 191,
+        "predicted_ms": 3985.18,
+        "predicted_per_second": 47.9276,
+        "vram_hit_pct": 68.11,
+        "mtp_accept_pct": 61.3445
+      }
+    },
+    "elapsed_s": 4.370189799999935,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 343.479,
+      "prompt_per_second": 163.038,
+      "predicted_n": 191,
+      "predicted_ms": 3985.18,
+      "predicted_per_second": 47.9276,
+      "cache_n": 0,
+      "vram_hit_pct": 68.11,
+      "mtp_accept_pct": 61.3445
+    }
+  },
+  "code-repeat": {
+    "response": {
+      "id": "chatcmpl-nc-1797784341-7",
+      "object": "chat.completion",
+      "created": 1797784341,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: capacity must be non-negative int, bool rejected perhaps. get missing returns None? Values can be None, so get returns Optional[V], missing None. put returns None. On get move to front. put existing update value move front. New if capacity"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 366.851,
+        "prompt_per_second": 169.006,
+        "predicted_n": 191,
+        "predicted_ms": 4024.79,
+        "predicted_per_second": 47.4559,
+        "vram_hit_pct": 66.7522,
+        "mtp_accept_pct": 61.3445
+      }
+    },
+    "elapsed_s": 4.433170100001007,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 366.851,
+      "prompt_per_second": 169.006,
+      "predicted_n": 191,
+      "predicted_ms": 4024.79,
+      "predicted_per_second": 47.4559,
+      "cache_n": 0,
+      "vram_hit_pct": 66.7522,
+      "mtp_accept_pct": 61.3445
+    }
+  }
+}

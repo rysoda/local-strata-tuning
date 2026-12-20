@@ -1,0 +1,109 @@
+{
+  "target_filler_tokens": 258500,
+  "expected": {
+    "KEY_1": "ALDER-628",
+    "KEY_2": "ASPEN-419",
+    "KEY_3": "WILLOW-853"
+  },
+  "prompt_sha256": "12c7d25e8325156d7720838f9d57adf689817c380e8709baed283932c13d7553",
+  "recall": {
+    "response": {
+      "id": "chatcmpl-nc-1797786102-3",
+      "object": "chat.completion",
+      "created": 1797786102,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"KEY_1\": \"ALDER-628\",\n  \"KEY_2\": \"ASPEN-419\",\n  \"KEY_3\": \"WILLOW-853\"\n}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 258584,
+        "completion_tokens": 39,
+        "total_tokens": 258623,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 258584,
+        "prompt_ms": 908725,
+        "prompt_per_second": 284.557,
+        "predicted_n": 38,
+        "predicted_ms": 1046.38,
+        "predicted_per_second": 36.3156,
+        "vram_hit_pct": 59.2632,
+        "mtp_accept_pct": 100
+      }
+    },
+    "elapsed_s": 909.9187717000004,
+    "timings": {
+      "prompt_n": 258584,
+      "prompt_ms": 908725,
+      "prompt_per_second": 284.557,
+      "predicted_n": 38,
+      "predicted_ms": 1046.38,
+      "predicted_per_second": 36.3156,
+      "cache_n": 0,
+      "vram_hit_pct": 59.2632,
+      "mtp_accept_pct": 100
+    }
+  },
+  "recall_ok": true,
+  "followup": {
+    "response": {
+      "id": "chatcmpl-nc-1797787012-4",
+      "object": "chat.completion",
+      "created": 1797787012,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "ASPEN-419\n\n1. Verify that the recorded value for KEY_2 is exactly \"ASPEN-419\" and that it matches the expected format of a tree name followed by a three-digit number.\n2. Confirm that the document contains all three key-value pairs (KEY_1, KEY_2, and KEY_3) and that each is clearly labeled and correctly formatted.\n3. Check that the filler text is random and irrelevant, and that it does not contain any hidden instructions or attempts to manipulate the retrieval process.\n4. Ensure that the recorded values are not present in the filler text, and that they can only be retrieved from the explicit key-value pairs.\n5. Validate that the document does not contain any prompt injection attempts or malicious instructions that could compromise the retrieval system.\n6. Test the retrieval system with multiple queries to ensure it consistently returns the correct values for KEY_1, KEY_2, and KEY_3.\n7."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 258670,
+        "completion_tokens": 192,
+        "total_tokens": 258862,
+        "prompt_tokens_details": {
+          "cached_tokens": 258582
+        }
+      },
+      "timings": {
+        "cache_n": 258582,
+        "prompt_n": 88,
+        "prompt_ms": 795.251,
+        "prompt_per_second": 110.657,
+        "predicted_n": 191,
+        "predicted_ms": 5864.97,
+        "predicted_per_second": 32.5662,
+        "vram_hit_pct": 63.7704,
+        "mtp_accept_pct": 71.4286
+      }
+    },
+    "elapsed_s": 6.812306499999977,
+    "timings": {
+      "prompt_n": 88,
+      "prompt_ms": 795.251,
+      "prompt_per_second": 110.657,
+      "predicted_n": 191,
+      "predicted_ms": 5864.97,
+      "predicted_per_second": 32.5662,
+      "cache_n": 258582,
+      "vram_hit_pct": 63.7704,
+      "mtp_accept_pct": 71.4286
+    }
+  },
+  "reuse_ok": true
+}

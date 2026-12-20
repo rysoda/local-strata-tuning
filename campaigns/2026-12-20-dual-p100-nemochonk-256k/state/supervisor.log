@@ -1,0 +1,65 @@
+Feasibility server stopped
+reference-a screen: {} {}
+reference-a: {'decode': 39.442, 'long_decode': 31.9686, 'prefill': 304.241, 'long_prompt_n': 12061, 'expert_hit': 40.804, 'mtp': 51.596}
+Paused by state/STOP (no child active).
+split18 screen: {'split': 18} {}
+split18: {'decode': 39.117, 'long_decode': 35.6138, 'prefill': 299.378, 'long_prompt_n': 12061, 'expert_hit': 40.914, 'mtp': 51.053}
+Paused by state/STOP (no child active).
+split24 screen: {'split': 24} {}
+split24: {'decode': 39.243, 'long_decode': 36.5743, 'prefill': 306.805, 'long_prompt_n': 12061, 'expert_hit': 39.945, 'mtp': 52.688}
+split23 screen: {'split': 23} {}
+split23: {'decode': 37.786, 'long_decode': 36.0616, 'prefill': 308.054, 'long_prompt_n': 12061, 'expert_hit': 40.006, 'mtp': 48.969}
+split25 screen: {'split': 25} {}
+split25: {'decode': 38.992, 'long_decode': 34.6005, 'prefill': 305.165, 'long_prompt_n': 12061, 'expert_hit': 39.987, 'mtp': 53.226}
+mtp-off screen: {'split': 24, 'mtp': 0} {}
+mtp-off: {'decode': 40.566, 'long_decode': 40.5123, 'prefill': 307.189, 'long_prompt_n': 12061, 'expert_hit': 43.194, 'mtp': 0}
+mtp1 screen: {'split': 24, 'mtp_depth': 1} {}
+mtp1: {'decode': 42.412, 'long_decode': 40.6839, 'prefill': 306.614, 'long_prompt_n': 12061, 'expert_hit': 39.762, 'mtp': 64.103}
+mtp3 screen: {'split': 24, 'mtp_depth': 3} {}
+mtp3: {'decode': 33.925, 'long_decode': 31.7701, 'prefill': 309.073, 'long_prompt_n': 12061, 'expert_hit': 40.129, 'mtp': 40.23}
+mtp4 screen: {'split': 24, 'mtp_depth': 4} {}
+mtp4: {'decode': 28.475, 'long_decode': 25.9239, 'prefill': 309.178, 'long_prompt_n': 12061, 'expert_hit': 40.157, 'mtp': 30.46}
+mtp5 screen: {'split': 24, 'mtp_depth': 5} {}
+mtp5: {'decode': 24.638, 'long_decode': 23.7034, 'prefill': 308.76, 'long_prompt_n': 12061, 'expert_hit': 40.009, 'mtp': 24.091}
+cpu6 screen: {'split': 24, 'mtp_depth': 1, 'cpu_threads': 6} {}
+cpu6: {'decode': 40.072, 'long_decode': 40.9264, 'prefill': 278.442, 'long_prompt_n': 12061, 'expert_hit': 39.781, 'mtp': 66.087}
+cpu12 screen: {'split': 24, 'mtp_depth': 1, 'cpu_threads': 12} {}
+cpu12: {'decode': 37.102, 'long_decode': 37.5049, 'prefill': 306.905, 'long_prompt_n': 12061, 'expert_hit': 39.847, 'mtp': 61.864}
+promote2 screen: {'split': 24, 'mtp_depth': 1, 'promote': 2} {}
+promote2: {'decode': 47.359, 'long_decode': 42.9207, 'prefill': 314.395, 'long_prompt_n': 12061, 'expert_hit': 57.878, 'mtp': 66.957}
+promote4 screen: {'split': 24, 'mtp_depth': 1, 'promote': 4} {}
+promote4: {'decode': 44.936, 'long_decode': 45.198, 'prefill': 314.218, 'long_prompt_n': 12061, 'expert_hit': 58.293, 'mtp': 61.344}
+chunk512 screen: {'split': 24, 'mtp_depth': 1, 'chunk': 512} {}
+chunk512: {'decode': 42.666, 'long_decode': 42.2199, 'prefill': 309.182, 'long_prompt_n': 12061, 'expert_hit': 42.533, 'mtp': 63.248}
+chunk256 screen: {'split': 24, 'mtp_depth': 1, 'chunk': 256} {}
+chunk256: {'decode': 41.985, 'long_decode': 42.269, 'prefill': 248.849, 'long_prompt_n': 12061, 'expert_hit': 42.92, 'mtp': 60.504}
+reserve640 screen: {'split': 24, 'mtp_depth': 1, 'vram_reserve_gb': 0.625} {}
+reserve640: {'decode': 41.603, 'long_decode': 39.7287, 'prefill': 308.501, 'long_prompt_n': 12061, 'expert_hit': 37.66, 'mtp': 64.655}
+overlap-off screen: {'split': 24, 'mtp_depth': 1, 'overlap': 0} {}
+overlap-off: {'decode': 42.647, 'long_decode': 41.3479, 'prefill': 313.5, 'long_prompt_n': 12061, 'expert_hit': 39.765, 'mtp': 64.103}
+lookup4 screen: {'split': 24, 'mtp_depth': 1, 'lookup': 4} {}
+lookup4: {'decode': 43.949, 'long_decode': 39.4141, 'prefill': 309.187, 'long_prompt_n': 12061, 'expert_hit': 39.779, 'mtp': 61.053}
+cpu-f32 screen: {'split': 24, 'mtp_depth': 1} {'CPU_Q8': 0}
+cpu-f32: {'decode': 34.884, 'long_decode': 34.3733, 'prefill': 236.347, 'long_prompt_n': 12061, 'expert_hit': 40.046, 'mtp': 63.248}
+train-profile train: {'split': 24, 'mtp_depth': 1, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof'} {}
+train-profile: complete
+profile screen: {'split': 24, 'mtp_depth': 1, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof'} {}
+profile: {'decode': 48.217, 'long_decode': 45.9796, 'prefill': 330.01, 'long_prompt_n': 12061, 'expert_hit': 66.988, 'mtp': 61.864}
+combined-a confirm: {'split': 24, 'mtp_depth': 1, 'promote': 2, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof'} {}
+combined-a: {'decode': 47.04, 'long_decode': 42.7647, 'prefill': 308.994, 'long_prompt_n': 12061, 'expert_hit': 73.524, 'mtp': 62.288}
+reference-b confirm: {} {}
+reference-b: {'decode': 39.704, 'long_decode': 37.9533, 'prefill': 309.981, 'long_prompt_n': 12061, 'expert_hit': 40.807, 'mtp': 50.269}
+candidate-b confirm: {'split': 24, 'mtp_depth': 1, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof'} {}
+candidate-b: {'decode': 48.108, 'long_decode': 44.0333, 'prefill': 329.969, 'long_prompt_n': 12061, 'expert_hit': 66.953, 'mtp': 63.26}
+reference-at-65k depth: {} {}
+reference-at-65k: complete
+candidate-at-65k depth: {'split': 24, 'mtp_depth': 1, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof'} {}
+candidate-at-65k: complete
+reference-betterbench bb: {} {}
+reference-betterbench: {'decode': 49.234, 'prefill': 365.241, 'decode_n': 5, 'prefill_n': 8}
+candidate-betterbench bb: {'split': 24, 'mtp_depth': 1, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof'} {}
+candidate-betterbench: {'decode': 51.927, 'prefill': 369.635, 'decode_n': 5, 'prefill_n': 8}
+selected-256k sanity: {'split': 24, 'mtp_depth': 1, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof'} {}
+selected-256k: {'recall': True, 'reuse': True, 'prompt_n': 258584, 'timing': {'prompt_n': 258584, 'prompt_ms': 908725, 'prompt_per_second': 284.557, 'predicted_n': 38, 'predicted_ms': 1046.38, 'predicted_per_second': 36.3156, 'cache_n': 0, 'vram_hit_pct': 59.2632, 'mtp_accept_pct': 100}, 'followup': {'prompt_n': 88, 'prompt_ms': 795.251, 'prompt_per_second': 110.657, 'predicted_n': 191, 'predicted_ms': 5864.97, 'predicted_per_second': 32.5662, 'cache_n': 258582, 'vram_hit_pct': 63.7704, 'mtp_accept_pct': 71.4286}}
+parking-4gb-check park: {'split': 24, 'mtp_depth': 1, 'expert_profile': 'C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof', 'conversation_cache_mib': 4096} {}
+parking-4gb-check: complete

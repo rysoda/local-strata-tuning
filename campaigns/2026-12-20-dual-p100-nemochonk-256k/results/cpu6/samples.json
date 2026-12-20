@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797782040-1",
+      "object": "chat.completion",
+      "created": 1797782040,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: capacity must be non-negative int, bool rejected perhaps. get missing returns None; values can be None ambiguity but okay. put existing updates value and recency. get moves to front. eviction LRU. Dictionary maps key to node. Doubly"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 746.654,
+        "prompt_per_second": 83.0371,
+        "predicted_n": 191,
+        "predicted_ms": 4963.82,
+        "predicted_per_second": 38.4785,
+        "vram_hit_pct": 39.7814,
+        "mtp_accept_pct": 62.7119
+      }
+    },
+    "elapsed_s": 5.73772420000023,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 746.654,
+      "prompt_per_second": 83.0371,
+      "predicted_n": 191,
+      "predicted_ms": 4963.82,
+      "predicted_per_second": 38.4785,
+      "cache_n": 0,
+      "vram_hit_pct": 39.7814,
+      "mtp_accept_pct": 62.7119
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797782046-2",
+      "object": "chat.completion",
+      "created": 1797782046,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should distinguish causes: write buffering, non-atomic save, crash during write, wrong path/sync, autosave debounce, process lifecycle, file permissions, disk full, OS crash vs app crash, power loss, fsync directory, Windows specifics, temp file same volume, rename semantics, backup, recovery. Plan reproduce, telemetry privacy, logs, file metadata, hashes, sequence IDs, write state machine, crash markers, fsync. Atomic write algorithm: serialize snapshot"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 546.112,
+        "prompt_per_second": 102.543,
+        "predicted_n": 191,
+        "predicted_ms": 4766.44,
+        "predicted_per_second": 40.0718,
+        "vram_hit_pct": 38.9916,
+        "mtp_accept_pct": 66.087
+      }
+    },
+    "elapsed_s": 5.35563959999854,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 546.112,
+      "prompt_per_second": 102.543,
+      "predicted_n": 191,
+      "predicted_ms": 4766.44,
+      "predicted_per_second": 40.0718,
+      "cache_n": 0,
+      "vram_hit_pct": 38.9916,
+      "mtp_accept_pct": 66.087
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797782051-3",
+      "object": "chat.completion",
+      "created": 1797782051,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll design a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality. I should provide code with validation and tests. Explain two tradeoffs. Should think robustly. I can define intervals [start,end), merge overlapping/adjacent? Availability from busy intervals within window: given horizon [windowStart, windowEnd), busy intervals, return free intervals. Half-open semantics. Validate Date? Better use epoch milliseconds numbers to avoid Date invalid issues. Small module. Input validation explicit: finite numbers, start < end, busy intervals within? Could clip busy to window or reject out-of-window? Decide. Function availability(window: Interval, busy: Interval[]): Interval[]. Validate window and each busy. Clip busy intervals to window, ignore"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 464.671,
+        "prompt_per_second": 98.9948,
+        "predicted_n": 191,
+        "predicted_ms": 4762.85,
+        "predicted_per_second": 40.1021,
+        "vram_hit_pct": 40.7689,
+        "mtp_accept_pct": 66.087
+      }
+    },
+    "elapsed_s": 5.2542324000005465,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 464.671,
+      "prompt_per_second": 98.9948,
+      "predicted_n": 191,
+      "predicted_ms": 4762.85,
+      "predicted_per_second": 40.1021,
+      "cache_n": 0,
+      "vram_hit_pct": 40.7689,
+      "mtp_accept_pct": 66.087
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797782056-4",
+      "object": "chat.completion",
+      "created": 1797782056,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user asking review 210 modules identical implementation, propose refactor avoid repeated implementation, reusable Python code, edge cases tests, no elide code. I'll provide complete code, likely generic function and wrappers? Should consider comments metadata: each module has entry type and container, function name, default minimum. I should preserve public API and defaults, comments. Could generate factory or explicit wrappers. \"Do not elide code\" means full reusable code and tests, no ... placeholders. Should decide best response. I can explain all 210 functions same body, only names/defaults/docstrings differ. Refactor to one generic implementation, preserve APIs via wrappers or factory. I should provide reusable Python code, edge cases and tests. Could provide module with generic `read_entries(records, minimum)` and factory `make_reader(minimum, entry_kind, container)`; then explicit assignments for all 210? That is long but do"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 43316.1,
+        "prompt_per_second": 278.442,
+        "predicted_n": 191,
+        "predicted_ms": 4666.91,
+        "predicted_per_second": 40.9264,
+        "vram_hit_pct": 39.5164,
+        "mtp_accept_pct": 66.9565
+      }
+    },
+    "elapsed_s": 48.01192069999888,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 43316.1,
+      "prompt_per_second": 278.442,
+      "predicted_n": 191,
+      "predicted_ms": 4666.91,
+      "predicted_per_second": 40.9264,
+      "cache_n": 0,
+      "vram_hit_pct": 39.5164,
+      "mtp_accept_pct": 66.9565
+    }
+  }
+}

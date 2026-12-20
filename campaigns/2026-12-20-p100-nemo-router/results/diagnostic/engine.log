@@ -1,0 +1,328 @@
+[nc] Tekken v15 tokenizer loaded (262144 vocab) in 0.37s
+[nc] Loading Mistral 5 NemoChonk [native GGUF] (40 blocks: 32 GDP, 8 DSA, 28 MoE, 4 Dense, H=3072) on 2 GPU(s)...
+[nc] Loaded in 94.74s | CPU=10 thr (mxfp4=avx2-fma, sk=avx2) | FP8=0 KQ_lin=11 KQ_exp=0 SK=0 | P2P=1 | overlap=1 | promote=0 | MTP=1 | eprof=1 | chunk=2048
+[nc]   GPU 0 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 0..23): dense=5.58 GiB, kv+scratch=0.57 GiB, experts=9.05 GiB (171/512 slots/MoE = 33.4%)
+[nc]   GPU 1 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 24..39): dense=4.98 GiB, kv+scratch=0.57 GiB, experts=9.64 GiB (258/512 slots/MoE = 50.4%)
+[nc]   Total VRAM experts: 6003/14848 (40.4%, peer=0) | Host RAM experts: 27.53 GiB
+[nc-http] OpenAI-compatible HTTP+SSE server listening on http://127.0.0.1:18122/v1
+[nc-http] model=nemochonk-nano-95b-ud-q8-k-xl gpus=2 peer=-1 mtp=1 (depth=1) max_ctx=262144 vram_experts=6003/14848
+[nc-http] Strata Web UI: add OpenAI-compatible connection with base URL http://127.0.0.1:18122/v1
+clip_model_loader: model name:   NemoChonk-Nano-95B-A7B-Preview
+clip_model_loader: description:  
+clip_model_loader: GGUF version: 3
+clip_model_loader: alignment:    32
+clip_model_loader: n_tensors:    277
+clip_model_loader: n_kv:         35
+
+clip_model_loader: has vision encoder
+clip_model_loader: tensor[0]: n_dims = 2, name = mm.patch_merger.weight, tensor_size=33554432, offset=0, shape:[8192, 2048, 1, 1], type = f16
+clip_model_loader: tensor[1]: n_dims = 1, name = mm.input_norm.weight, tensor_size=8192, offset=33554432, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[2]: n_dims = 1, name = v.token_embd.img_break, tensor_size=12288, offset=33562624, shape:[3072, 1, 1, 1], type = f32
+clip_model_loader: tensor[3]: n_dims = 1, name = v.pre_ln.weight, tensor_size=8192, offset=33574912, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[4]: n_dims = 4, name = v.patch_embd.weight, tensor_size=2408448, offset=33583104, shape:[14, 14, 3, 2048], type = f16
+clip_model_loader: tensor[5]: n_dims = 2, name = v.blk.0.attn_k.weight, tensor_size=8388608, offset=35991552, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[6]: n_dims = 2, name = v.blk.0.attn_out.weight, tensor_size=8388608, offset=44380160, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[7]: n_dims = 2, name = v.blk.0.attn_q.weight, tensor_size=8388608, offset=52768768, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[8]: n_dims = 2, name = v.blk.0.attn_v.weight, tensor_size=8388608, offset=61157376, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[9]: n_dims = 1, name = v.blk.0.ln1.weight, tensor_size=8192, offset=69545984, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[10]: n_dims = 2, name = v.blk.0.ffn_gate.weight, tensor_size=25165824, offset=69554176, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[11]: n_dims = 2, name = v.blk.0.ffn_down.weight, tensor_size=25165824, offset=94720000, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[12]: n_dims = 2, name = v.blk.0.ffn_up.weight, tensor_size=25165824, offset=119885824, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[13]: n_dims = 1, name = v.blk.0.ln2.weight, tensor_size=8192, offset=145051648, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[14]: n_dims = 2, name = v.blk.1.attn_k.weight, tensor_size=8388608, offset=145059840, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[15]: n_dims = 2, name = v.blk.1.attn_out.weight, tensor_size=8388608, offset=153448448, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[16]: n_dims = 2, name = v.blk.1.attn_q.weight, tensor_size=8388608, offset=161837056, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[17]: n_dims = 2, name = v.blk.1.attn_v.weight, tensor_size=8388608, offset=170225664, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[18]: n_dims = 1, name = v.blk.1.ln1.weight, tensor_size=8192, offset=178614272, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[19]: n_dims = 2, name = v.blk.1.ffn_gate.weight, tensor_size=25165824, offset=178622464, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[20]: n_dims = 2, name = v.blk.1.ffn_down.weight, tensor_size=25165824, offset=203788288, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[21]: n_dims = 2, name = v.blk.1.ffn_up.weight, tensor_size=25165824, offset=228954112, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[22]: n_dims = 1, name = v.blk.1.ln2.weight, tensor_size=8192, offset=254119936, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[23]: n_dims = 2, name = v.blk.10.attn_k.weight, tensor_size=8388608, offset=254128128, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[24]: n_dims = 2, name = v.blk.10.attn_out.weight, tensor_size=8388608, offset=262516736, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[25]: n_dims = 2, name = v.blk.10.attn_q.weight, tensor_size=8388608, offset=270905344, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[26]: n_dims = 2, name = v.blk.10.attn_v.weight, tensor_size=8388608, offset=279293952, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[27]: n_dims = 1, name = v.blk.10.ln1.weight, tensor_size=8192, offset=287682560, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[28]: n_dims = 2, name = v.blk.10.ffn_gate.weight, tensor_size=25165824, offset=287690752, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[29]: n_dims = 2, name = v.blk.10.ffn_down.weight, tensor_size=25165824, offset=312856576, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[30]: n_dims = 2, name = v.blk.10.ffn_up.weight, tensor_size=25165824, offset=338022400, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[31]: n_dims = 1, name = v.blk.10.ln2.weight, tensor_size=8192, offset=363188224, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[32]: n_dims = 2, name = v.blk.11.attn_k.weight, tensor_size=8388608, offset=363196416, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[33]: n_dims = 2, name = v.blk.11.attn_out.weight, tensor_size=8388608, offset=371585024, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[34]: n_dims = 2, name = v.blk.11.attn_q.weight, tensor_size=8388608, offset=379973632, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[35]: n_dims = 2, name = v.blk.11.attn_v.weight, tensor_size=8388608, offset=388362240, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[36]: n_dims = 1, name = v.blk.11.ln1.weight, tensor_size=8192, offset=396750848, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[37]: n_dims = 2, name = v.blk.11.ffn_gate.weight, tensor_size=25165824, offset=396759040, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[38]: n_dims = 2, name = v.blk.11.ffn_down.weight, tensor_size=25165824, offset=421924864, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[39]: n_dims = 2, name = v.blk.11.ffn_up.weight, tensor_size=25165824, offset=447090688, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[40]: n_dims = 1, name = v.blk.11.ln2.weight, tensor_size=8192, offset=472256512, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[41]: n_dims = 2, name = v.blk.12.attn_k.weight, tensor_size=8388608, offset=472264704, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[42]: n_dims = 2, name = v.blk.12.attn_out.weight, tensor_size=8388608, offset=480653312, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[43]: n_dims = 2, name = v.blk.12.attn_q.weight, tensor_size=8388608, offset=489041920, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[44]: n_dims = 2, name = v.blk.12.attn_v.weight, tensor_size=8388608, offset=497430528, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[45]: n_dims = 1, name = v.blk.12.ln1.weight, tensor_size=8192, offset=505819136, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[46]: n_dims = 2, name = v.blk.12.ffn_gate.weight, tensor_size=25165824, offset=505827328, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[47]: n_dims = 2, name = v.blk.12.ffn_down.weight, tensor_size=25165824, offset=530993152, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[48]: n_dims = 2, name = v.blk.12.ffn_up.weight, tensor_size=25165824, offset=556158976, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[49]: n_dims = 1, name = v.blk.12.ln2.weight, tensor_size=8192, offset=581324800, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[50]: n_dims = 2, name = v.blk.13.attn_k.weight, tensor_size=8388608, offset=581332992, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[51]: n_dims = 2, name = v.blk.13.attn_out.weight, tensor_size=8388608, offset=589721600, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[52]: n_dims = 2, name = v.blk.13.attn_q.weight, tensor_size=8388608, offset=598110208, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[53]: n_dims = 2, name = v.blk.13.attn_v.weight, tensor_size=8388608, offset=606498816, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[54]: n_dims = 1, name = v.blk.13.ln1.weight, tensor_size=8192, offset=614887424, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[55]: n_dims = 2, name = v.blk.13.ffn_gate.weight, tensor_size=25165824, offset=614895616, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[56]: n_dims = 2, name = v.blk.13.ffn_down.weight, tensor_size=25165824, offset=640061440, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[57]: n_dims = 2, name = v.blk.13.ffn_up.weight, tensor_size=25165824, offset=665227264, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[58]: n_dims = 1, name = v.blk.13.ln2.weight, tensor_size=8192, offset=690393088, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[59]: n_dims = 2, name = v.blk.14.attn_k.weight, tensor_size=8388608, offset=690401280, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[60]: n_dims = 2, name = v.blk.14.attn_out.weight, tensor_size=8388608, offset=698789888, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[61]: n_dims = 2, name = v.blk.14.attn_q.weight, tensor_size=8388608, offset=707178496, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[62]: n_dims = 2, name = v.blk.14.attn_v.weight, tensor_size=8388608, offset=715567104, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[63]: n_dims = 1, name = v.blk.14.ln1.weight, tensor_size=8192, offset=723955712, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[64]: n_dims = 2, name = v.blk.14.ffn_gate.weight, tensor_size=25165824, offset=723963904, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[65]: n_dims = 2, name = v.blk.14.ffn_down.weight, tensor_size=25165824, offset=749129728, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[66]: n_dims = 2, name = v.blk.14.ffn_up.weight, tensor_size=25165824, offset=774295552, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[67]: n_dims = 1, name = v.blk.14.ln2.weight, tensor_size=8192, offset=799461376, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[68]: n_dims = 2, name = v.blk.15.attn_k.weight, tensor_size=8388608, offset=799469568, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[69]: n_dims = 2, name = v.blk.15.attn_out.weight, tensor_size=8388608, offset=807858176, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[70]: n_dims = 2, name = v.blk.15.attn_q.weight, tensor_size=8388608, offset=816246784, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[71]: n_dims = 2, name = v.blk.15.attn_v.weight, tensor_size=8388608, offset=824635392, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[72]: n_dims = 1, name = v.blk.15.ln1.weight, tensor_size=8192, offset=833024000, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[73]: n_dims = 2, name = v.blk.15.ffn_gate.weight, tensor_size=25165824, offset=833032192, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[74]: n_dims = 2, name = v.blk.15.ffn_down.weight, tensor_size=25165824, offset=858198016, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[75]: n_dims = 2, name = v.blk.15.ffn_up.weight, tensor_size=25165824, offset=883363840, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[76]: n_dims = 1, name = v.blk.15.ln2.weight, tensor_size=8192, offset=908529664, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[77]: n_dims = 2, name = v.blk.16.attn_k.weight, tensor_size=8388608, offset=908537856, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[78]: n_dims = 2, name = v.blk.16.attn_out.weight, tensor_size=8388608, offset=916926464, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[79]: n_dims = 2, name = v.blk.16.attn_q.weight, tensor_size=8388608, offset=925315072, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[80]: n_dims = 2, name = v.blk.16.attn_v.weight, tensor_size=8388608, offset=933703680, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[81]: n_dims = 1, name = v.blk.16.ln1.weight, tensor_size=8192, offset=942092288, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[82]: n_dims = 2, name = v.blk.16.ffn_gate.weight, tensor_size=25165824, offset=942100480, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[83]: n_dims = 2, name = v.blk.16.ffn_down.weight, tensor_size=25165824, offset=967266304, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[84]: n_dims = 2, name = v.blk.16.ffn_up.weight, tensor_size=25165824, offset=992432128, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[85]: n_dims = 1, name = v.blk.16.ln2.weight, tensor_size=8192, offset=1017597952, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[86]: n_dims = 2, name = v.blk.17.attn_k.weight, tensor_size=8388608, offset=1017606144, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[87]: n_dims = 2, name = v.blk.17.attn_out.weight, tensor_size=8388608, offset=1025994752, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[88]: n_dims = 2, name = v.blk.17.attn_q.weight, tensor_size=8388608, offset=1034383360, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[89]: n_dims = 2, name = v.blk.17.attn_v.weight, tensor_size=8388608, offset=1042771968, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[90]: n_dims = 1, name = v.blk.17.ln1.weight, tensor_size=8192, offset=1051160576, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[91]: n_dims = 2, name = v.blk.17.ffn_gate.weight, tensor_size=25165824, offset=1051168768, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[92]: n_dims = 2, name = v.blk.17.ffn_down.weight, tensor_size=25165824, offset=1076334592, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[93]: n_dims = 2, name = v.blk.17.ffn_up.weight, tensor_size=25165824, offset=1101500416, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[94]: n_dims = 1, name = v.blk.17.ln2.weight, tensor_size=8192, offset=1126666240, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[95]: n_dims = 2, name = v.blk.18.attn_k.weight, tensor_size=8388608, offset=1126674432, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[96]: n_dims = 2, name = v.blk.18.attn_out.weight, tensor_size=8388608, offset=1135063040, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[97]: n_dims = 2, name = v.blk.18.attn_q.weight, tensor_size=8388608, offset=1143451648, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[98]: n_dims = 2, name = v.blk.18.attn_v.weight, tensor_size=8388608, offset=1151840256, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[99]: n_dims = 1, name = v.blk.18.ln1.weight, tensor_size=8192, offset=1160228864, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[100]: n_dims = 2, name = v.blk.18.ffn_gate.weight, tensor_size=25165824, offset=1160237056, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[101]: n_dims = 2, name = v.blk.18.ffn_down.weight, tensor_size=25165824, offset=1185402880, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[102]: n_dims = 2, name = v.blk.18.ffn_up.weight, tensor_size=25165824, offset=1210568704, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[103]: n_dims = 1, name = v.blk.18.ln2.weight, tensor_size=8192, offset=1235734528, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[104]: n_dims = 2, name = v.blk.19.attn_k.weight, tensor_size=8388608, offset=1235742720, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[105]: n_dims = 2, name = v.blk.19.attn_out.weight, tensor_size=8388608, offset=1244131328, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[106]: n_dims = 2, name = v.blk.19.attn_q.weight, tensor_size=8388608, offset=1252519936, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[107]: n_dims = 2, name = v.blk.19.attn_v.weight, tensor_size=8388608, offset=1260908544, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[108]: n_dims = 1, name = v.blk.19.ln1.weight, tensor_size=8192, offset=1269297152, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[109]: n_dims = 2, name = v.blk.19.ffn_gate.weight, tensor_size=25165824, offset=1269305344, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[110]: n_dims = 2, name = v.blk.19.ffn_down.weight, tensor_size=25165824, offset=1294471168, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[111]: n_dims = 2, name = v.blk.19.ffn_up.weight, tensor_size=25165824, offset=1319636992, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[112]: n_dims = 1, name = v.blk.19.ln2.weight, tensor_size=8192, offset=1344802816, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[113]: n_dims = 2, name = v.blk.2.attn_k.weight, tensor_size=8388608, offset=1344811008, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[114]: n_dims = 2, name = v.blk.2.attn_out.weight, tensor_size=8388608, offset=1353199616, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[115]: n_dims = 2, name = v.blk.2.attn_q.weight, tensor_size=8388608, offset=1361588224, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[116]: n_dims = 2, name = v.blk.2.attn_v.weight, tensor_size=8388608, offset=1369976832, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[117]: n_dims = 1, name = v.blk.2.ln1.weight, tensor_size=8192, offset=1378365440, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[118]: n_dims = 2, name = v.blk.2.ffn_gate.weight, tensor_size=25165824, offset=1378373632, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[119]: n_dims = 2, name = v.blk.2.ffn_down.weight, tensor_size=25165824, offset=1403539456, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[120]: n_dims = 2, name = v.blk.2.ffn_up.weight, tensor_size=25165824, offset=1428705280, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[121]: n_dims = 1, name = v.blk.2.ln2.weight, tensor_size=8192, offset=1453871104, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[122]: n_dims = 2, name = v.blk.20.attn_k.weight, tensor_size=8388608, offset=1453879296, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[123]: n_dims = 2, name = v.blk.20.attn_out.weight, tensor_size=8388608, offset=1462267904, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[124]: n_dims = 2, name = v.blk.20.attn_q.weight, tensor_size=8388608, offset=1470656512, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[125]: n_dims = 2, name = v.blk.20.attn_v.weight, tensor_size=8388608, offset=1479045120, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[126]: n_dims = 1, name = v.blk.20.ln1.weight, tensor_size=8192, offset=1487433728, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[127]: n_dims = 2, name = v.blk.20.ffn_gate.weight, tensor_size=25165824, offset=1487441920, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[128]: n_dims = 2, name = v.blk.20.ffn_down.weight, tensor_size=25165824, offset=1512607744, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[129]: n_dims = 2, name = v.blk.20.ffn_up.weight, tensor_size=25165824, offset=1537773568, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[130]: n_dims = 1, name = v.blk.20.ln2.weight, tensor_size=8192, offset=1562939392, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[131]: n_dims = 2, name = v.blk.21.attn_k.weight, tensor_size=8388608, offset=1562947584, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[132]: n_dims = 2, name = v.blk.21.attn_out.weight, tensor_size=8388608, offset=1571336192, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[133]: n_dims = 2, name = v.blk.21.attn_q.weight, tensor_size=8388608, offset=1579724800, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[134]: n_dims = 2, name = v.blk.21.attn_v.weight, tensor_size=8388608, offset=1588113408, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[135]: n_dims = 1, name = v.blk.21.ln1.weight, tensor_size=8192, offset=1596502016, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[136]: n_dims = 2, name = v.blk.21.ffn_gate.weight, tensor_size=25165824, offset=1596510208, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[137]: n_dims = 2, name = v.blk.21.ffn_down.weight, tensor_size=25165824, offset=1621676032, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[138]: n_dims = 2, name = v.blk.21.ffn_up.weight, tensor_size=25165824, offset=1646841856, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[139]: n_dims = 1, name = v.blk.21.ln2.weight, tensor_size=8192, offset=1672007680, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[140]: n_dims = 2, name = v.blk.22.attn_k.weight, tensor_size=8388608, offset=1672015872, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[141]: n_dims = 2, name = v.blk.22.attn_out.weight, tensor_size=8388608, offset=1680404480, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[142]: n_dims = 2, name = v.blk.22.attn_q.weight, tensor_size=8388608, offset=1688793088, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[143]: n_dims = 2, name = v.blk.22.attn_v.weight, tensor_size=8388608, offset=1697181696, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[144]: n_dims = 1, name = v.blk.22.ln1.weight, tensor_size=8192, offset=1705570304, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[145]: n_dims = 2, name = v.blk.22.ffn_gate.weight, tensor_size=25165824, offset=1705578496, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[146]: n_dims = 2, name = v.blk.22.ffn_down.weight, tensor_size=25165824, offset=1730744320, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[147]: n_dims = 2, name = v.blk.22.ffn_up.weight, tensor_size=25165824, offset=1755910144, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[148]: n_dims = 1, name = v.blk.22.ln2.weight, tensor_size=8192, offset=1781075968, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[149]: n_dims = 2, name = v.blk.23.attn_k.weight, tensor_size=8388608, offset=1781084160, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[150]: n_dims = 2, name = v.blk.23.attn_out.weight, tensor_size=8388608, offset=1789472768, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[151]: n_dims = 2, name = v.blk.23.attn_q.weight, tensor_size=8388608, offset=1797861376, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[152]: n_dims = 2, name = v.blk.23.attn_v.weight, tensor_size=8388608, offset=1806249984, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[153]: n_dims = 1, name = v.blk.23.ln1.weight, tensor_size=8192, offset=1814638592, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[154]: n_dims = 2, name = v.blk.23.ffn_gate.weight, tensor_size=25165824, offset=1814646784, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[155]: n_dims = 2, name = v.blk.23.ffn_down.weight, tensor_size=25165824, offset=1839812608, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[156]: n_dims = 2, name = v.blk.23.ffn_up.weight, tensor_size=25165824, offset=1864978432, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[157]: n_dims = 1, name = v.blk.23.ln2.weight, tensor_size=8192, offset=1890144256, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[158]: n_dims = 2, name = v.blk.24.attn_k.weight, tensor_size=8388608, offset=1890152448, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[159]: n_dims = 2, name = v.blk.24.attn_out.weight, tensor_size=8388608, offset=1898541056, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[160]: n_dims = 2, name = v.blk.24.attn_q.weight, tensor_size=8388608, offset=1906929664, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[161]: n_dims = 2, name = v.blk.24.attn_v.weight, tensor_size=8388608, offset=1915318272, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[162]: n_dims = 1, name = v.blk.24.ln1.weight, tensor_size=8192, offset=1923706880, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[163]: n_dims = 2, name = v.blk.24.ffn_gate.weight, tensor_size=25165824, offset=1923715072, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[164]: n_dims = 2, name = v.blk.24.ffn_down.weight, tensor_size=25165824, offset=1948880896, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[165]: n_dims = 2, name = v.blk.24.ffn_up.weight, tensor_size=25165824, offset=1974046720, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[166]: n_dims = 1, name = v.blk.24.ln2.weight, tensor_size=8192, offset=1999212544, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[167]: n_dims = 2, name = v.blk.25.attn_k.weight, tensor_size=8388608, offset=1999220736, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[168]: n_dims = 2, name = v.blk.25.attn_out.weight, tensor_size=8388608, offset=2007609344, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[169]: n_dims = 2, name = v.blk.25.attn_q.weight, tensor_size=8388608, offset=2015997952, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[170]: n_dims = 2, name = v.blk.25.attn_v.weight, tensor_size=8388608, offset=2024386560, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[171]: n_dims = 1, name = v.blk.25.ln1.weight, tensor_size=8192, offset=2032775168, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[172]: n_dims = 2, name = v.blk.25.ffn_gate.weight, tensor_size=25165824, offset=2032783360, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[173]: n_dims = 2, name = v.blk.25.ffn_down.weight, tensor_size=25165824, offset=2057949184, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[174]: n_dims = 2, name = v.blk.25.ffn_up.weight, tensor_size=25165824, offset=2083115008, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[175]: n_dims = 1, name = v.blk.25.ln2.weight, tensor_size=8192, offset=2108280832, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[176]: n_dims = 2, name = v.blk.26.attn_k.weight, tensor_size=8388608, offset=2108289024, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[177]: n_dims = 2, name = v.blk.26.attn_out.weight, tensor_size=8388608, offset=2116677632, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[178]: n_dims = 2, name = v.blk.26.attn_q.weight, tensor_size=8388608, offset=2125066240, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[179]: n_dims = 2, name = v.blk.26.attn_v.weight, tensor_size=8388608, offset=2133454848, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[180]: n_dims = 1, name = v.blk.26.ln1.weight, tensor_size=8192, offset=2141843456, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[181]: n_dims = 2, name = v.blk.26.ffn_gate.weight, tensor_size=25165824, offset=2141851648, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[182]: n_dims = 2, name = v.blk.26.ffn_down.weight, tensor_size=25165824, offset=2167017472, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[183]: n_dims = 2, name = v.blk.26.ffn_up.weight, tensor_size=25165824, offset=2192183296, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[184]: n_dims = 1, name = v.blk.26.ln2.weight, tensor_size=8192, offset=2217349120, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[185]: n_dims = 2, name = v.blk.27.attn_k.weight, tensor_size=8388608, offset=2217357312, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[186]: n_dims = 2, name = v.blk.27.attn_out.weight, tensor_size=8388608, offset=2225745920, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[187]: n_dims = 2, name = v.blk.27.attn_q.weight, tensor_size=8388608, offset=2234134528, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[188]: n_dims = 2, name = v.blk.27.attn_v.weight, tensor_size=8388608, offset=2242523136, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[189]: n_dims = 1, name = v.blk.27.ln1.weight, tensor_size=8192, offset=2250911744, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[190]: n_dims = 2, name = v.blk.27.ffn_gate.weight, tensor_size=25165824, offset=2250919936, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[191]: n_dims = 2, name = v.blk.27.ffn_down.weight, tensor_size=25165824, offset=2276085760, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[192]: n_dims = 2, name = v.blk.27.ffn_up.weight, tensor_size=25165824, offset=2301251584, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[193]: n_dims = 1, name = v.blk.27.ln2.weight, tensor_size=8192, offset=2326417408, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[194]: n_dims = 2, name = v.blk.28.attn_k.weight, tensor_size=8388608, offset=2326425600, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[195]: n_dims = 2, name = v.blk.28.attn_out.weight, tensor_size=8388608, offset=2334814208, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[196]: n_dims = 2, name = v.blk.28.attn_q.weight, tensor_size=8388608, offset=2343202816, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[197]: n_dims = 2, name = v.blk.28.attn_v.weight, tensor_size=8388608, offset=2351591424, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[198]: n_dims = 1, name = v.blk.28.ln1.weight, tensor_size=8192, offset=2359980032, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[199]: n_dims = 2, name = v.blk.28.ffn_gate.weight, tensor_size=25165824, offset=2359988224, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[200]: n_dims = 2, name = v.blk.28.ffn_down.weight, tensor_size=25165824, offset=2385154048, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[201]: n_dims = 2, name = v.blk.28.ffn_up.weight, tensor_size=25165824, offset=2410319872, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[202]: n_dims = 1, name = v.blk.28.ln2.weight, tensor_size=8192, offset=2435485696, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[203]: n_dims = 2, name = v.blk.29.attn_k.weight, tensor_size=8388608, offset=2435493888, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[204]: n_dims = 2, name = v.blk.29.attn_out.weight, tensor_size=8388608, offset=2443882496, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[205]: n_dims = 2, name = v.blk.29.attn_q.weight, tensor_size=8388608, offset=2452271104, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[206]: n_dims = 2, name = v.blk.29.attn_v.weight, tensor_size=8388608, offset=2460659712, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[207]: n_dims = 1, name = v.blk.29.ln1.weight, tensor_size=8192, offset=2469048320, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[208]: n_dims = 2, name = v.blk.29.ffn_gate.weight, tensor_size=25165824, offset=2469056512, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[209]: n_dims = 2, name = v.blk.29.ffn_down.weight, tensor_size=25165824, offset=2494222336, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[210]: n_dims = 2, name = v.blk.29.ffn_up.weight, tensor_size=25165824, offset=2519388160, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[211]: n_dims = 1, name = v.blk.29.ln2.weight, tensor_size=8192, offset=2544553984, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[212]: n_dims = 2, name = v.blk.3.attn_k.weight, tensor_size=8388608, offset=2544562176, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[213]: n_dims = 2, name = v.blk.3.attn_out.weight, tensor_size=8388608, offset=2552950784, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[214]: n_dims = 2, name = v.blk.3.attn_q.weight, tensor_size=8388608, offset=2561339392, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[215]: n_dims = 2, name = v.blk.3.attn_v.weight, tensor_size=8388608, offset=2569728000, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[216]: n_dims = 1, name = v.blk.3.ln1.weight, tensor_size=8192, offset=2578116608, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[217]: n_dims = 2, name = v.blk.3.ffn_gate.weight, tensor_size=25165824, offset=2578124800, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[218]: n_dims = 2, name = v.blk.3.ffn_down.weight, tensor_size=25165824, offset=2603290624, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[219]: n_dims = 2, name = v.blk.3.ffn_up.weight, tensor_size=25165824, offset=2628456448, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[220]: n_dims = 1, name = v.blk.3.ln2.weight, tensor_size=8192, offset=2653622272, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[221]: n_dims = 2, name = v.blk.4.attn_k.weight, tensor_size=8388608, offset=2653630464, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[222]: n_dims = 2, name = v.blk.4.attn_out.weight, tensor_size=8388608, offset=2662019072, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[223]: n_dims = 2, name = v.blk.4.attn_q.weight, tensor_size=8388608, offset=2670407680, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[224]: n_dims = 2, name = v.blk.4.attn_v.weight, tensor_size=8388608, offset=2678796288, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[225]: n_dims = 1, name = v.blk.4.ln1.weight, tensor_size=8192, offset=2687184896, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[226]: n_dims = 2, name = v.blk.4.ffn_gate.weight, tensor_size=25165824, offset=2687193088, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[227]: n_dims = 2, name = v.blk.4.ffn_down.weight, tensor_size=25165824, offset=2712358912, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[228]: n_dims = 2, name = v.blk.4.ffn_up.weight, tensor_size=25165824, offset=2737524736, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[229]: n_dims = 1, name = v.blk.4.ln2.weight, tensor_size=8192, offset=2762690560, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[230]: n_dims = 2, name = v.blk.5.attn_k.weight, tensor_size=8388608, offset=2762698752, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[231]: n_dims = 2, name = v.blk.5.attn_out.weight, tensor_size=8388608, offset=2771087360, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[232]: n_dims = 2, name = v.blk.5.attn_q.weight, tensor_size=8388608, offset=2779475968, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[233]: n_dims = 2, name = v.blk.5.attn_v.weight, tensor_size=8388608, offset=2787864576, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[234]: n_dims = 1, name = v.blk.5.ln1.weight, tensor_size=8192, offset=2796253184, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[235]: n_dims = 2, name = v.blk.5.ffn_gate.weight, tensor_size=25165824, offset=2796261376, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[236]: n_dims = 2, name = v.blk.5.ffn_down.weight, tensor_size=25165824, offset=2821427200, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[237]: n_dims = 2, name = v.blk.5.ffn_up.weight, tensor_size=25165824, offset=2846593024, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[238]: n_dims = 1, name = v.blk.5.ln2.weight, tensor_size=8192, offset=2871758848, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[239]: n_dims = 2, name = v.blk.6.attn_k.weight, tensor_size=8388608, offset=2871767040, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[240]: n_dims = 2, name = v.blk.6.attn_out.weight, tensor_size=8388608, offset=2880155648, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[241]: n_dims = 2, name = v.blk.6.attn_q.weight, tensor_size=8388608, offset=2888544256, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[242]: n_dims = 2, name = v.blk.6.attn_v.weight, tensor_size=8388608, offset=2896932864, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[243]: n_dims = 1, name = v.blk.6.ln1.weight, tensor_size=8192, offset=2905321472, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[244]: n_dims = 2, name = v.blk.6.ffn_gate.weight, tensor_size=25165824, offset=2905329664, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[245]: n_dims = 2, name = v.blk.6.ffn_down.weight, tensor_size=25165824, offset=2930495488, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[246]: n_dims = 2, name = v.blk.6.ffn_up.weight, tensor_size=25165824, offset=2955661312, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[247]: n_dims = 1, name = v.blk.6.ln2.weight, tensor_size=8192, offset=2980827136, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[248]: n_dims = 2, name = v.blk.7.attn_k.weight, tensor_size=8388608, offset=2980835328, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[249]: n_dims = 2, name = v.blk.7.attn_out.weight, tensor_size=8388608, offset=2989223936, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[250]: n_dims = 2, name = v.blk.7.attn_q.weight, tensor_size=8388608, offset=2997612544, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[251]: n_dims = 2, name = v.blk.7.attn_v.weight, tensor_size=8388608, offset=3006001152, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[252]: n_dims = 1, name = v.blk.7.ln1.weight, tensor_size=8192, offset=3014389760, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[253]: n_dims = 2, name = v.blk.7.ffn_gate.weight, tensor_size=25165824, offset=3014397952, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[254]: n_dims = 2, name = v.blk.7.ffn_down.weight, tensor_size=25165824, offset=3039563776, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[255]: n_dims = 2, name = v.blk.7.ffn_up.weight, tensor_size=25165824, offset=3064729600, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[256]: n_dims = 1, name = v.blk.7.ln2.weight, tensor_size=8192, offset=3089895424, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[257]: n_dims = 2, name = v.blk.8.attn_k.weight, tensor_size=8388608, offset=3089903616, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[258]: n_dims = 2, name = v.blk.8.attn_out.weight, tensor_size=8388608, offset=3098292224, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[259]: n_dims = 2, name = v.blk.8.attn_q.weight, tensor_size=8388608, offset=3106680832, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[260]: n_dims = 2, name = v.blk.8.attn_v.weight, tensor_size=8388608, offset=3115069440, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[261]: n_dims = 1, name = v.blk.8.ln1.weight, tensor_size=8192, offset=3123458048, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[262]: n_dims = 2, name = v.blk.8.ffn_gate.weight, tensor_size=25165824, offset=3123466240, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[263]: n_dims = 2, name = v.blk.8.ffn_down.weight, tensor_size=25165824, offset=3148632064, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[264]: n_dims = 2, name = v.blk.8.ffn_up.weight, tensor_size=25165824, offset=3173797888, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[265]: n_dims = 1, name = v.blk.8.ln2.weight, tensor_size=8192, offset=3198963712, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[266]: n_dims = 2, name = v.blk.9.attn_k.weight, tensor_size=8388608, offset=3198971904, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[267]: n_dims = 2, name = v.blk.9.attn_out.weight, tensor_size=8388608, offset=3207360512, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[268]: n_dims = 2, name = v.blk.9.attn_q.weight, tensor_size=8388608, offset=3215749120, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[269]: n_dims = 2, name = v.blk.9.attn_v.weight, tensor_size=8388608, offset=3224137728, shape:[2048, 2048, 1, 1], type = f16
+clip_model_loader: tensor[270]: n_dims = 1, name = v.blk.9.ln1.weight, tensor_size=8192, offset=3232526336, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[271]: n_dims = 2, name = v.blk.9.ffn_gate.weight, tensor_size=25165824, offset=3232534528, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[272]: n_dims = 2, name = v.blk.9.ffn_down.weight, tensor_size=25165824, offset=3257700352, shape:[6144, 2048, 1, 1], type = f16
+clip_model_loader: tensor[273]: n_dims = 2, name = v.blk.9.ffn_up.weight, tensor_size=25165824, offset=3282866176, shape:[2048, 6144, 1, 1], type = f16
+clip_model_loader: tensor[274]: n_dims = 1, name = v.blk.9.ln2.weight, tensor_size=8192, offset=3308032000, shape:[2048, 1, 1, 1], type = f32
+clip_model_loader: tensor[275]: n_dims = 2, name = mm.1.weight, tensor_size=12582912, offset=3308040192, shape:[2048, 3072, 1, 1], type = f16
+clip_model_loader: tensor[276]: n_dims = 2, name = mm.2.weight, tensor_size=18874368, offset=3320623104, shape:[3072, 3072, 1, 1], type = f16
+clip_ctx: CLIP using CPU backend
+load_hparams: projector:          pixtral
+load_hparams: n_embd:             2048
+load_hparams: n_head:             16
+load_hparams: n_ff:               6144
+load_hparams: n_layer:            30
+load_hparams: ffn_op:             silu
+load_hparams: projection_dim:     3072
+
+--- vision hparams ---
+load_hparams: image_size:         1540
+load_hparams: patch_size:         14
+load_hparams: has_llava_proj:     0
+load_hparams: minicpmv_version:   0
+load_hparams: n_merge:            2
+load_hparams: n_wa_pattern: 0
+load_hparams: image_min_pixels:   6272
+load_hparams: image_max_pixels:   802816
+
+load_hparams: model size:         3184.79 MiB
+load_hparams: metadata size:      0.10 MiB
+load_tensors: loaded 277 tensors from C:\ai\Mistral\p100-20261220-101306\weights\NemoChonk-Nano-95B-A7B-Preview\mmproj-F16.gguf
+get_dummy_batch: warmup with image size = 448 x 448
+[nc-http] Windows CPU Pixtral worker ready
+[nc-dprof-draft] steps=64 draft_mtp=0.76ms draft_head=2.16ms (avg/step)
+[nc-tprof] steps=64 total=35.64ms | router=2.39 gdp=8.63 dsa=1.77 dense=1.16 shared=3.21 disp=0.73 moe_gpu=6.09 cpu_wait=9.68 moe_up=0.66 misc=1.32
+[nc-dprof] steps=64 trunk_verify=35.65ms verify_head=2.81ms catchup_sample=0.44ms (avg/step)
+[nc-dprof-draft] steps=128 draft_mtp=0.76ms draft_head=2.16ms (avg/step)
+[nc-tprof] steps=128 total=36.30ms | router=2.41 gdp=8.65 dsa=1.90 dense=1.16 shared=3.22 disp=0.75 moe_gpu=5.98 cpu_wait=10.24 moe_up=0.66 misc=1.33
+[nc-dprof] steps=128 trunk_verify=36.30ms verify_head=2.81ms catchup_sample=0.45ms (avg/step)
+[nc-dprof-draft] steps=192 draft_mtp=0.75ms draft_head=2.16ms (avg/step)
+[nc-tprof] steps=192 total=36.43ms | router=2.42 gdp=8.67 dsa=1.70 dense=1.16 shared=3.22 disp=0.75 moe_gpu=6.00 cpu_wait=10.52 moe_up=0.67 misc=1.33
+[nc-dprof] steps=192 trunk_verify=36.43ms verify_head=2.81ms catchup_sample=0.47ms (avg/step)
+[nc-http] #1 JSON pp=71 (137.1 tok/s) tg=384 (38.20 tok/s) hit=65.1% mtp=62.3% finish=length

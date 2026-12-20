@@ -1,0 +1,150 @@
+{
+  "first": {
+    "response": {
+      "id": "chatcmpl-nc-1797787138-1",
+      "object": "chat.completion",
+      "created": 1797787138,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "## Refactoring Summary — WALNUT-739\n\nThe 210 modules are functionally identical: each filters `records` for entries where `row >= minimum`, returning `(index, row)` tuples. The only differences are the default `minimum` value and cosmetic naming (entry type, container name). This is a classic case for a single generic factory function that generates the specific reader functions, eliminating ~1,260 lines of duplicated code down to ~30 lines of reusable"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12066,
+        "completion_tokens": 96,
+        "total_tokens": 12162,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12066,
+        "prompt_ms": 37091.9,
+        "prompt_per_second": 325.3,
+        "predicted_n": 95,
+        "predicted_ms": 2133.38,
+        "predicted_per_second": 44.5303,
+        "vram_hit_pct": 64.8605,
+        "mtp_accept_pct": 57.377
+      }
+    },
+    "elapsed_s": 39.292077200001586,
+    "timings": {
+      "prompt_n": 12066,
+      "prompt_ms": 37091.9,
+      "prompt_per_second": 325.3,
+      "predicted_n": 95,
+      "predicted_ms": 2133.38,
+      "predicted_per_second": 44.5303,
+      "cache_n": 0,
+      "vram_hit_pct": 64.8605,
+      "mtp_accept_pct": 57.377
+    }
+  },
+  "intervening": {
+    "response": {
+      "id": "chatcmpl-nc-1797787177-2",
+      "object": "chat.completion",
+      "created": 1797787177,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "2 + 2 = 4"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 17,
+        "completion_tokens": 7,
+        "total_tokens": 24,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 206.992,
+        "prompt_per_second": 82.129,
+        "predicted_n": 6,
+        "predicted_ms": 130.842,
+        "predicted_per_second": 45.8569,
+        "vram_hit_pct": 66.5351,
+        "mtp_accept_pct": 75
+      }
+    },
+    "elapsed_s": 0.4762986000005185,
+    "timings": {
+      "prompt_n": 17,
+      "prompt_ms": 206.992,
+      "prompt_per_second": 82.129,
+      "predicted_n": 6,
+      "predicted_ms": 130.842,
+      "predicted_per_second": 45.8569,
+      "cache_n": 0,
+      "vram_hit_pct": 66.5351,
+      "mtp_accept_pct": 75
+    }
+  },
+  "resumed": {
+    "response": {
+      "id": "chatcmpl-nc-1797787178-3",
+      "object": "chat.completion",
+      "created": 1797787178,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "WALNUT-739"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12178,
+        "completion_tokens": 6,
+        "total_tokens": 12184,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12178,
+        "prompt_ms": 37342.9,
+        "prompt_per_second": 326.113,
+        "predicted_n": 5,
+        "predicted_ms": 104.294,
+        "predicted_per_second": 47.9415,
+        "vram_hit_pct": 64.5029,
+        "mtp_accept_pct": 100
+      }
+    },
+    "elapsed_s": 37.50886729999911,
+    "timings": {
+      "prompt_n": 12178,
+      "prompt_ms": 37342.9,
+      "prompt_per_second": 326.113,
+      "predicted_n": 5,
+      "predicted_ms": 104.294,
+      "predicted_per_second": 47.9415,
+      "cache_n": 0,
+      "vram_hit_pct": 64.5029,
+      "mtp_accept_pct": 100
+    }
+  },
+  "passed": false
+}

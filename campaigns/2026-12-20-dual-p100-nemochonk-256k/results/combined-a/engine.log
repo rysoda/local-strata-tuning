@@ -1,0 +1,16 @@
+[nc] Tekken v15 tokenizer loaded (262144 vocab) in 0.35s
+[nc] Loading Mistral 5 NemoChonk [native GGUF] (40 blocks: 32 GDP, 8 DSA, 28 MoE, 4 Dense, H=3072) on 2 GPU(s)...
+[nc] Loaded in 97.58s | CPU=10 thr (mxfp4=avx2-fma, sk=avx2) | FP8=0 KQ_lin=11 KQ_exp=0 SK=0 | P2P=1 | overlap=1 | promote=2 | MTP=1 | eprof=1 | chunk=2048
+[nc]   GPU 0 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 0..23): dense=5.58 GiB, kv+scratch=0.57 GiB, experts=9.05 GiB (171/512 slots/MoE = 33.4%)
+[nc]   GPU 1 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 24..39): dense=4.98 GiB, kv+scratch=0.57 GiB, experts=9.60 GiB (257/512 slots/MoE = 50.2%)
+[nc]   Total VRAM experts: 5991/14848 (40.3%, peer=0) | Host RAM experts: 46.22 GiB
+[nc-http] OpenAI-compatible HTTP+SSE server listening on http://127.0.0.1:18122/v1
+[nc-http] model=nemochonk-nano-95b-ud-q8-k-xl gpus=2 peer=-1 mtp=1 (depth=1) max_ctx=262144 vram_experts=5991/14848
+[nc-http] Strata Web UI: add OpenAI-compatible connection with base URL http://127.0.0.1:18122/v1
+[nc-http] #1 JSON pp=62 (120.8 tok/s) tg=192 (46.68 tok/s) hit=73.3% mtp=61.3% finish=length
+[nc-http] #2 JSON pp=56 (143.1 tok/s) tg=192 (49.15 tok/s) hit=77.3% mtp=66.1% finish=length
+[nc-http] #3 JSON pp=46 (131.1 tok/s) tg=192 (46.77 tok/s) hit=74.5% mtp=60.5% finish=length
+[nc-http] #4 JSON pp=12061 (309.0 tok/s) tg=192 (42.76 tok/s) hit=69.6% mtp=55.3% finish=length
+[nc-http] #5 JSON pp=46 (129.3 tok/s) tg=192 (46.46 tok/s) hit=69.5% mtp=62.7% finish=length
+[nc-http] #6 JSON pp=56 (139.1 tok/s) tg=192 (47.31 tok/s) hit=69.0% mtp=63.2% finish=length
+[nc-http] #7 JSON pp=62 (148.1 tok/s) tg=192 (47.58 tok/s) hit=73.8% mtp=61.9% finish=length

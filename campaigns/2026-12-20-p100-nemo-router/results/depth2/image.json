@@ -1,0 +1,49 @@
+{
+  "response": {
+    "id": "chatcmpl-nc-1797796444-6",
+    "object": "chat.completion",
+    "created": 1797796444,
+    "model": "nemochonk-nano-95b-ud-q8-k-xl",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Red"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 85,
+      "completion_tokens": 1,
+      "total_tokens": 86,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 85,
+      "prompt_ms": 555.197,
+      "prompt_per_second": 153.099,
+      "predicted_n": 0,
+      "predicted_ms": 41.9556,
+      "predicted_per_second": 0,
+      "vram_hit_pct": 67.7907,
+      "mtp_accept_pct": 0
+    }
+  },
+  "elapsed_s": 4.541366099998413,
+  "timings": {
+    "prompt_n": 85,
+    "prompt_ms": 555.197,
+    "prompt_per_second": 153.099,
+    "predicted_n": 0,
+    "predicted_ms": 41.9556,
+    "predicted_per_second": 0,
+    "cache_n": 0,
+    "vram_hit_pct": 67.7907,
+    "mtp_accept_pct": 0
+  }
+}

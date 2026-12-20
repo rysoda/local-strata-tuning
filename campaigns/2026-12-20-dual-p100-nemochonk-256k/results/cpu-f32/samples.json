@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797783480-1",
+      "object": "chat.completion",
+      "created": 1797783480,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code docstrings tests in-memory LRU cache capacity get put eviction dict doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Should think through details.\n\nI should write class Node with key value prev next perhaps dataclass? Use dictionary and doubly linked list. LRUCache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: if capacity <0 raise ValueError; capacity 0 allowed, get None put no-op. Type hints generic perhaps Python 3.9. Complete code with docstrings. Use Ordered? no. Implement sentinel head/tail, _map key->Node. get returns Optional value, but values can None."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 798.922,
+        "prompt_per_second": 77.6046,
+        "predicted_n": 191,
+        "predicted_ms": 5551.16,
+        "predicted_per_second": 34.4072,
+        "vram_hit_pct": 40.0461,
+        "mtp_accept_pct": 61.8644
+      }
+    },
+    "elapsed_s": 6.397866699999213,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 798.922,
+      "prompt_per_second": 77.6046,
+      "predicted_n": 191,
+      "predicted_ms": 5551.16,
+      "predicted_per_second": 34.4072,
+      "cache_n": 0,
+      "vram_hit_pct": 40.0461,
+      "mtp_accept_pct": 61.8644
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797783486-2",
+      "object": "chat.completion",
+      "created": 1797783486,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should avoid jumping to atomic writes as sole fix. Should reproduce, gather evidence, distinguish app-level loss vs persistence vs crash timing. Should define invariants, data model, write paths, autosave, dirty state, file formats, backups, crash consistency, power loss, OS crash, process kill, app restart. Instrumentation privacy, no note content, IDs hashes, timestamps monotonic, sequence, event IDs, correlation. Logs local ring buffer persisted? If logging to same disk can"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 643.109,
+        "prompt_per_second": 87.077,
+        "predicted_n": 191,
+        "predicted_ms": 5475.3,
+        "predicted_per_second": 34.8839,
+        "vram_hit_pct": 38.592,
+        "mtp_accept_pct": 64.6552
+      }
+    },
+    "elapsed_s": 6.168708200000765,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 643.109,
+      "prompt_per_second": 87.077,
+      "predicted_n": 191,
+      "predicted_ms": 5475.3,
+      "predicted_per_second": 34.8839,
+      "cache_n": 0,
+      "vram_hit_pct": 38.592,
+      "mtp_accept_pct": 64.6552
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797783493-3",
+      "object": "chat.completion",
+      "created": 1797783493,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll craft a small TS module calculating calendar availability from half-open intervals. Should decide semantics. I should provide code with validation, tests illustrative, explain two tradeoffs. Make sure it's correct. I can design module that takes busy intervals and window, returns free intervals. Half-open [start,end), so touching intervals merge, zero-length invalid perhaps. Inputs finite numbers milliseconds or Date? Small module using numbers epoch ms simpler. Explicit validation: window start<end finite; busy array; each interval object start/end finite numbers, start<end; perhaps reject invalid. Clip busy to window, sort, merge overlapping/adjacent, compute gaps. Return free intervals. Tests using node:test and assert. Include package ts config? Could show module availability"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 525.279,
+        "prompt_per_second": 87.5725,
+        "predicted_n": 191,
+        "predicted_ms": 5361.62,
+        "predicted_per_second": 35.6235,
+        "vram_hit_pct": 41.1666,
+        "mtp_accept_pct": 63.2479
+      }
+    },
+    "elapsed_s": 5.913106800000605,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 525.279,
+      "prompt_per_second": 87.5725,
+      "predicted_n": 191,
+      "predicted_ms": 5361.62,
+      "predicted_per_second": 35.6235,
+      "cache_n": 0,
+      "vram_hit_pct": 41.1666,
+      "mtp_accept_pct": 63.2479
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797783499-4",
+      "object": "chat.completion",
+      "created": 1797783499,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user request. Should review 210 modules identical implementation differing names/default minimum and comments. Propose refactor reusable Python code, edge cases tests, no elide code. Should provide complete code likely generic function, factory perhaps registry preserving APIs? Should decide best response. Should be thorough but not absurd. Should mention all modules same body, only metadata/default threshold differ. Refactor to single function filter_indexed(records, minimum) returning list tuples. Could provide compatibility wrappers? User asks reusable Python code, edge cases and tests, do not elide code. I should give full implementation and tests. Could include table of defaults? 210 entries huge. Perhaps propose generic function and optional factory to preserve module APIs. Should avoid eliding code means no \"...\". I can provide complete reusable code and tests, not necessarily reproduce all 210 wrappers. But perhaps expected identify duplication and refactor. I should include code with generic function, perhaps"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 51031,
+        "prompt_per_second": 236.347,
+        "predicted_n": 191,
+        "predicted_ms": 5556.65,
+        "predicted_per_second": 34.3733,
+        "vram_hit_pct": 39.7564,
+        "mtp_accept_pct": 57.8512
+      }
+    },
+    "elapsed_s": 56.61943549999887,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 51031,
+      "prompt_per_second": 236.347,
+      "predicted_n": 191,
+      "predicted_ms": 5556.65,
+      "predicted_per_second": 34.3733,
+      "cache_n": 0,
+      "vram_hit_pct": 39.7564,
+      "mtp_accept_pct": 57.8512
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Sun Dec 20 21:24:36 2026 single-profile
+single-profile {'cache_n': 0, 'prompt_n': 71, 'prompt_ms': 667.276, 'prompt_per_second': 106.403, 'predicted_n': 1834, 'predicted_ms': 51300.5, 'predicted_per_second': 35.7502, 'vram_hit_pct': 20.8586, 'mtp_accept_pct': 64.8697}
+Sun Dec 20 21:28:23 2026 single-promo
+single-promo {'cache_n': 0, 'prompt_n': 71, 'prompt_ms': 701.208, 'prompt_per_second': 101.254, 'predicted_n': 1834, 'predicted_ms': 55270.4, 'predicted_per_second': 33.1823, 'vram_hit_pct': 27.2184, 'mtp_accept_pct': 49.8911}
+Restoring original LAN server PID 8972
+Original LAN healthy

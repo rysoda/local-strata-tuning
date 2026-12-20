@@ -1,0 +1,31 @@
+Launch logs: C:\ai\Mistral\p100-20261220-101306\logs\launch-20261220-161520-162
+CUDA probe: device=0 uuid=GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999 sm=60 vmm_bytes=0 host_register=1 name=Tesla P100-PCIE-16GB
+CUDA probe: device=1 uuid=GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6 sm=60 vmm_bytes=0 host_register=1 name=Tesla P100-PCIE-16GB
+Using a fixed KV cache (262144 tokens).
+Starting http://127.0.0.1:18121 on GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999,GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6. Stop this foreground server with Ctrl+C.
+In another PowerShell: .\Smoke-Test.ps1 -Port 18121 -GpuCount 2
+[nc] Tekken v15 tokenizer loaded (262144 vocab) in 0.34s
+[nc] Loading Mistral 5 NemoChonk [native GGUF] (40 blocks: 32 GDP, 8 DSA, 28 MoE, 4 Dense, H=3072) on 2 GPU(s)...
+[nc] Loaded in 96.27s | CPU=10 thr (mxfp4=avx2-fma, sk=avx2) | FP8=0 KQ_lin=11 KQ_exp=0 SK=0 | P2P=1 | overlap=1 | promote=0 | MTP=1 | eprof=0 | chunk=2048
+[nc]   GPU 0 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 0..20): dense=4.83 GiB, kv+scratch=0.57 GiB, experts=9.81 GiB (210/512 slots/MoE = 41.0%)
+[nc]   GPU 1 (Tesla P100-PCIE-16GB, sm_60 FP16-TC, blocks 21..39): dense=5.72 GiB, kv+scratch=0.57 GiB, experts=8.89 GiB (204/512 slots/MoE = 39.8%)
+[nc]   Total VRAM experts: 6006/14848 (40.4%, peer=0) | Host RAM experts: 27.52 GiB
+[nc-http] OpenAI-compatible HTTP+SSE server listening on http://127.0.0.1:18121/v1
+[nc-http] model=nemochonk-nano-95b-ud-q8-k-xl gpus=2 peer=-1 mtp=1 (depth=2) max_ctx=262144 vram_experts=6006/14848
+[nc-http] Strata Web UI: add OpenAI-compatible connection with base URL http://127.0.0.1:18121/v1
+[nc-http] #1 SSE pp=72 (129.5 tok/s) tg=600 (48.99 tok/s) hit=41.4% mtp=76.6% finish=length
+[nc-http] #2 SSE pp=71 (161.1 tok/s) tg=518 (48.20 tok/s) hit=41.7% mtp=74.2% finish=stop
+[nc-http] #3 SSE pp=71 (159.5 tok/s) tg=333 (45.40 tok/s) hit=41.7% mtp=66.4% finish=stop
+[nc-http] #4 SSE pp=71 (161.5 tok/s) tg=233 (46.08 tok/s) hit=40.4% mtp=70.1% finish=stop
+[nc-http] #5 SSE pp=80 (165.5 tok/s) tg=800 (37.63 tok/s) hit=40.8% mtp=51.0% finish=length
+[nc-http] #6 SSE pp=73 (157.7 tok/s) tg=479 (49.41 tok/s) hit=41.6% mtp=79.0% finish=stop
+[nc-http] #7 SSE pp=12210 (358.3 tok/s) tg=16 (41.23 tok/s) hit=41.6% mtp=57.1% finish=length
+[nc-http] #8 SSE pp=12231 (361.3 tok/s) tg=16 (39.65 tok/s) hit=41.4% mtp=57.1% finish=length
+[nc-http] #9 SSE pp=12224 (361.4 tok/s) tg=16 (43.12 tok/s) hit=41.8% mtp=57.1% finish=length
+[nc-http] #10 SSE pp=12193 (362.0 tok/s) tg=16 (50.72 tok/s) hit=41.4% mtp=75.0% finish=length
+[nc-http] #11 SSE pp=12207 (364.8 tok/s) tg=16 (43.13 tok/s) hit=41.6% mtp=57.1% finish=length
+[nc-http] #12 SSE pp=12200 (356.6 tok/s) tg=16 (50.70 tok/s) hit=41.3% mtp=75.0% finish=length
+[nc-http] #13 SSE pp=12285 (362.2 tok/s) tg=16 (43.29 tok/s) hit=41.8% mtp=57.1% finish=length
+[nc-http] #14 SSE pp=12129 (362.5 tok/s) tg=16 (37.94 tok/s) hit=42.2% mtp=43.8% finish=length
+[nc-http] #15 SSE pp=12160 (358.7 tok/s) tg=16 (37.36 tok/s) hit=41.7% mtp=57.1% finish=length
+[nc-http] #16 SSE pp=12210 (360.2 tok/s) tg=16 (43.17 tok/s) hit=41.3% mtp=71.4% finish=length

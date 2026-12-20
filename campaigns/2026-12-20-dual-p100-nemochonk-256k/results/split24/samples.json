@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797780745-1",
+      "object": "chat.completion",
+      "created": 1797780745,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: capacity must be non-negative int, bool rejected perhaps. get missing returns None, but values can be None ambiguity. Could use sentinel? Typical get(key, default=None) supports default. Implement get(key, default=None) -> Any. put returns"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 627.299,
+        "prompt_per_second": 98.8365,
+        "predicted_n": 191,
+        "predicted_ms": 4867.07,
+        "predicted_per_second": 39.2433,
+        "vram_hit_pct": 39.945,
+        "mtp_accept_pct": 52.6882
+      }
+    },
+    "elapsed_s": 5.528477500000008,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 627.299,
+      "prompt_per_second": 98.8365,
+      "predicted_n": 191,
+      "predicted_ms": 4867.07,
+      "predicted_per_second": 39.2433,
+      "cache_n": 0,
+      "vram_hit_pct": 39.945,
+      "mtp_accept_pct": 52.6882
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797780751-2",
+      "object": "chat.completion",
+      "created": 1797780751,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should distinguish causes: write buffering, non-atomic save, crash during write, wrong path/sync, autosave debounce, file permissions, multiple instances, OS crash vs app crash, power loss, fsync directory, temp file same filesystem, rename semantics Windows, backup, recovery. Plan reproduce, telemetry privacy, logs, metrics, traces, file state, hashes, sizes, timestamps, sequence IDs, save state, crash markers, journal. Avoid logging note contents."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 486.247,
+        "prompt_per_second": 115.168,
+        "predicted_n": 191,
+        "predicted_ms": 4810.95,
+        "predicted_per_second": 39.7011,
+        "vram_hit_pct": 39.1348,
+        "mtp_accept_pct": 53.2258
+      }
+    },
+    "elapsed_s": 5.323177500000384,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 486.247,
+      "prompt_per_second": 115.168,
+      "predicted_n": 191,
+      "predicted_ms": 4810.95,
+      "predicted_per_second": 39.7011,
+      "cache_n": 0,
+      "vram_hit_pct": 39.1348,
+      "mtp_accept_pct": 53.2258
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797780756-3",
+      "object": "chat.completion",
+      "created": 1797780756,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll produce a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality. I should design robust module: given busy intervals and window, compute free intervals. Half-open [start,end), touching intervals merge, zero-length invalid perhaps. Explicit validation: finite valid Date? Could use epoch milliseconds numbers simpler. Module functions normalize/merge busy intervals, availability within window. Tests illustrative using node:test or simple assertions. Explain two tradeoffs. Make sure the code is correct and concise but sufficient.\n\nI should decide API. Type Interval = {start:number; end:number}; milliseconds since epoch. validateInterval checks object? explicit input validation: Number.isFinite, start<end, safe integers? Dates? Use numbers. `assertInterval"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 420.59,
+        "prompt_per_second": 109.37,
+        "predicted_n": 191,
+        "predicted_ms": 5136.32,
+        "predicted_per_second": 37.1861,
+        "vram_hit_pct": 41.3824,
+        "mtp_accept_pct": 46.4646
+      }
+    },
+    "elapsed_s": 5.604851800000688,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 420.59,
+      "prompt_per_second": 109.37,
+      "predicted_n": 191,
+      "predicted_ms": 5136.32,
+      "predicted_per_second": 37.1861,
+      "cache_n": 0,
+      "vram_hit_pct": 41.3824,
+      "mtp_accept_pct": 46.4646
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797780762-4",
+      "object": "chat.completion",
+      "created": 1797780762,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user request. Should review 210 modules identical implementation differing names/default minimum and comments. Propose refactor reusable Python code, edge cases tests, no elide code. Should provide complete code likely generic function, factory perhaps registry preserving APIs? Should decide best response. Should be thorough but not absurd. Should mention all modules same body, only metadata/default differ. Refactor to single function read_entries(records, minimum) returning list tuples index,row for row >= minimum. Could use factory to preserve module functions and defaults, or explicit wrappers? User says do not elide code. I should provide reusable code and tests. Could propose one generic function plus optional factory for compatibility. Should include edge cases: empty, threshold inclusive, negative, nonnumeric? records iterable vs list, generators, None, bool, NaN, mixed types, unhashable irrelevant. Should define behavior. Tests using unittest or pytest. No elision means"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 39311.6,
+        "prompt_per_second": 306.805,
+        "predicted_n": 191,
+        "predicted_ms": 5222.25,
+        "predicted_per_second": 36.5743,
+        "vram_hit_pct": 40.198,
+        "mtp_accept_pct": 44.5545
+      }
+    },
+    "elapsed_s": 44.588599099999556,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 39311.6,
+      "prompt_per_second": 306.805,
+      "predicted_n": 191,
+      "predicted_ms": 5222.25,
+      "predicted_per_second": 36.5743,
+      "cache_n": 0,
+      "vram_hit_pct": 40.198,
+      "mtp_accept_pct": 44.5545
+    }
+  }
+}

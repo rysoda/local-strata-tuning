@@ -1,0 +1,785 @@
+{
+  "runs": {
+    "reference-a": {
+      "phase": "complete",
+      "flags": {},
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:24:03",
+      "idle_temp_c": [
+        58,
+        56
+      ],
+      "pid": 3732,
+      "metrics": {
+        "decode": 39.442,
+        "long_decode": 31.9686,
+        "prefill": 304.241,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.804,
+        "mtp": 51.596
+      },
+      "end_time": "2026-12-20 16:26:40"
+    },
+    "split18": {
+      "phase": "complete",
+      "flags": {
+        "split": 18
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:26:53",
+      "idle_temp_c": [
+        55,
+        54
+      ],
+      "pid": 10932,
+      "metrics": {
+        "decode": 39.117,
+        "long_decode": 35.6138,
+        "prefill": 299.378,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.914,
+        "mtp": 51.053
+      },
+      "end_time": "2026-12-20 16:29:38"
+    },
+    "split24": {
+      "phase": "complete",
+      "flags": {
+        "split": 24
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:30:49",
+      "idle_temp_c": [
+        52,
+        51
+      ],
+      "pid": 9224,
+      "metrics": {
+        "decode": 39.243,
+        "long_decode": 36.5743,
+        "prefill": 306.805,
+        "long_prompt_n": 12061,
+        "expert_hit": 39.945,
+        "mtp": 52.688
+      },
+      "end_time": "2026-12-20 16:33:29"
+    },
+    "split23": {
+      "phase": "complete",
+      "flags": {
+        "split": 23
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:33:29",
+      "idle_temp_c": [
+        56,
+        56
+      ],
+      "pid": 7936,
+      "metrics": {
+        "decode": 37.786,
+        "long_decode": 36.0616,
+        "prefill": 308.054,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.006,
+        "mtp": 48.969
+      },
+      "end_time": "2026-12-20 16:36:09"
+    },
+    "split25": {
+      "phase": "complete",
+      "flags": {
+        "split": 25
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:36:09",
+      "idle_temp_c": [
+        57,
+        56
+      ],
+      "pid": 14332,
+      "metrics": {
+        "decode": 38.992,
+        "long_decode": 34.6005,
+        "prefill": 305.165,
+        "long_prompt_n": 12061,
+        "expert_hit": 39.987,
+        "mtp": 53.226
+      },
+      "end_time": "2026-12-20 16:38:46"
+    },
+    "mtp-off": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp": 0
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:38:46",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 14932,
+      "metrics": {
+        "decode": 40.566,
+        "long_decode": 40.5123,
+        "prefill": 307.189,
+        "long_prompt_n": 12061,
+        "expert_hit": 43.194,
+        "mtp": 0
+      },
+      "end_time": "2026-12-20 16:41:25"
+    },
+    "mtp1": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:41:25",
+      "idle_temp_c": [
+        58,
+        55
+      ],
+      "pid": 2224,
+      "metrics": {
+        "decode": 42.412,
+        "long_decode": 40.6839,
+        "prefill": 306.614,
+        "long_prompt_n": 12061,
+        "expert_hit": 39.762,
+        "mtp": 64.103
+      },
+      "end_time": "2026-12-20 16:43:59"
+    },
+    "mtp3": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 3
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:43:59",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 5608,
+      "metrics": {
+        "decode": 33.925,
+        "long_decode": 31.7701,
+        "prefill": 309.073,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.129,
+        "mtp": 40.23
+      },
+      "end_time": "2026-12-20 16:46:45"
+    },
+    "mtp4": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 4
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:46:45",
+      "idle_temp_c": [
+        57,
+        56
+      ],
+      "pid": 11608,
+      "metrics": {
+        "decode": 28.475,
+        "long_decode": 25.9239,
+        "prefill": 309.178,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.157,
+        "mtp": 30.46
+      },
+      "end_time": "2026-12-20 16:49:36"
+    },
+    "mtp5": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 5
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:49:36",
+      "idle_temp_c": [
+        56,
+        56
+      ],
+      "pid": 6780,
+      "metrics": {
+        "decode": 24.638,
+        "long_decode": 23.7034,
+        "prefill": 308.76,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.009,
+        "mtp": 24.091
+      },
+      "end_time": "2026-12-20 16:52:24"
+    },
+    "cpu6": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "cpu_threads": 6
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:52:24",
+      "idle_temp_c": [
+        57,
+        57
+      ],
+      "pid": 11804,
+      "metrics": {
+        "decode": 40.072,
+        "long_decode": 40.9264,
+        "prefill": 278.442,
+        "long_prompt_n": 12061,
+        "expert_hit": 39.781,
+        "mtp": 66.087
+      },
+      "end_time": "2026-12-20 16:55:07"
+    },
+    "cpu12": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "cpu_threads": 12
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:55:07",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 5308,
+      "metrics": {
+        "decode": 37.102,
+        "long_decode": 37.5049,
+        "prefill": 306.905,
+        "long_prompt_n": 12061,
+        "expert_hit": 39.847,
+        "mtp": 61.864
+      },
+      "end_time": "2026-12-20 16:57:45"
+    },
+    "promote2": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "promote": 2
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 16:57:45",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 14848,
+      "metrics": {
+        "decode": 47.359,
+        "long_decode": 42.9207,
+        "prefill": 314.395,
+        "long_prompt_n": 12061,
+        "expert_hit": 57.878,
+        "mtp": 66.957
+      },
+      "end_time": "2026-12-20 17:00:23"
+    },
+    "promote4": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "promote": 4
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 17:00:23",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 9400,
+      "metrics": {
+        "decode": 44.936,
+        "long_decode": 45.198,
+        "prefill": 314.218,
+        "long_prompt_n": 12061,
+        "expert_hit": 58.293,
+        "mtp": 61.344
+      },
+      "end_time": "2026-12-20 17:02:56"
+    },
+    "chunk512": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "chunk": 512
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 17:02:56",
+      "idle_temp_c": [
+        57,
+        54
+      ],
+      "pid": 4076,
+      "metrics": {
+        "decode": 42.666,
+        "long_decode": 42.2199,
+        "prefill": 309.182,
+        "long_prompt_n": 12061,
+        "expert_hit": 42.533,
+        "mtp": 63.248
+      },
+      "end_time": "2026-12-20 17:05:38"
+    },
+    "chunk256": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "chunk": 256
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 17:05:38",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 12676,
+      "metrics": {
+        "decode": 41.985,
+        "long_decode": 42.269,
+        "prefill": 248.849,
+        "long_prompt_n": 12061,
+        "expert_hit": 42.92,
+        "mtp": 60.504
+      },
+      "end_time": "2026-12-20 17:08:25"
+    },
+    "reserve640": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "vram_reserve_gb": 0.625
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 17:08:25",
+      "idle_temp_c": [
+        58,
+        55
+      ],
+      "pid": 7288,
+      "metrics": {
+        "decode": 41.603,
+        "long_decode": 39.7287,
+        "prefill": 308.501,
+        "long_prompt_n": 12061,
+        "expert_hit": 37.66,
+        "mtp": 64.655
+      },
+      "end_time": "2026-12-20 17:11:07"
+    },
+    "overlap-off": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "overlap": 0
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 17:11:07",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 10908,
+      "metrics": {
+        "decode": 42.647,
+        "long_decode": 41.3479,
+        "prefill": 313.5,
+        "long_prompt_n": 12061,
+        "expert_hit": 39.765,
+        "mtp": 64.103
+      },
+      "end_time": "2026-12-20 17:13:38"
+    },
+    "lookup4": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "lookup": 4
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 17:13:38",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 8568,
+      "metrics": {
+        "decode": 43.949,
+        "long_decode": 39.4141,
+        "prefill": 309.187,
+        "long_prompt_n": 12061,
+        "expert_hit": 39.779,
+        "mtp": 61.053
+      },
+      "end_time": "2026-12-20 17:16:24"
+    },
+    "cpu-f32": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1
+      },
+      "env_overrides": {
+        "CPU_Q8": 0
+      },
+      "kind": "screen",
+      "start_time": "2026-12-20 17:16:24",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 9140,
+      "metrics": {
+        "decode": 34.884,
+        "long_decode": 34.3733,
+        "prefill": 236.347,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.046,
+        "mtp": 63.248
+      },
+      "end_time": "2026-12-20 17:19:18"
+    },
+    "train-profile": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+      },
+      "env_overrides": {},
+      "kind": "train",
+      "start_time": "2026-12-20 17:19:18",
+      "idle_temp_c": [
+        56,
+        54
+      ],
+      "pid": 11596,
+      "profile_sha256": "23978370bd72edd64ff06e187ec00ef936fc639668ecd742cd9cd029930355e5",
+      "end_time": "2026-12-20 17:21:26"
+    },
+    "profile": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+      },
+      "env_overrides": {},
+      "kind": "screen",
+      "start_time": "2026-12-20 17:21:26",
+      "idle_temp_c": [
+        56,
+        53
+      ],
+      "pid": 7276,
+      "metrics": {
+        "decode": 48.217,
+        "long_decode": 45.9796,
+        "prefill": 330.01,
+        "long_prompt_n": 12061,
+        "expert_hit": 66.988,
+        "mtp": 61.864
+      },
+      "end_time": "2026-12-20 17:23:54"
+    },
+    "combined-a": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "promote": 2,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+      },
+      "env_overrides": {},
+      "kind": "confirm",
+      "start_time": "2026-12-20 17:23:54",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 12260,
+      "metrics": {
+        "decode": 47.04,
+        "long_decode": 42.7647,
+        "prefill": 308.994,
+        "long_prompt_n": 12061,
+        "expert_hit": 73.524,
+        "mtp": 62.288
+      },
+      "end_time": "2026-12-20 17:26:50"
+    },
+    "reference-b": {
+      "phase": "complete",
+      "flags": {},
+      "env_overrides": {},
+      "kind": "confirm",
+      "start_time": "2026-12-20 17:26:50",
+      "idle_temp_c": [
+        57,
+        55
+      ],
+      "pid": 3056,
+      "metrics": {
+        "decode": 39.704,
+        "long_decode": 37.9533,
+        "prefill": 309.981,
+        "long_prompt_n": 12061,
+        "expert_hit": 40.807,
+        "mtp": 50.269
+      },
+      "end_time": "2026-12-20 17:29:40"
+    },
+    "candidate-b": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+      },
+      "env_overrides": {},
+      "kind": "confirm",
+      "start_time": "2026-12-20 17:29:40",
+      "idle_temp_c": [
+        56,
+        57
+      ],
+      "pid": 10568,
+      "metrics": {
+        "decode": 48.108,
+        "long_decode": 44.0333,
+        "prefill": 329.969,
+        "long_prompt_n": 12061,
+        "expert_hit": 66.953,
+        "mtp": 63.26
+      },
+      "end_time": "2026-12-20 17:32:28"
+    },
+    "reference-at-65k": {
+      "phase": "complete",
+      "flags": {},
+      "env_overrides": {},
+      "kind": "depth",
+      "start_time": "2026-12-20 17:32:28",
+      "idle_temp_c": [
+        58,
+        57
+      ],
+      "pid": 12068,
+      "depth_metrics": {
+        "prompt_n": 65534,
+        "prompt_ms": 223888,
+        "prompt_per_second": 292.709,
+        "predicted_n": 255,
+        "predicted_ms": 6994.41,
+        "predicted_per_second": 36.4577,
+        "cache_n": 0,
+        "vram_hit_pct": 40.4981,
+        "mtp_accept_pct": 45.1493
+      },
+      "end_time": "2026-12-20 17:38:03"
+    },
+    "candidate-at-65k": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+      },
+      "env_overrides": {},
+      "kind": "depth",
+      "start_time": "2026-12-20 17:38:03",
+      "idle_temp_c": [
+        59,
+        57
+      ],
+      "pid": 9052,
+      "depth_metrics": {
+        "prompt_n": 65534,
+        "prompt_ms": 212145,
+        "prompt_per_second": 308.911,
+        "predicted_n": 255,
+        "predicted_ms": 6032.35,
+        "predicted_per_second": 42.2721,
+        "cache_n": 0,
+        "vram_hit_pct": 69.7184,
+        "mtp_accept_pct": 62.4204
+      },
+      "end_time": "2026-12-20 17:43:20"
+    },
+    "reference-betterbench": {
+      "phase": "complete",
+      "flags": {},
+      "env_overrides": {},
+      "kind": "bb",
+      "start_time": "2026-12-20 17:43:20",
+      "idle_temp_c": [
+        60,
+        54
+      ],
+      "pid": 10352,
+      "metrics": {
+        "decode": 49.234,
+        "prefill": 365.241,
+        "decode_n": 5,
+        "prefill_n": 8
+      },
+      "end_time": "2026-12-20 17:51:41"
+    },
+    "candidate-betterbench": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+      },
+      "env_overrides": {},
+      "kind": "bb",
+      "start_time": "2026-12-20 17:51:41",
+      "idle_temp_c": [
+        60,
+        57
+      ],
+      "pid": 5944,
+      "metrics": {
+        "decode": 51.927,
+        "prefill": 369.635,
+        "decode_n": 5,
+        "prefill_n": 8
+      },
+      "end_time": "2026-12-20 17:59:59"
+    },
+    "selected-256k": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+      },
+      "env_overrides": {},
+      "kind": "sanity",
+      "start_time": "2026-12-20 17:59:59",
+      "idle_temp_c": [
+        61,
+        54
+      ],
+      "pid": 2924,
+      "tools_ok": true,
+      "near_256k": {
+        "recall": true,
+        "reuse": true,
+        "prompt_n": 258584,
+        "timing": {
+          "prompt_n": 258584,
+          "prompt_ms": 908725,
+          "prompt_per_second": 284.557,
+          "predicted_n": 38,
+          "predicted_ms": 1046.38,
+          "predicted_per_second": 36.3156,
+          "cache_n": 0,
+          "vram_hit_pct": 59.2632,
+          "mtp_accept_pct": 100
+        },
+        "followup": {
+          "prompt_n": 88,
+          "prompt_ms": 795.251,
+          "prompt_per_second": 110.657,
+          "predicted_n": 191,
+          "predicted_ms": 5864.97,
+          "predicted_per_second": 32.5662,
+          "cache_n": 258582,
+          "vram_hit_pct": 63.7704,
+          "mtp_accept_pct": 71.4286
+        }
+      },
+      "end_time": "2026-12-20 18:17:01"
+    },
+    "parking-4gb-check": {
+      "phase": "complete",
+      "flags": {
+        "split": 24,
+        "mtp_depth": 1,
+        "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof",
+        "conversation_cache_mib": 4096
+      },
+      "env_overrides": {},
+      "kind": "park",
+      "start_time": "2026-12-20 18:17:21",
+      "idle_temp_c": [
+        61,
+        50
+      ],
+      "pid": 11256,
+      "park_metrics": {
+        "passed": false,
+        "reused": 0,
+        "cold": 12066,
+        "resumed_s": 37.50886729999911
+      },
+      "end_time": "2026-12-20 18:20:18"
+    }
+  },
+  "signature": {
+    "binary": "8935a4aa5b4e6c825b7c5fc1970e728ecaada5d70a45e50c568bc1eefb8bff30",
+    "context": 262144,
+    "gpu": [
+      "GPU-bab5c751-1e02-b6a7-cf6f-b6256c3a5999",
+      "GPU-3b23cf72-6f23-5588-2e4f-a4fdb0140fa6"
+    ]
+  },
+  "selected": {
+    "flags": {
+      "split": 24,
+      "mtp_depth": 1,
+      "expert_profile": "C:\\ai\\tuning\\campaigns\\2026-12-20-dual-p100-nemochonk-256k\\configs\\nemochonk-code-train.eprof"
+    },
+    "env_overrides": {}
+  },
+  "deployment_gate": true,
+  "complete": true,
+  "phase": "complete"
+}

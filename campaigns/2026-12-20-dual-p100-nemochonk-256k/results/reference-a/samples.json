@@ -1,0 +1,202 @@
+{
+  "code": {
+    "response": {
+      "id": "chatcmpl-nc-1797780335-1",
+      "object": "chat.completion",
+      "created": 1797780335,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I'll respond with complete Python code with docstrings and tests for in-memory LRU cache capacity get put eviction dictionary doubly linked list edge cases no elide. Should decide structure. I'll provide robust implementation and unittest tests. Make sure the code is complete. I should think through design, type hints, docstrings. Use Ordered? No, dictionary and doubly linked list manually. Node with key value prev next. Cache capacity positive int? Edge cases capacity zero? User says with capacity. Could support capacity >=0, zero cache no storage. Or require positive. Include edge cases. Better support non-negative capacity, reject negative and non-int? bool is int weird. Simplicity: capacity must be non-negative int, bool rejected perhaps. get missing returns None; values can be None? If get returns None ambiguous but okay. put updates existing value and recency, evicts LRU when over capacity. Zero capacity no-op"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 192,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 62,
+        "prompt_ms": 615.643,
+        "prompt_per_second": 100.708,
+        "predicted_n": 191,
+        "predicted_ms": 4842.51,
+        "predicted_per_second": 39.4424,
+        "vram_hit_pct": 40.8041,
+        "mtp_accept_pct": 51.5957
+      }
+    },
+    "elapsed_s": 5.503737299999557,
+    "timings": {
+      "prompt_n": 62,
+      "prompt_ms": 615.643,
+      "prompt_per_second": 100.708,
+      "predicted_n": 191,
+      "predicted_ms": 4842.51,
+      "predicted_per_second": 39.4424,
+      "cache_n": 0,
+      "vram_hit_pct": 40.8041,
+      "mtp_accept_pct": 51.5957
+    }
+  },
+  "agent": {
+    "response": {
+      "id": "chatcmpl-nc-1797780341-2",
+      "object": "chat.completion",
+      "created": 1797780341,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should craft a response to the user: \"A desktop note-taking app sometimes loses edits after an unexpected restart. Plan a careful investigation, propose instrumentation, and design a reversible migration to atomic writes. Give specific checks and a short rollout plan.\"\n\nI'll provide a careful investigation, instrumentation, reversible migration to atomic writes, specific checks, and a short rollout plan. Should think thorough but concise. Should address intermittent data loss after unexpected restart, desktop note app. Should distinguish causes: write buffering, non-atomic save, crash during write, wrong path/sync, autosave debounce, process lifecycle, file permissions, disk full, OS crash vs app crash, power loss, fsync directory, temp file same filesystem, rename semantics Windows, backup, recovery. Plan reproduce, logs, telemetry privacy, no PII content. Instrumentation events with note id hashed? file path? avoid content. Save pipeline timestamps, state, bytes"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 192,
+        "total_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 56,
+        "prompt_ms": 474.573,
+        "prompt_per_second": 118.001,
+        "predicted_n": 191,
+        "predicted_ms": 4772.09,
+        "predicted_per_second": 40.0244,
+        "vram_hit_pct": 39.4325,
+        "mtp_accept_pct": 54.3478
+      }
+    },
+    "elapsed_s": 5.282601599999907,
+    "timings": {
+      "prompt_n": 56,
+      "prompt_ms": 474.573,
+      "prompt_per_second": 118.001,
+      "predicted_n": 191,
+      "predicted_ms": 4772.09,
+      "predicted_per_second": 40.0244,
+      "cache_n": 0,
+      "vram_hit_pct": 39.4325,
+      "mtp_accept_pct": 54.3478
+    }
+  },
+  "sampled": {
+    "response": {
+      "id": "chatcmpl-nc-1797780346-3",
+      "object": "chat.completion",
+      "created": 1797780346,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to the user: \"Write a small TypeScript module that calculates calendar availability from half-open time intervals. Include explicit input validation and several illustrative tests. Explain two tradeoffs.\"\n\nI'll produce a small TS module calculating calendar availability from half-open intervals. Should infer desired functionality. I should design robust module: merge busy intervals, subtract from availability window, half-open [start,end), validate dates finite, start<end, intervals sorted? Could accept busy intervals and window, return free intervals. Explicit input validation. Tests illustrative using node:test or simple custom. Explain two tradeoffs. Keep it concise but complete. Should think through edge cases: half-open adjacency, zero-length intervals invalid, invalid dates, NaN, non-array, window. Use milliseconds numbers or Date? Small module with Date inputs perhaps easier. TypeScript module using epoch ms internally, Date inputs, output Date. Validation explicit. Could use number timestamps to avoid"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 192,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 46,
+        "prompt_ms": 392.732,
+        "prompt_per_second": 117.128,
+        "predicted_n": 191,
+        "predicted_ms": 5028.79,
+        "predicted_per_second": 37.9813,
+        "vram_hit_pct": 42.7437,
+        "mtp_accept_pct": 46.9697
+      }
+    },
+    "elapsed_s": 5.467559400000027,
+    "timings": {
+      "prompt_n": 46,
+      "prompt_ms": 392.732,
+      "prompt_per_second": 117.128,
+      "predicted_n": 191,
+      "predicted_ms": 5028.79,
+      "predicted_per_second": 37.9813,
+      "cache_n": 0,
+      "vram_hit_pct": 42.7437,
+      "mtp_accept_pct": 46.9697
+    }
+  },
+  "code-16k": {
+    "response": {
+      "id": "chatcmpl-nc-1797780351-4",
+      "object": "chat.completion",
+      "created": 1797780351,
+      "model": "nemochonk-nano-95b-ud-q8-k-xl",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "I should respond to user asking review 210 modules repeated implementation, propose refactor reusable Python code edge cases tests no elide code. Should think thorough. I'll provide code generic function, perhaps factory to preserve module APIs? Should address comments mismatch \"above\" vs >= inclusive, returns index,row pairs, enumerate, numeric comparisons, defaults. I should propose one reusable function read_entries(records, minimum, entry_type=None, container=None) perhaps docstring. To avoid repeated implementation, generic filter. Could provide decorator/factory for named wrappers if compatibility needed. Tests comprehensive including defaults? User wants no elide code. I should include full reusable code and tests, not all 210 wrappers likely unnecessary. Could show compatibility factory and examples. Should review issues: all identical except names/default minimum and labels. Comments don't add behavior. \"above selected lower bound\" ambiguous but code >= includes equal. Return list of (original index,row),"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 12061,
+        "completion_tokens": 192,
+        "total_tokens": 12253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 12061,
+        "prompt_ms": 39643,
+        "prompt_per_second": 304.241,
+        "predicted_n": 191,
+        "predicted_ms": 5974.62,
+        "predicted_per_second": 31.9686,
+        "vram_hit_pct": 40.2231,
+        "mtp_accept_pct": 36.036
+      }
+    },
+    "elapsed_s": 45.66350190000048,
+    "timings": {
+      "prompt_n": 12061,
+      "prompt_ms": 39643,
+      "prompt_per_second": 304.241,
+      "predicted_n": 191,
+      "predicted_ms": 5974.62,
+      "predicted_per_second": 31.9686,
+      "cache_n": 0,
+      "vram_hit_pct": 40.2231,
+      "mtp_accept_pct": 36.036
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "response": {
+    "id": "chatcmpl-nc-1797784448-1",
+    "object": "chat.completion",
+    "created": 1797784448,
+    "model": "nemochonk-nano-95b-ud-q8-k-xl",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning_content": "I should respond to the user. Should review huge repetitive modules 0-1139. I'll propose a refactor to avoid repeated implementation, reusable Python code, edge cases and tests, no elide code. Should infer desired. I should provide generic function read_entries(records, minimum) returning list tuples index,row if row>=minimum. Then wrappers? 1140 functions with different names/defaults and comments. Avoid repeated implementation by factory or registry. I'll provide complete reusable code, perhaps generate wrappers dynamically? Should consider preserving public API names and defaults. I'll include all modules? User says do not elide code. I should not list 1140 wrappers manually. Could provide code that programmatically generates them from metadata, but metadata itself huge. Better propose single generic function and optional factory, with examples. But \"Do not elide code\" means complete code snippets, no \"...\". I can give full implementation and tests. Should address comments mismatch \"above\" vs >= inclusive, \"Track\" vs return. Edge cases: empty, threshold equality, negative, non-numeric, None, bool, NaN, generators, input not mutated, indices original, stable order, default thresholds. Type hints. Could use Iterable? If records"
+        },
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65534,
+      "completion_tokens": 256,
+      "total_tokens": 65790,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 65534,
+      "prompt_ms": 223888,
+      "prompt_per_second": 292.709,
+      "predicted_n": 255,
+      "predicted_ms": 6994.41,
+      "predicted_per_second": 36.4577,
+      "vram_hit_pct": 40.4981,
+      "mtp_accept_pct": 45.1493
+    }
+  },
+  "elapsed_s": 230.95928340000137,
+  "timings": {
+    "prompt_n": 65534,
+    "prompt_ms": 223888,
+    "prompt_per_second": 292.709,
+    "predicted_n": 255,
+    "predicted_ms": 6994.41,
+    "predicted_per_second": 36.4577,
+    "cache_n": 0,
+    "vram_hit_pct": 40.4981,
+    "mtp_accept_pct": 45.1493
+  }
+}
